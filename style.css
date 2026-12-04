@@ -1,0 +1,413 @@
+/* =====================================================================
+   style.css  (the LOOK of your website: colours, fonts, spacing)
+   =====================================================================
+   To restyle the whole site, you only need PART 1 just below.
+   Everything after PART 1 is layout; you can safely leave it alone.
+
+   CSS IN 30 SECONDS
+   -----------------
+   A rule looks like:      selector { property: value; }
+   Example:                h1 { color: red; }   makes every <h1> red.
+   A selector starting with a dot, like .photo, means "everything
+   that has class="photo" in index.html".
+   Text between slash-star and star-slash (like this) is a comment.
+   ===================================================================== */
+
+
+/* ---------------------------------------------------------------------
+   PART 1: EASY SETTINGS  (safe to change)
+   Colours are written as hex codes: a # followed by 6 characters.
+   Pick any colour at https://htmlcolorcodes.com/color-picker/
+   --------------------------------------------------------------------- */
+:root {
+  --accent:     #8fb7ff;   /* main colour: links, dates, buttons, and the
+                              glow of the atmosphere in the space scene   */
+  --text:       #e4e8f1;   /* normal text (light, on the dark page)       */
+  --muted:      #9ba4b9;   /* grey text: authors, journals, menu          */
+  --background: #0c1222;   /* page background; also the planet's surface
+                              in the space scene, so the two blend        */
+  --space:      #050812;   /* the night sky at the top of the page        */
+  --line:       #1f2840;   /* thin lines between sections                 */
+
+  color-scheme: dark;      /* tells the browser to draw dark scrollbars   */
+
+  /* Want a different glow colour? These work well for --accent
+     on the dark background:
+       icy cyan    #7fd6e6
+       soft violet #b9a6ff
+       rose        #ff9fb7
+       pale gold   #f2c879                                             */
+
+  --font-text: "STIX Two Text", "Times New Roman", serif;             /* body text and headings */
+  --font-ui:   "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;  /* menu, dates, buttons   */
+
+  --page-width: 1040px;    /* widest the content will ever get   */
+  --photo-size: 190px;     /* size of your round photo           */
+}
+
+
+/* =====================================================================
+   PART 2: GENERAL PAGE STYLE
+   ===================================================================== */
+
+* { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;      /* menu links glide instead of jumping   */
+  scroll-padding-top: 76px;     /* stops headings hiding under the menu  */
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: var(--font-text);
+  font-size: 18px;
+  line-height: 1.6;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;   /* crisper light text on dark */
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* colour of text you highlight with the mouse */
+::selection { background: color-mix(in srgb, var(--accent) 35%, transparent); }
+
+/* Links */
+a {
+  color: var(--accent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+a:hover { text-decoration-thickness: 2px; }
+
+/* Visible outline when someone moves around with the Tab key */
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+
+h1, h2, h3 { font-weight: 600; line-height: 1.15; text-wrap: balance; }
+
+
+/* =====================================================================
+   PART 3: MENU BAR AT THE TOP
+   ===================================================================== */
+
+.topbar {
+  position: sticky;             /* stays at the top while scrolling */
+  top: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 28px;
+  /* the padding below lines the menu up with the page content */
+  padding: 14px max(20px, calc((100% - var(--page-width)) / 2));
+  background: color-mix(in srgb, var(--space) 82%, transparent);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+  font-family: var(--font-ui);
+}
+
+.topbar-name {
+  color: var(--text);
+  font-weight: 600;
+  font-size: 17px;
+  text-decoration: none;
+}
+
+.topbar-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 22px;
+}
+.topbar-links a {
+  color: var(--muted);
+  font-size: 15px;
+  text-decoration: none;
+  padding: 4px 0;
+}
+.topbar-links a:hover { color: var(--accent); }
+
+
+/* =====================================================================
+   PART 4: INTRODUCTION (photo, name, bio, links)
+   ===================================================================== */
+
+.intro {
+  position: relative;
+  overflow: hidden;
+  background: var(--space);
+  /* the large bottom padding (120px) leaves room for the curved edge
+     of the Earth that space.js draws along the bottom */
+  padding: 80px max(20px, calc((100% - var(--page-width)) / 2)) 120px;
+}
+
+/* the space scene fills the whole intro area, behind everything */
+.space {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.intro-inner {
+  position: relative;           /* keeps the text above the space scene */
+  display: grid;
+  grid-template-columns: var(--photo-size) minmax(0, 1fr);
+  gap: 52px;
+  align-items: start;
+  text-shadow: 0 1px 14px var(--space);   /* keeps text readable over stars */
+}
+
+.photo {
+  width: var(--photo-size);
+  height: var(--photo-size);
+  object-fit: cover;            /* crops any photo to a neat square */
+  border-radius: 50%;           /* makes it round; use 8px for a square with soft corners */
+  /* a thin glowing ring, like a planet's atmosphere */
+  border: 3px solid color-mix(in srgb, var(--accent) 55%, transparent);
+  box-shadow:
+    0 0 0 8px color-mix(in srgb, var(--accent) 8%, transparent),
+    0 0 60px -6px color-mix(in srgb, var(--accent) 45%, transparent);
+  background: var(--background);
+}
+
+.intro h1 {
+  font-size: clamp(40px, 5.4vw, 56px);
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+  margin: 4px 0 12px;
+}
+
+.position {
+  font-family: var(--font-ui);
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--muted);
+  margin: 0 0 22px;
+}
+
+.intro-text p { max-width: 62ch; }   /* keeps lines short and easy to read */
+
+/* the row of profile links: Email, CV, Scholar... */
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 28px 0 0;
+}
+.intro-text .links { max-width: none; }
+.links a {
+  font-family: var(--font-ui);
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+  padding: 9px 16px;
+  border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--background) 65%, transparent);
+}
+.links a:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--background);
+}
+
+
+/* =====================================================================
+   PART 5: CONTENT SECTIONS (News, Research, Publications, ...)
+   On wide screens the heading sits in a left column and stays in
+   view while you scroll through that section.
+   ===================================================================== */
+
+main {
+  /* same side spacing as the menu and intro, so everything lines up */
+  padding: 0 max(20px, calc((100% - var(--page-width)) / 2));
+}
+
+.block {
+  display: grid;
+  grid-template-columns: 190px minmax(0, 1fr);
+  gap: 16px 52px;
+  padding: 60px 0;
+  border-top: 1px solid var(--line);
+}
+.block:first-child { border-top: 0; }
+
+.block h2 {
+  font-size: 28px;
+  margin: 0;
+  align-self: start;
+  position: sticky;             /* heading follows you down a long section */
+  top: 88px;
+}
+
+.block-body > :first-child { margin-top: 0; }
+.block-body > :last-child  { margin-bottom: 0; }
+
+.block h3 {
+  font-size: 19px;
+  margin: 36px 0 10px;
+}
+
+.note {
+  font-family: var(--font-ui);
+  font-size: 15px;
+  color: var(--muted);
+}
+
+/* Lists with a date (or a label) on the left: news, talks, teaching... */
+.rows {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.rows li {
+  display: grid;
+  grid-template-columns: 7rem minmax(0, 1fr);   /* 7rem = width of the date column */
+  gap: 16px;
+  padding: 9px 0;
+}
+.label {
+  font-family: var(--font-ui);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--accent);
+  padding-top: 4px;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Social links in the Contact section, side by side */
+.social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+}
+
+/* Research projects */
+.project { margin-top: 32px; }
+.project h3 { margin-top: 0; }
+.project p { margin: 0; }
+.project img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin-top: 16px;
+  border-radius: 6px;
+}
+
+/* Publications: the list numbers itself */
+.pubs {
+  margin: 24px 0 0;
+  padding-left: 2.4em;
+}
+.pubs li { padding: 0 0 22px 8px; }
+.pubs li::marker {
+  font-family: var(--font-ui);
+  font-size: 14px;
+  color: var(--muted);
+}
+.pub-title {
+  display: block;
+  font-weight: 600;
+  line-height: 1.4;
+  margin-bottom: 2px;
+}
+.pub-authors,
+.pub-venue {
+  display: block;
+  font-size: 16.5px;
+  color: var(--muted);
+  line-height: 1.5;
+}
+.pub-authors strong { color: var(--text); font-weight: 600; }
+.pub-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  margin-top: 6px;
+  font-family: var(--font-ui);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Big button (used for "Download full CV") */
+.button {
+  display: inline-block;
+  font-family: var(--font-ui);
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+  color: var(--background);
+  background: var(--accent);
+  padding: 11px 20px;
+  border-radius: 999px;
+}
+.button:hover { background: var(--text); }
+
+
+/* =====================================================================
+   PART 6: FOOTER
+   ===================================================================== */
+
+.footer {
+  border-top: 1px solid var(--line);
+  padding: 28px 20px 40px;
+  text-align: center;
+  font-family: var(--font-ui);
+  font-size: 14px;
+  color: var(--muted);
+}
+
+
+/* =====================================================================
+   PART 7: PHONES AND SMALL SCREENS
+   Everything inside this block only applies to screens narrower than
+   720 pixels: things stack on top of each other instead of side by side.
+   ===================================================================== */
+
+@media (max-width: 720px) {
+  body { font-size: 17px; }
+
+  html { scroll-padding-top: 104px; }
+
+  /* menu: name on one line, links on a row you can swipe sideways */
+  .topbar { padding-top: 10px; padding-bottom: 8px; }
+  .topbar-links {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    width: 100%;
+    gap: 18px;
+    scrollbar-width: none;
+  }
+  .topbar-links a { flex: none; padding: 6px 0; }
+
+  .intro { padding-top: 48px; padding-bottom: 100px; }
+  .intro-inner {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .photo { width: 150px; height: 150px; }
+
+  .block {
+    grid-template-columns: 1fr;
+    padding: 44px 0;
+  }
+  .block h2 { position: static; font-size: 25px; }
+
+  .rows li {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .label { padding-top: 0; }
+
+  .pubs { padding-left: 1.8em; }
+}
+
+/* People who turned off animations in their system settings */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

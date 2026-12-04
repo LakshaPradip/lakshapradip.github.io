@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<!--
+  =====================================================================
+   YOUR ACADEMIC WEBSITE  (index.html)
+  =====================================================================
+   This is the ONLY file you need to edit to change what your website
+   says. The look (colours, fonts) lives in style.css.
+
+   HTML IN 60 SECONDS
+   ------------------
+   * Text is wrapped in "tags". A tag opens with <name> and closes
+     with </name>, for example:   <p>This is a paragraph.</p>
+   * A link:     <a href="https://example.com">words people click</a>
+   * Bold:       <strong>bold words</strong>
+     Italic:     <em>italic words</em>
+     New line:   <br>
+   * Notes like this one are COMMENTS: browsers ignore them, they are
+     just for you. A comment opens with the four characters  < ! - -
+     and closes with  - - >  (typed without the spaces).
+   * LaTeX math works anywhere on the page:  $E = mc^2$  for inline
+     math, or  $$ \int_0^\infty e^{-x} dx = 1 $$  for a centred equation.
+     (To show a real dollar sign, type  \$ )
+
+   HOW TO EDIT SAFELY
+   ------------------
+   1. Find the part you want. Every part starts with a big banner
+      that says "SECTION:". Use Ctrl+F (Cmd+F on a Mac) to jump there.
+   2. Change only the words BETWEEN tags. Leave the <tags> alone.
+   3. To add an item (a paper, a talk, a news item...), copy one whole
+      block from "COPY FROM HERE" down to "TO HERE", paste it right
+      above the first one, and change the words.
+   4. Save the file, then refresh the page in your browser.
+
+   Made a mess? Undo with Ctrl+Z (Cmd+Z), or keep a backup copy of
+   this file before big changes.
+  =====================================================================
+-->
+<html lang="en">
+<head>
+  <!-- ============================================================
+       PAGE SETTINGS (invisible on the page itself)
+       You only need to change the <title> and the description.
+       ============================================================ -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Text on the browser tab and in Google search results -->
+  <title>Laksha Pradip Das | Physics</title>
+
+  <!-- One sentence that Google may show under your page title -->
+  <meta name="description" content="Laksha Pradip Das, PhD student in physics at the University of Iowa, working on cosmic rays, atmospheric leptons and high-energy neutrinos.">
+
+  <!-- The small icon on the browser tab. To change it, edit images/favicon.svg -->
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+  <!-- Fonts (free, from Google Fonts). STIX Two is the typeface many
+       physics journals use; IBM Plex Sans is for the menu and buttons. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=STIX+Two+Text:ital,wght@0,400;0,600;1,400&display=swap">
+
+  <!-- The design of the site: colours, fonts, spacing (style.css) -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- MathJax: turns LaTeX like $\nu_\mu$ into proper math.
+       If you never use math, you may delete these two <script> lines. -->
+  <script>window.MathJax = { tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] } };</script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+
+<body>
+
+<!-- ================================================================
+     SECTION: MENU BAR (stays at the top while you scroll)
+     Each link jumps to a part of the page:
+       href="#research"  jumps to the part that has  id="research".
+     If you delete a section further down, delete its menu line here.
+     ================================================================ -->
+<header class="topbar">
+  <a class="topbar-name" href="#top">Laksha Pradip Das</a>
+  <nav class="topbar-links" aria-label="Sections">
+    <a href="#news">News</a>
+    <a href="#research">Research</a>
+    <a href="#publications">Publications</a>
+    <a href="#talks">Talks</a>
+    <a href="#teaching">Teaching</a>
+    <a href="#cv">CV</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+
+<!-- ================================================================
+     SECTION: INTRODUCTION (photo, name, position, short bio, links)
+     ================================================================ -->
+<section class="intro" id="top">
+
+  <!-- The outer-space scene behind this area (drawn by space.js):
+       stars, the glowing edge of the Earth, and passing cosmic rays.
+       Don't want it? Delete this <canvas> line AND the space.js line
+       at the very bottom of this file. -->
+  <canvas class="space" aria-hidden="true"></canvas>
+
+  <div class="intro-inner">
+
+    <!-- YOUR PHOTO
+         Put a square photo of yourself in the "images" folder and name
+         it profile.jpg (replacing the grey placeholder).
+         alt="..." describes the photo for blind visitors and Google. -->
+    <img class="photo" src="images/Das.jpg" alt="Portrait of Laksha Pradip Das">
+
+    <div class="intro-text">
+      <h1>Laksha Pradip Das</h1>
+
+      <!-- Your position. <br> starts a new line. -->
+      <p class="position">
+        PhD Student, Department of Physics and Astronomy<br>
+        University of Iowa
+      </p>
+
+      <!-- SHORT BIO: 2 to 4 sentences about who you are and what you study. -->
+      <p>
+        I am a PhD student at the University of Iowa, working with
+        <a href="https://physics.uiowa.edu/people/mary-hall-reno">Prof. Mary Hall Reno</a>
+        in astroparticle physics. I study the muons and neutrinos produced when
+        cosmic rays strike the atmosphere, especially the prompt flux from the
+        decays of charm and light unflavored mesons, a key ingredient in
+        interpreting high-energy measurements at neutrino telescopes such as IceCube.
+      </p>
+
+      <!-- YOUR LINKS
+           Replace each href="..." with your own address.
+           Email links start with mailto: followed by your address.
+           Don't have one of these? Delete that whole line.
+           Want another one? Copy a line. Ready-made ones for later:
+             <a href="https://scholar.google.com/citations?user=XXXX">Google Scholar</a>
+             <a href="https://github.com/your-username">GitHub</a>  -->
+      <p class="links">
+        <a href="mailto:lakshapradip-das@uiowa.edu">Email</a>
+        <a href="files/CV.pdf">CV (PDF)</a>
+        <a href="https://inspirehep.net/authors/2757492">INSPIRE-HEP</a>
+        <a href="https://orcid.org/0009-0003-0905-4195">ORCID</a>
+        <a href="https://www.linkedin.com/in/laksha-pradip-das-b6a442208/">LinkedIn</a>
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+<main>
+
+<!-- ================================================================
+     SECTION: NEWS
+     Newest item at the top. Each item is a date and one sentence.
+     ================================================================ -->
+<section class="block" id="news">
+  <h2>News</h2>
+  <div class="block-body">
+    <ul class="rows">
+
+      <!-- COPY FROM HERE (one news item) -->
+      <li>
+        <span class="label">Oct 2026</span>
+        <span>Our paper on atmospheric pion, kaon and muon fluxes for sub-orbital experiments
+          is published in <a href="https://doi.org/10.1016/j.astropartphys.2026.103279"><em>Astroparticle Physics</em></a>.</span>
+      </li>
+      <!-- TO HERE -->
+
+      <li>
+        <span class="label">Jun 2026</span>
+        <span>Presented posters at Neutrino 2026 in Irvine and at the
+          17th International Neutrino Summer School in Santa Barbara.</span>
+      </li>
+
+      <li>
+        <span class="label">Dec 2025</span>
+        <span>New preprint on the role of charm and unflavored mesons in prompt
+          atmospheric lepton fluxes: <a href="https://arxiv.org/abs/2512.17886">arXiv:2512.17886</a>.</span>
+      </li>
+
+      <li>
+        <span class="label">Jul 2025</span>
+        <span>Gave an invited talk at DESY in Hamburg, and talks at ICRC 2025 in Geneva
+          and the PhD Summer School on Neutrinos in Copenhagen.</span>
+      </li>
+
+    </ul>
+  </div>
+</section>
+
+
+<!-- ================================================================
+     SECTION: RESEARCH
+     A short overview paragraph, then one block per project.
+     ================================================================ -->
+<section class="block" id="research">
+  <h2>Research</h2>
+  <div class="block-body">
+
+    <!-- Overview of your research interests -->
+    <p>
+      My interests are cosmic-ray physics, high-energy neutrinos and astroparticle
+      physics. When cosmic rays hit air nuclei they produce hadrons whose decays
+      feed the atmospheric muon and neutrino fluxes. I calculate these fluxes with
+      cascade equations, mainly using the code MCEq (Matrix Cascade Equations).
+    </p>
+
+    <!-- COPY FROM HERE (one research project) -->
+    <article class="project">
+      <h3>Intrinsic charm and prompt atmospheric leptons</h3>
+      <p>
+        At very high energies ($10^4$ to $10^6$ GeV) the atmospheric muon spectrum
+        measured by IceCube hardens, a sign of a prompt component from short-lived
+        hadrons. I implement models of intrinsic charm in the colliding nucleons
+        (Brodsky-Hoyer-Peterson-Sakai and a Regge ansatz) in MCEq, and study how they
+        raise the prompt muon flux together with the prompt muon-neutrino flux, which
+        IceCube constrains. Our latest work adds the contribution of light unflavored
+        mesons such as $\eta$ and $\rho^0$ to the prompt muon flux.
+      </p>
+      <!-- OPTIONAL FIGURE: save a picture in the images folder, then remove
+           the comment marks around the next line and change the file name.
+      <img src="images/project1.png" alt="Short description of the figure">
+      -->
+    </article>
+    <!-- TO HERE -->
+
+    <article class="project">
+      <h3>Atmospheric backgrounds for sub-orbital neutrino telescopes</h3>
+      <p>
+        Balloon-borne and space-based telescopes search for the Cherenkov, fluorescence
+        and radio emission of air showers from high-energy cosmic rays and neutrinos.
+        Atmospheric pions, kaons and muons that hit the detector directly can mimic or
+        hide these signals. Using coupled cascade equations, we calculate these fluxes
+        at different altitudes, resolved in angle and energy.
+      </p>
+    </article>
+
+    <article class="project">
+      <h3>MSc thesis: bulk reconstruction of gauge fields</h3>
+      <p>
+        At IIT Indore, with Dr. Debajyoti Sarkar, I worked on the bulk reconstruction
+        of gauge fields in Rindler coordinates.
+      </p>
+    </article>
+
+  </div>
+</section>
+
+
+<!-- ================================================================
+     SECTION: PUBLICATIONS
+     The numbers are added AUTOMATICALLY, newest at the top.
+     Put your own name inside <strong> ... </strong> so it stands out.
+     A paper not yet published? Write the arXiv number where the
+     journal would go.
+     ================================================================ -->
+<section class="block" id="publications">
+  <h2>Publications</h2>
+  <div class="block-body">
+
+    <p class="note">
+      Also listed on <a href="https://inspirehep.net/authors/2757492">INSPIRE-HEP</a>.
+    </p>
+
+    <ol class="pubs" reversed>
+
+      <!-- COPY FROM HERE (one paper) -->
+      <li>
+        <span class="pub-title">The role of charm and unflavored mesons in prompt atmospheric lepton fluxes</span>
+        <span class="pub-authors"><strong>L. P. Das</strong>, D. Garg, M. V. Garzelli, M. H. Reno, and G. Sigl</span>
+        <span class="pub-venue">arXiv:2512.17886 [hep-ph] (2025)</span>
+        <span class="pub-links">
+          <!-- Each link: change the address between the quotes. Delete a link you don't need. -->
+          <a href="https://arxiv.org/abs/2512.17886">arXiv</a>
+          <a href="https://arxiv.org/pdf/2512.17886">PDF</a>
+        </span>
+      </li>
+      <!-- TO HERE -->
+
+      <li>
+        <span class="pub-title">Atmospheric pion, kaon, and muon fluxes for sub-orbital experiments</span>
+        <span class="pub-authors">D. Garg, <strong>L. P. Das</strong>, and M. H. Reno</span>
+        <span class="pub-venue"><em>Astroparticle Physics</em> 182, 103279 (2026)</span>
+        <span class="pub-links">
+          <a href="https://doi.org/10.1016/j.astropartphys.2026.103279">Journal</a>
+          <a href="https://arxiv.org/abs/2510.03428">arXiv</a>
+        </span>
+      </li>
+
+      <li>
+        <span class="pub-title">Prompt atmospheric leptons and the potential role of intrinsic charm</span>
+        <span class="pub-authors"><strong>L. P. Das</strong>, D. Garg, M. V. Garzelli, M. H. Reno, and G. Sigl</span>
+        <span class="pub-venue"><em>PoS</em> (ICRC2025) 1021 (2025), conference proceedings</span>
+        <span class="pub-links">
+          <a href="https://doi.org/10.22323/1.501.1021">Proceedings</a>
+          <a href="https://arxiv.org/abs/2508.06473">arXiv</a>
+        </span>
+      </li>
+
+    </ol>
+  </div>
+</section>
+
+
+<!-- ================================================================
+     SECTION: TALKS AND POSTERS
+     Know the title of a talk? Put it on the first line in <em> ... </em>
+     followed by <br>, like the ICRC entry below.
+     ================================================================ -->
+<section class="block" id="talks">
+  <h2>Talks</h2>
+  <div class="block-body">
+    <ul class="rows">
+
+      <!-- COPY FROM HERE (one talk or poster) -->
+      <li>
+        <span class="label">Jun 2026</span>
+        <span>Poster, Neutrino 2026, Irvine, CA, USA</span>
+      </li>
+      <!-- TO HERE -->
+
+      <li>
+        <span class="label">Jun 2026</span>
+        <span>Poster, 17th International Neutrino Summer School, Santa Barbara, CA, USA</span>
+      </li>
+
+      <li>
+        <span class="label">Jul 2025</span>
+        <span>Invited talk, Deutsches Elektronen-Synchrotron (DESY), Hamburg, Germany</span>
+      </li>
+
+      <li>
+        <span class="label">Jul 2025</span>
+        <span>
+          <em>Prompt atmospheric leptons and the potential role of intrinsic charm</em><br>
+          Talk, 39th International Cosmic Ray Conference (ICRC 2025), Geneva, Switzerland
+        </span>
+      </li>
+
+      <li>
+        <span class="label">Jul 2025</span>
+        <span>
+          <em>Prompt atmospheric leptons and the potential role of intrinsic charm</em><br>
+          Talk, IV PhD Summer School on Neutrinos, Niels Bohr Institute, Copenhagen, Denmark
+        </span>
+      </li>
+
+    </ul>
+  </div>
+</section>
+
+
+<!-- ================================================================
+     SECTION: TEACHING
+     ================================================================ -->
+<section class="block" id="teaching">
+  <h2>Teaching</h2>
+  <div class="block-body">
+    <p class="note">Department of Physics and Astronomy, University of Iowa</p>
+    <ul class="rows">
+
+      <!-- COPY FROM HERE (one course) -->
+      <li>
+        <span class="label">Spring 2025</span>
+        <span>Teaching Assistant, <em>Introductory Physics II</em> for engineering students (PHYS 1612)</span>
+      </li>
+      <!-- TO HERE -->
+
+      <li>
+        <span class="label">Fall 2024</span>
+        <span>Teaching Assistant, <em>College Physics I</em> for pre-med students (PHYS 1511)</span>
+      </li>
+
+      <li>
+        <span class="label">Fall 2024</span>
+        <span>Grader, graduate <em>Classical Mechanics</em> (PHYS 5710)</span>
+      </li>
+
+      <li>
+        <span class="label">Spring 2024</span>
+        <span>Teaching Assistant, <em>Introductory Physics I</em> for engineering students (PHYS 1611)</span>
+      </li>
+
+      <li>
+        <span class="label">Fall 2023</span>
+        <span>Teaching Assistant, <em>Introductory Physics II</em> for engineering students (PHYS 1612)</span>
+      </li>
+
+    </ul>
+  </div>
+</section>
+
+
+<!-- ================================================================
+     SECTION: CV (short version + button to download the full PDF)
+     To update the PDF: save your CV as CV.pdf in the "files" folder,
+     replacing the one that is there now.
+     ================================================================ -->
+<section class="block" id="cv">
+  <h2>CV</h2>
+  <div class="block-body">
+
+    <p><a class="button" href="files/CV.pdf">Download full CV (PDF)</a></p>
+
+    <h3>Education</h3>
+    <ul class="rows">
+      <!-- COPY FROM HERE (one degree) -->
+      <li>
+        <span class="label">2023 to now</span>
+        <span>PhD in Physics, University of Iowa<br>
+          Advisor: Prof. Mary Hall Reno</span>
+      </li>
+      <!-- TO HERE -->
+      <li>
+        <span class="label">2021 to 2023</span>
+        <span>MSc in Physics, Indian Institute of Technology Indore<br>
+          Advisor: Dr. Debajyoti Sarkar. Thesis: <em>Bulk reconstruction of gauge fields in Rindler coordinates</em></span>
+      </li>
+      <li>
+        <span class="label">2017 to 2020</span>
+        <span>BSc in Physics, University of Delhi</span>
+      </li>
+    </ul>
+
+    <h3>Research experience</h3>
+    <ul class="rows">
+      <!-- COPY FROM HERE (one position) -->
+      <li>
+        <span class="label">2025 to now</span>
+        <span>Graduate Research Assistant, University of Iowa<br>
+          Effects of intrinsic charm on atmospheric muon and muon-neutrino fluxes;
+          simulations of atmospheric lepton fluxes with MCEq</span>
+      </li>
+      <!-- TO HERE -->
+      <li>
+        <span class="label">Summer 2024</span>
+        <span>Graduate Research Assistant, University of Iowa<br>
+          Atmospheric muon flux with MCEq</span>
+      </li>
+    </ul>
+
+    <h3>Outreach</h3>
+    <ul class="rows">
+      <!-- COPY FROM HERE (one outreach activity) -->
+      <li>
+        <span class="label">2024, 2025</span>
+        <span>Student volunteer, Demos Unleashed!, University of Iowa</span>
+      </li>
+      <!-- TO HERE -->
+      <li>
+        <span class="label">2019</span>
+        <span>Core team member, Turiyojas inter-college science fest, DDUC, Delhi</span>
+      </li>
+    </ul>
+
+  </div>
+</section>
+
+
+<!-- ================================================================
+     SECTION: CONTACT
+     The email is written out as text too, so people can copy it.
+     ================================================================ -->
+<section class="block" id="contact">
+  <h2>Contact</h2>
+  <div class="block-body">
+    <ul class="rows">
+      <li>
+        <span class="label">Email</span>
+        <span><a href="mailto:lakshapradip-das@uiowa.edu">lakshapradip-das@uiowa.edu</a></span>
+      </li>
+      <li>
+        <span class="label">Office</span>
+        <span>303 Van Allen Hall</span>
+      </li>
+      <li>
+        <span class="label">Address</span>
+        <span>
+          Department of Physics and Astronomy<br>
+          University of Iowa<br>
+          Iowa City, IA 52242<br>
+          USA
+        </span>
+      </li>
+      <!-- SOCIAL LINKS: one <a ...> line per profile.
+           To add another (e.g. X or Bluesky), copy a line and change
+           the address and the name. To remove one, delete its line. -->
+      <li>
+        <span class="label">Social</span>
+        <span class="social">
+          <a href="https://www.linkedin.com/in/laksha-pradip-das-b6a442208">LinkedIn</a>
+          <a href="https://www.facebook.com/lakshap2/">Facebook</a>
+          <a href="https://www.instagram.com/lakshapradip3/">Instagram</a>
+        </span>
+      </li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+
+<!-- ================================================================
+     SECTION: FOOTER (bottom of the page)
+     Remember to update the "Last updated" date now and then.
+     ================================================================ -->
+<footer class="footer">
+  <p>© 2026 Laksha Pradip Das. Last updated December 2026.</p>
+</footer>
+
+
+<!-- The script that draws the space scene. You never need to edit it. -->
+<script src="space.js"></script>
+
+</body>
+</html>
