@@ -1,0 +1,57 @@
+# =====================================================================
+#  settings.txt  (controls the conference bot)
+# =====================================================================
+#  Once a week the bot looks for upcoming conferences, workshops and
+#  schools on the topics below, and Claude reads each one's website to
+#  note its scope, format and deadlines for talks and posters.
+#
+#  Edit this file on GitHub (click it, then the pencil icon) and commit.
+#  The next weekly search uses your changes; to search straight away,
+#  use "Run workflow" on the Actions tab.
+#
+#  Rules: lines starting with # are notes; one item per line.
+#
+#  Claude judges relevance using the [my research] description in
+#  arxiv-bot/settings.txt, so both bots share one description of you.
+# =====================================================================
+
+
+[topics]
+# Searched in the INSPIRE-HEP conference database, and given to Claude
+# when it searches the web for meetings that INSPIRE doesn't list.
+neutrino
+neutrino phenomenology
+dark matter
+axion
+astroparticle
+astro-particle
+cosmic ray
+cosmic rays
+multi-messenger
+
+
+[extra conferences]
+# Heard of a meeting the bot misses? Paste its website here, one per
+# line, and the bot will add it and read its details. For example:
+# https://indico.cern.ch/event/1234567/
+
+
+[options]
+# Set to "no" to pause the conference bot (your website keeps working).
+look for conferences = yes
+# How often to search, in days (the arXiv bot still runs every day).
+days between searches = 7
+# How far ahead to look, in months.
+months ahead = 12
+# How many web searches Claude may use each time to find meetings that
+# INSPIRE doesn't list. Each search costs 1 cent. 0 switches this off.
+web searches per run = 6
+# The most conference websites Claude reads in one run (about 1 cent
+# each). The rest wait for the next run.
+websites per run = 25
+# How often to re-read a website whose deadlines may still change, in days.
+check again after = 14
+# Meetings Claude rates below this (0 to 10) are folded away on the page.
+minimum relevance = 4
+# Which Claude model reads the websites.
+claude model = claude-haiku-5-5

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<!--
+  =====================================================================
+   conferences.html is WRITTEN BY THE CONFERENCE BOT.
+   Don't edit it by hand: your changes would be overwritten.
+   To change what the bot looks for, edit conference-bot/settings.txt.
+  =====================================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Conferences | Laksha Pradip Das</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=STIX+Two+Text:ital,wght@0,400;0,600;1,400&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .block h3 { margin-top: 32px; }
+    .conf { padding: 20px 0 22px; border-bottom: 1px solid var(--line); }
+    .conf:last-of-type { border-bottom: 0; }
+    .conf h3 { margin: 0; font-size: 19px; line-height: 1.35; }
+    .conf h3 a { color: var(--text); text-decoration: none; }
+    .conf h3 a:hover { color: var(--accent); text-decoration: underline; }
+    .acronym { font-family: var(--font-ui); font-size: 14px; font-weight: 500; color: var(--muted); margin-left: 6px; }
+    .conf-meta, .src, .extras { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 8px 0 0;
+                                 font-family: var(--font-ui); font-size: 14px; color: var(--muted); }
+    .extras { display: grid; gap: 4px; font-size: 14.5px; }
+    .extras b { font-weight: 500; color: var(--text); }
+    .src { font-size: 13px; }
+    .score { color: var(--accent); font-weight: 500; }
+    .summary { margin: 10px 0 0; }
+    .why { margin: 6px 0 0; color: var(--muted); }
+    .why span { font-family: var(--font-ui); font-size: 14px; font-weight: 500; color: var(--accent); }
+    .deadlines { list-style: none; margin: 12px 0 0; padding: 0; }
+    .dl { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr) auto; gap: 4px 16px; padding: 7px 0;
+           border-top: 1px solid var(--line); font-size: 16.5px; }
+    .dl .when { font-family: var(--font-ui); font-size: 14px; font-weight: 500; color: var(--accent); padding-top: 3px;
+                font-variant-numeric: tabular-nums; }
+    .dl .left { font-family: var(--font-ui); font-size: 13px; color: var(--muted); padding-top: 3px; white-space: nowrap; }
+    .dl .note { color: var(--muted); }
+    .dl.past { opacity: 0.5; }
+    .dl.soon .left { color: var(--accent); font-weight: 600; }
+    .pending { color: var(--muted); font-size: 16px; margin: 10px 0 0; }
+    details.others, details.about { margin-top: 28px; }
+    summary { cursor: pointer; font-family: var(--font-ui); font-size: 15px; color: var(--accent); }
+    .topbar-links a[aria-current] { color: var(--text); }
+    @media (max-width: 720px) {
+      .dl { grid-template-columns: minmax(0, 1fr) auto; }
+      .dl > span:nth-child(2) { grid-column: 1 / -1; grid-row: 2; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="topbar">
+  <a class="topbar-name" href="index.html">Laksha Pradip Das</a>
+  <nav class="topbar-links" aria-label="Pages">
+    <a href="index.html">Home</a>
+    <a href="arxiv.html">arXiv digest</a>
+    <a href="conferences.html" aria-current="page">Conferences</a>
+  </nav>
+</header>
+
+<main>
+<section class="block" id="conferences">
+  <h2>Conferences</h2>
+  <div class="block-body">
+    <p class="note">
+      Upcoming conferences, workshops and schools on my research topics. Once a week Claude collects them
+      from INSPIRE-HEP and the web, reads each meeting's website, and notes the deadlines for talks and posters.
+      Always confirm dates on the official website. Updated 16 December 2026.
+    </p>
+
+    <h3>Deadlines in the next four months</h3>
+    <p class="pending">The bot hasn't searched yet. Its first search fills this page.</p>
+
+    <h3>Meetings</h3>
+      <p class="pending">No meetings found yet.</p>
+
+    <details class="about">
+      <summary>Where this comes from</summary>
+      <p class="pending">Topics searched: neutrino, neutrino phenomenology, dark matter, axion, astroparticle, astro-particle, cosmic ray, cosmic rays, multi-messenger.<br>
+      Meetings come from the INSPIRE-HEP conference database, from Claude's web searches,
+      and from websites listed in conference-bot/settings.txt. Claude Haiku reads each website and only
+      reports dates it found there, but it can still misread a page.</p>
+    </details>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <p>Conference data from INSPIRE-HEP and the meetings' own websites.</p>
+</footer>
+
+<script>
+  // Updates "in N days" each time the page is opened.
+  {
+    const today = new Date(); today.setHours(0, 0, 0, 0);
+    for (const row of document.querySelectorAll('.dl[data-date]')) {
+      const [y, m, d] = row.dataset.date.split('-').map(Number);
+      const n = Math.round((new Date(y, m - 1, d) - today) / 86400000);
+      const left = row.querySelector('.left');
+      if (!left) continue;
+      left.textContent = n < 0 ? 'passed' : n === 0 ? 'today' : n === 1 ? 'tomorrow' : 'in ' + n + ' days';
+      row.classList.toggle('past', n < 0);
+      row.classList.toggle('soon', n >= 0 && n <= 14);
+    }
+  }
+</script>
+
+</body>
+</html>

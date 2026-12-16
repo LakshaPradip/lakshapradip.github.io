@@ -465,6 +465,7 @@ def render_page(memory, settings, now_local, claude_on, minimum=7):
     <a href="index.html">Home</a>
     <a href="index.html#publications">Publications</a>
     <a href="arxiv.html" aria-current="page">arXiv digest</a>
+    <a href="conferences.html">Conferences</a>
   </nav>
 </header>
 
