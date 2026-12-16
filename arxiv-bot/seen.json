@@ -435,7 +435,22 @@
   "2612.24786": "2026-12-15",
   "2612.24814": "2026-12-15",
   "2612.24863": "2026-12-15",
-  "2612.24866": "2026-12-15"
+  "2612.24866": "2026-12-15",
+  "2612.24908": "2026-12-15",
+  "2612.24926": "2026-12-15",
+  "2612.24930": "2026-12-15",
+  "2612.24965": "2026-12-15",
+  "2612.24971": "2026-12-15",
+  "2612.24985": "2026-12-15",
+  "2612.24991": "2026-12-15",
+  "2612.25023": "2026-12-15",
+  "2612.25025": "2026-12-15",
+  "2612.25030": "2026-12-15",
+  "2612.25044": "2026-12-15",
+  "2612.25071": "2026-12-15",
+  "2612.25082": "2026-12-15",
+  "2612.25101": "2026-12-15",
+  "2612.25110": "2026-12-15"
  },
  "papers": {
   "2612.15108": {
@@ -1044,6 +1059,69 @@
    "summary": "Using LHAASO proton, helium and all-particle spectra from 0.3 to 30 PeV, the authors test whether the cosmic-ray injection index of heavy nuclei depends linearly on charge. The charge-dependent form is indistinguishable on the all-particle spectrum but predicts a lower ln A above 5 PeV, which is significantly favored.",
    "title": "Charge-Dependent Cosmic-Ray Injection at the Knee: Constraints from LHAASO",
    "why": "Charge-dependent injection and ln A predictions bear directly on the cosmic-ray composition inputs I use in my MCEq prompt-flux runs."
+  },
+  "2612.25025": {
+   "abstract": "Recent cosmic microwave background (CMB) and DESI baryon acoustic oscillation measurements favor negative effective neutrino masses in $Λ$CDM, in tension with the lower mass bound from neutrino oscillations. We investigate whether two well-studied solutions to the Hubble tension, early dark energy (EDE) and a varying electron mass at recombination, can restore agreement with oscillation experiments. We find that, despite yielding comparable values of $H_0$ with the SH0ES calibration, the two mechanisms lead to markedly different neutrino mass constraints. When the electron mass varies, adding SH0ES shifts the preferred effective neutrino mass from below zero to above the lower bound for normal ordering, allowing masses compatible with either ordering. In EDE, the preferred effective mass remains negative. We trace this difference to how the CMB spectra respond to increasing neutrino mass. Earlier recombination allows the acoustic and diffusion angular scales to be preserved simultaneously. In EDE, the diffusion scale shifts at fixed acoustic angle, while changes in the relative amplitudes of temperature and polarization anisotropies and reduced lensing smoothing of the acoustic peaks worsen the fit at high multipoles. We find a Gaussian-equivalent joint tension with SH0ES and the normal-ordering lower bound of $3.5σ$ in EDE and $2.6$-$2.8σ$ when the electron mass varies.",
+   "author_hits": [],
+   "authors": [
+    "William Giarè",
+    "Tian-Nuo Li",
+    "Eleonora Di Valentino",
+    "Guo-Hong Du",
+    "Jeremy Sakstein",
+    "Xin Zhang"
+   ],
+   "first_seen": "2026-12-15",
+   "id": "2612.25025",
+   "keyword_hits": [
+    "neutrino oscillations"
+   ],
+   "primary": "astro-ph.CO",
+   "published": "2026-12-15",
+   "score": 4,
+   "summary": "",
+   "title": "Back to Positive Neutrino Mass at Higher $H_0$?",
+   "why": ""
+  },
+  "2612.25030": {
+   "abstract": "LZ's extended nuclear-recoil (NR) search reported a single candidate event, LZ230616, at $248\\keV$, close to the upper edge of its search region, which has prompted numerous dark matter interpretations. Most of these work in recoil energy, combining the published NR efficiency curve with a Gaussian energy resolution. We identify an issue with LZ's published efficiency curve: simulating the detector with NEST in LZ's EFT2024 configuration, we find that the efficiency at the upper edge of the search region falls $2.6$ times more slowly than published, while the midpoint of the efficiency roll-off agrees with the published value. We reinterpret the event directly in the detector's S1 and S2 signals, and find that the most likely recoil energy given both signals is $230\\keV$ ($68\\%$ range $216$--$258\\keV$), compared with $248\\keV$ from the total quanta. As an example of the effect on dark matter interpretations, for endothermic inelastic dark matter with a mass of $1\\TeV$, the corrected efficiency and the S1--S2 treatment together lower the best-fit mass splitting by $15\\keV$ and extend the $95\\%$ CL region down from $δ\\simeq220\\keV$ to $δ\\simeq190\\keV$. We give a simple recipe for such fits and provide our simulated efficiency and event likelihood functions.",
+   "author_hits": [],
+   "authors": [
+    "Jayden L. Newstead",
+    "James B. Dent"
+   ],
+   "first_seen": "2026-12-15",
+   "id": "2612.25030",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "hep-ph",
+   "published": "2026-12-15",
+   "score": 2,
+   "summary": "",
+   "title": "An inconsistency in the efficiency curve of the LZ230616 nuclear-recoil event and a reinterpretation with an S1--S2 likelihood analysis",
+   "why": ""
+  },
+  "2612.25101": {
+   "abstract": "We propose searches for ultraheavy dark matter (DM) particles near the Planck mass $\\sim 10^{19}$ GeV in underground direct detection experiments through gravitational interactions alone. Whereas four-dimensional gravity is too weak to produce observable nuclear recoils, gravity enhanced at microscopic distances can make them detectable. We study DM-nucleus interactions in the Arkani-Hamed$\\unicode{x2013}$Dimopoulos$\\unicode{x2013}$Dvali (ADD) model, in which gravity propagates through $n$ large extra spatial dimensions in addition to the ordinary four dimensions. For $n = 2$, we reinterpret XENON1T's published multiscatter search and estimate that XENON1T is sensitive to a six-dimensional gravitational scale up to $M_6\\sim15$ TeV for DM masses up to $m_χ\\sim10^{17}$ GeV. Paleodetectors could reach DM masses of $\\sim10^{23}$ GeV; for example, at $m_χ\\sim10^{22}$ GeV, gypsum paleodetectors could probe $M_6\\sim100$ TeV. Our results establish a new route to probing ultraheavy DM and enhanced gravity at microscopic distances through gravitational interactions alone.",
+   "author_hits": [],
+   "authors": [
+    "Dionysios P. Theodosopoulos",
+    "Manuel Ettengruber",
+    "Katherine Freese",
+    "Florian Kühnel"
+   ],
+   "first_seen": "2026-12-15",
+   "id": "2612.25101",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "hep-ph",
+   "published": "2026-12-15",
+   "score": 2,
+   "summary": "",
+   "title": "Direct detection of ultraheavy dark matter through strong gravitational scattering in large extra dimensions",
+   "why": ""
   }
  },
  "rated": {
@@ -1477,7 +1555,22 @@
   "2612.24786": "2026-12-15",
   "2612.24814": "2026-12-15",
   "2612.24863": "2026-12-15",
-  "2612.24866": "2026-12-15"
+  "2612.24866": "2026-12-15",
+  "2612.24908": "2026-12-15",
+  "2612.24926": "2026-12-15",
+  "2612.24930": "2026-12-15",
+  "2612.24965": "2026-12-15",
+  "2612.24971": "2026-12-15",
+  "2612.24985": "2026-12-15",
+  "2612.24991": "2026-12-15",
+  "2612.25023": "2026-12-15",
+  "2612.25025": "2026-12-15",
+  "2612.25030": "2026-12-15",
+  "2612.25044": "2026-12-15",
+  "2612.25071": "2026-12-15",
+  "2612.25082": "2026-12-15",
+  "2612.25101": "2026-12-15",
+  "2612.25110": "2026-12-15"
  },
  "started": "2026-12-15"
 }
