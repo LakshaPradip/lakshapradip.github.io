@@ -2,13 +2,15 @@
 #  arxiv-daily.yml  (the schedule for your arXiv bot)
 # =====================================================================
 #  GitHub runs this automatically:
-#    * every morning, to collect new arXiv papers, and
+#    * every morning, to collect new arXiv papers (and, once a week,
+#      to look for conferences), and
 #    * every time you change a file, to republish your website.
-#  Each run looks for new papers, saves the bot's memory, and then
-#  publishes the whole website (index.html, arxiv.html, ...).
+#  Each run looks for new papers, saves the bots' memory, and then
+#  publishes the whole website (index.html, arxiv.html, conferences.html).
+#  Pressing "Run workflow" also makes the conference bot search now.
 #
-#  You normally never need to edit this file. To change WHAT the bot
-#  looks for, edit arxiv-bot/settings.txt instead.
+#  You normally never need to edit this file. To change WHAT the bots
+#  look for, edit arxiv-bot/settings.txt or conference-bot/settings.txt.
 # =====================================================================
 
 name: Daily arXiv digest and website
@@ -53,16 +55,27 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python3 arxiv-bot/make_digest.py
 
-      - name: Save the bot's memory
+      - name: Look for conferences (once a week)
+        # Searches only when due (see conference-bot/settings.txt), or
+        # right away when you press "Run workflow". Otherwise it just
+        # rebuilds conferences.html.
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          RUN_REASON: ${{ github.event_name }}
+        run: python3 conference-bot/find_conferences.py
+
+      - name: Save the bots' memory
         continue-on-error: true
         run: |
           git config user.name "arxiv-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add arxiv-bot/seen.json arxiv.html
+          git add conference-bot/memory.json conferences.html || true
           if git diff --cached --quiet; then
             echo "Nothing new to save."
           else
-            git commit -m "arXiv digest for $(date -u +%Y-%m-%d)"
+            git commit -m "Daily bots: arXiv digest and conferences for $(date -u +%Y-%m-%d)"
             git pull --rebase --autostash
             git push
           fi
