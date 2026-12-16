@@ -19,8 +19,9 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=STIX+Two+Text:ital,wght@0,400;0,600;1,400&display=swap">
   <link rel="stylesheet" href="style.css">
   <style>
-    .papers { list-style: none; margin: 0 0 8px; padding: 0; }
-    .paper { padding: 16px 0 18px; border-bottom: 1px solid var(--line); }
+    .papers { margin: 0 0 8px; padding-left: 2em; }
+    .papers > li::marker { font-family: var(--font-ui); font-size: 15px; font-weight: 500; color: var(--accent); }
+    .paper { padding: 16px 0 18px 6px; border-bottom: 1px solid var(--line); }
     .paper:last-child { border-bottom: 0; }
     .paper-title { display: block; color: var(--text); font-weight: 600; line-height: 1.4; text-decoration: none; }
     .paper-title:hover { color: var(--accent); text-decoration: underline; }
@@ -30,8 +31,10 @@
                   font-family: var(--font-ui); font-size: 14px; color: var(--muted); }
     .tag { border: 1px solid var(--line); border-radius: 999px; padding: 1px 10px; }
     .score { color: var(--accent); font-weight: 500; }
-    .why { margin: 10px 0 0; }
+    .summary { margin: 10px 0 0; }
+    .why { margin: 6px 0 0; color: var(--muted); }
     .why span { font-family: var(--font-ui); font-size: 14px; font-weight: 500; color: var(--accent); }
+    @media (max-width: 720px) { .papers { padding-left: 1.6em; } }
     details { margin-top: 8px; }
     summary { cursor: pointer; font-family: var(--font-ui); font-size: 14px; color: var(--accent); }
     details p { font-size: 16.5px; color: var(--muted); margin: 8px 0 0; }
@@ -59,56 +62,44 @@
   <h2>arXiv digest</h2>
   <div class="block-body">
     <p class="note">
-      New papers in hep-ph, astro-ph.HE that match my topics, collected every morning by a small bot.
-      Updated 15 December 2026, 7:29 PM CST.
+      Every morning Claude reads all new abstracts in hep-ph, astro-ph.HE, ranks the papers by how relevant they are to my research, and summarises the best ones.
+      Updated 15 December 2026, 10:28 PM CST.
     </p>
 
-    <h3>Tuesday, 15 December 2026</h3>
-    <p class="empty">No new matches today. (arXiv announces no new papers on Friday and Saturday nights.)</p>
-    <h3>Monday, 14 December 2026 <span class="count">3 papers</span></h3>
-    <ul class="papers">
+    <h3>Tuesday, 15 December 2026 <span class="count">1 paper</span></h3>
+    <ol class="papers">
       <li class="paper">
-        <a class="paper-title" href="https://arxiv.org/abs/2612.22709">Probing High-Frequency Gravitational Waves in Large Underground Experiments</a>
-        <span class="paper-authors">Hongliang Tian, Yuanlin Gong, Lei Wu, Bin Zhu</span>
+        <a class="paper-title" href="https://arxiv.org/abs/2612.23772">Charge-Dependent Cosmic-Ray Injection at the Knee: Constraints from LHAASO</a>
+        <span class="paper-authors">Xu-Lin Dong, Pei-Pei Zhang, Qi-Ling Chen, Shu-Wang Cui, Yi-Qing Guo</span>
         <span class="paper-meta">
-          <a href="https://arxiv.org/abs/2612.22709">arXiv:2612.22709</a>
-          <a href="https://arxiv.org/pdf/2612.22709">PDF</a>
-          <span>hep-ph</span>
-          
-          <span class="tag">neutrino telescope</span><span class="tag">IceCube</span>
-        </span>
-        
-        <details><summary>Abstract</summary><p>We propose to search for High-Frequency Gravitational Waves (HFGWs) in large underground detectors via inverse graviton photoproduction, $g+X\toγ+X$, using the electromagnetic energy deposited by the outgoing photon $γ$. We calculate the tree-level cross sections $σ$ for atomic targets $X$, including all channels from graviton -matter and -photon couplings. Above the atomic screening scale, $t$-channel photon exchange gives rise to a $1/q^2$ enhancement of $dσ/dq^2$ at small momentum transfers, favoring forward scattering when the incident energy is sufficiently high. In the energy ranges probed here, the small target recoil allows the outgoing photon to carry nearly all of the incident graviton energy. Using published data from large underground experiments, such as PandaX-4T, XENONnT, LZ, Borexino, and Super-Kamiokande~IV, We derive leading laboratory limits spanning keV to MeV scale. Below $2\times10^{20}\,\mathrm{Hz}$, liquid-xenon experiments constrain the characteristic strain $h_c$ to as low as $2.00\times10^{-27}$, while the larger neutrino-detector exposures yield limits reaching $2.81\times10^{-31}$. These results extend the laboratory reach of CAST and complement astronomical bounds. Our approach opens up searches at lower energies with low-threshold detectors such as CDEX and at higher energies with neutrino telescopes such as IceCube.</p></details>
-      </li>
-      <li class="paper">
-        <a class="paper-title" href="https://arxiv.org/abs/2612.21851">Solar Capture versus Direct Detection with a Light Mediator</a>
-        <span class="paper-authors">Gaurav Tomar</span>
-        <span class="paper-meta">
-          <a href="https://arxiv.org/abs/2612.21851">arXiv:2612.21851</a>
-          <a href="https://arxiv.org/pdf/2612.21851">PDF</a>
-          <span>hep-ph</span>
-          
-          <span class="tag">IceCube</span>
-        </span>
-        
-        <details><summary>Abstract</summary><p>We study the impact of a light mediator on dark matter-nucleon scattering within the non-relativistic effective field theory framework, and show that its effects on direct detection and solar capture can differ substantially. The mediator propagator is incorporated in both, and we combine the LZ and PICO-60 results with the IceCube limit on solar dark matter annihilation. In the contact interaction limit, for spin-independent operators, LZ provides the strongest constraints for all but the lightest dark matter masses, where PICO-60 dominates. However, a mediator with a mass below a few tens of MeV weakens the strongest limit by up to several orders of magnitude relative to the contact case. The LZ limits are relaxed more than the IceCube ones, since solar capture typically probes lower momentum transfers than xenon detectors. As a result, IceCube provides the strongest constraints on isospin-violating couplings over a range of dark matter masses above $20$ GeV, even for spin-independent interactions. We present the regions in the $(m_χ,m_φ)$ plane of dark matter and mediator masses, where each experiment provides the strongest constraint for each operator considered, along with the combined limits. A numerical tool for determining the strongest limits, including the associated matrix data, is publicly available at https://github.com/tomarphysics/solar-dd-light-mediator .</p></details>
-      </li>
-      <li class="paper">
-        <a class="paper-title" href="https://arxiv.org/abs/2612.22776">Towards a new probe of solar coronal fields via the daily cosmic-ray shadow</a>
-        <span class="paper-authors">Dylan M. H. Leung, John F. Beacom, Jung-Tsung Li, Annika H. G. Peter</span>
-        <span class="paper-meta">
-          <a href="https://arxiv.org/abs/2612.22776">arXiv:2612.22776</a>
-          <a href="https://arxiv.org/pdf/2612.22776">PDF</a>
+          <a href="https://arxiv.org/abs/2612.23772">arXiv:2612.23772</a>
+          <a href="https://arxiv.org/pdf/2612.23772">PDF</a>
           <span>astro-ph.HE</span>
+          <span class="score">Relevance 6/10</span>
           
-          <span class="tag">air shower</span>
         </span>
-        
-        <details><summary>Abstract</summary><p>Solar coronal magnetic fields, which shape the magnetic environment of the solar system, are not adequately understood. These fields also shape the solar cosmic-ray shadow, a deficit of Galactic cosmic rays caused by physical absorption and magnetic deflection. We develop the first detailed theoretical framework to predict the daily time dependence of the solar shadow, especially its morphology, which is irregular when not averaged over long time periods. Through a series of cosmic-ray backtracing simulations of increasing complexity, we show how different coronal magnetic structures affect the shadow morphology. We also show that these effects occur primarily within a narrow radial zone of the low corona, approximately 1.05--1.35$R_\odot$ for 1--100 TeV cosmic rays, with low-coronal loops playing an important role. Building on this, we develop a fast analytical forward calculation that adequately approximates our full calculation. Overall, our results show that the solar shadow could be a powerful new probe of coronal magnetic fields. Excitingly, the Large High Altitude Air Shower Observatory (LHAASO) has demonstrated the statistics needed to measure the daily solar shadow, though it does not yet have the angular resolution. A detector upgrade to better resolve Galactic gamma-ray sources would also have a high payoff in understanding solar coronal fields.</p></details>
+        <p class="summary">Using LHAASO proton, helium and all-particle spectra from 0.3 to 30 PeV, the authors test whether the cosmic-ray injection index of heavy nuclei depends linearly on charge. The charge-dependent form is indistinguishable on the all-particle spectrum but predicts a lower ln A above 5 PeV, which is significantly favored.</p><p class="why"><span>For my research:</span> Charge-dependent injection and ln A predictions bear directly on the cosmic-ray composition inputs I use in my MCEq prompt-flux runs.</p>
+        <details><summary>Abstract</summary><p>Diffusive shock acceleration predicts identical injection indices for all nuclei at a given rigidity, yet the element-resolved spectra from 10 GeV/n to 10 TeV/n, inverted through a propagation model, yield indices that increase approximately linearly with charge: (4.6 +/- 0.9) x 10^-3 from AMS-02 and (2.8 +/- 0.5) x 10^-3 from DAMPE. Above about 10 TeV/n no element-resolved data exist, leaving open whether the dependence persists into the knee. Using the LHAASO proton, helium and all-particle spectra between 0.3 and 30 PeV, we compare two forms of the heavy-element injection index: (i) a single index for C through Fe, and (ii) a linear dependence on charge, gamma = gamma_0 + kZ. In both cases the index is fixed by the all-particle spectrum alone, and the mean logarithmic mass ln A enters no fit, making it a blind test. The two descriptions are indistinguishable on the all-particle spectrum (Delta chi^2 = 0.8-2.6 in three hadronic interaction models), whereas their ln A predictions separate significantly above 5 PeV: the charge-dependent form predicts a lower ln A and reduces chi^2(ln A) by 83-128 (from 156-213 to 73-86). Letting the heavy elements follow helium exactly (k = 0) is excluded at Delta chi^2 &gt;= 87. Within our propagation model, we obtain k = (2.7 +/- 0.1 +/- 0.2) x 10^-3, consistent with the DAMPE inference and 2.1 sigma below the AMS-02 one; k varies by 9% across the three hadronic models. The charge dependence of the injection spectrum therefore persists in the knee region.</p></details>
       </li>
-    </ul>
-    <h3>Friday, 11 December 2026 <span class="count">3 papers</span></h3>
-    <ul class="papers">
+    </ol>
+    <h3>Monday, 14 December 2026 <span class="count">1 paper</span></h3>
+    <ol class="papers">
+      <li class="paper">
+        <a class="paper-title" href="https://arxiv.org/abs/2612.22566">Discrepancy between boron-to-carbon ratio and the spectra of primary cosmic rays</a>
+        <span class="paper-authors">Ankit Hariram Yadav, Satyendra Thoudam</span>
+        <span class="paper-meta">
+          <a href="https://arxiv.org/abs/2612.22566">arXiv:2612.22566</a>
+          <a href="https://arxiv.org/pdf/2612.22566">PDF</a>
+          <span>astro-ph.HE</span>
+          <span class="score">Relevance 6/10</span>
+          
+        </span>
+        <p class="summary">Shows that diffusion parameters fit to the boron-to-carbon ratio fail to reproduce primary cosmic-ray spectra above about 1 TeV/nucleon for protons through iron. Adding a nearby cosmic-ray source component, beyond source hardening, is proposed as a consistent fix.</p><p class="why"><span>For my research:</span> If this propagation tension holds, the primary spectra I use as inputs for atmospheric flux calculations would need revisiting.</p>
+        <details><summary>Abstract</summary><p>New space-based measurements of cosmic rays up to energies of $\sim\,10^5$ GeV/nucleon by the AMS-02, CALET and DAMPE experiments have revealed puzzling features in the energy spectra and secondary-to-primary flux ratios of cosmic rays. Within a standard diffusion model of cosmic-ray propagation in the Galaxy, we show that propagation parameters determined from the observed boron-to-carbon ratio fail to reproduce the measured spectra above $\sim\,10^3$ GeV/nucleon, in contrast to general predictions. This result follows from a comprehensive analysis of multiple cosmic-ray species from protons to iron combined with the boron-to-carbon ratio within a Bayesian framework using Markov Chain Monte Carlo technique. We demonstrate that introducing a rigidity dependent hardening in the source spectrum does not resolve the discrepancy consistently across all species. We find that the inclusion of a nearby cosmic-ray component, in addition to the source hardening, offers a plausible solution to this issue while simultaneously explaining all the observed spectral features up to $\sim\,2\times 10^5$ GeV/nucleon.</p></details>
+      </li>
+    </ol>
+    <h3>Friday, 11 December 2026 <span class="count">2 papers</span></h3>
+    <ol class="papers">
       <li class="paper">
         <a class="paper-title" href="https://arxiv.org/abs/2612.18775">Observation of PeV-scale cosmic rays with the EUSO-SPB2 Cherenkov Telescope</a>
         <span class="paper-authors">J. H. Adams, D. Allard, P. Alldredge, L. Anchordoqui, A. Anzalone, M. Bagheri and 89 more</span>
@@ -116,10 +107,10 @@
           <a href="https://arxiv.org/abs/2612.18775">arXiv:2612.18775</a>
           <a href="https://arxiv.org/pdf/2612.18775">PDF</a>
           <span>astro-ph.HE</span>
+          <span class="score">Relevance 8/10</span>
           
-          <span class="tag">air shower</span><span class="tag">suborbital</span><span class="tag">EUSO</span><span class="tag">POEMMA</span><span class="tag">author you follow</span>
         </span>
-        
+        <p class="summary">Reports detection of PeV cosmic-ray air showers via beamed Cherenkov light with the first silicon-photomultiplier Cherenkov camera flown on a scientific balloon. Five candidate events near 7.8 PeV give a flux consistent with ground-based measurements, demonstrating the suborbital EAS Cherenkov technique.</p><p class="why"><span>For my research:</span> This validates the suborbital Cherenkov air-shower technique relevant to POEMMA and EUSO, and to my balloon-borne background estimates.</p>
         <details><summary>Abstract</summary><p>The science goals of the Extreme Universe Space Observatory on a Super Pressure Balloon 2 (EUSO-SPB2) are to search for upward-moving extensive air showers sourced from tau-neutrino interactions in the Earth and to demonstrate the detection of cosmic-ray extensive air showers (EAS) from a near-space environment. We focus here on the detection of beamed Cherenkov light from cosmic-ray EAS using the first silicon-photomultiplier (SiPM) Cherenkov camera flown on a scientific balloon. We demonstrate this new technique to measure EAS at the PeV energy scale using devices suitable for future space missions such as Terzina and the Probe of Extreme Multi-Messenger Astrophysics (POEMMA). EUSO-SPB2 was launched from Wanaka, New Zealand, in May 2023 and was terminated unexpectedly after less than 37 hours. Near the end of the flight, at 22 km altitude, the Cherenkov Telescope was pointed above the Earth&#x27;s limb and accumulated about 33 min of live time. An end-to-end simulation of 9.17 x 10^6 throws of cosmic-ray EAS gave an estimated effective aperture of 0.52 +/- 0.03 km^2 sr at 100 PeV. The weighted mean of the published all-particle cosmic-ray spectra at this aperture yields an expectation of 6.4 events. A search of the data results in five candidate cosmic-ray events. Interpreted as a signal measurement, the five events give a cosmic-ray flux E^3 J(E) = (2.9 +1.6/-1.3 (stat) +0.7/-0.6 (sys)) x 10^6 GeV^2 m^-2 s^-1 sr^-1 at 7.8 PeV, consistent within statistical uncertainty with the mean flux of (3.68 +/- 0.11) x 10^6 GeV^2 m^-2 s^-1 sr^-1 measured by ground-based experiments at the same energy. This measurement of cosmic-ray events from a half-hour observation is the first demonstration of the suborbital EAS Cherenkov detection technique.</p></details>
       </li>
       <li class="paper">
@@ -129,83 +120,15 @@
           <a href="https://arxiv.org/abs/2612.18558">arXiv:2612.18558</a>
           <a href="https://arxiv.org/pdf/2612.18558">PDF</a>
           <span>hep-ex</span>
+          <span class="score">Relevance 6/10</span>
           
-          <span class="tag">IceCube</span><span class="tag">author you follow</span>
         </span>
-        
+        <p class="summary">Uses 10 years of IceCube data, combining track and shower events, to measure the averaged neutrino-nucleon DIS cross section from 750 GeV to 10 PeV. The measurement uses both atmospheric and astrophysical neutrinos and reaches sub-10% precision up to 200 TeV.</p><p class="why"><span>For my research:</span> IceCube atmospheric and astrophysical spectra depend on this cross section, so I should check whether it affects my flux and background comparisons.</p>
         <details><summary>Abstract</summary><p>High-energy neutrinos are attenuated by the Earth in proportion to their interaction cross section, making our planet a natural laboratory for probing neutrino-nucleon scattering. We present a measurement of the averaged neutrino/antineutrino-nucleon deep-inelastic scattering cross section from 750 GeV to 10 PeV using 10 years of IceCube data. Our result connects measurements at accelerators and high-energy neutrino observatories using a sample of both atmospheric and astrophysical neutrinos. By combining (statistically independent) track-like and shower-like event selections, we achieve sub-10% precision up to 200 TeV and leading constraints up to 10 PeV.</p></details>
       </li>
-      <li class="paper">
-        <a class="paper-title" href="https://arxiv.org/abs/2612.18488">Global fit analysis of neutrino oscillations in the JUNO era</a>
-        <span class="paper-authors">M. Beccaria, D. V. Forero, P. Martínez-Miravé, C. A. Ternes, M. Tórtola, J. W. F. Valle</span>
-        <span class="paper-meta">
-          <a href="https://arxiv.org/abs/2612.18488">arXiv:2612.18488</a>
-          <a href="https://arxiv.org/pdf/2612.18488">PDF</a>
-          <span>hep-ph</span>
-          
-          <span class="tag">IceCube</span>
-        </span>
-        
-        <details><summary>Abstract</summary><p>We present a three-flavour global fit to neutrino oscillation data, updated as of December 2026. The solar analysis uses an updated state-of-the-art solar model. We include new reactor results from SNO+ and JUNO, with JUNO now giving most of the fit&#x27;s sensitivity to $Δm^2_{21}$ and $θ_{12}$, as well as the final data releases of Daya Bay and RENO. We also update the long-baseline analyses of T2K, NOvA and MINOS, and include recent atmospheric data from IceCube DeepCore and Super-Kamiokande. We obtain improved determinations of $Δm^2_{21}$, $θ_{12}$, $θ_{13}$ and $|Δm^2_{31}|$. The data favour the second octant of $θ_{23}$, with the first octant disfavoured at only slightly above $1σ$ ($2σ$) for normal (inverted) ordering. The CP phase has its best fit at $δ= 1.08π$ ($1.54π$) for normal (inverted) ordering. Normal mass ordering is favoured over inverted ordering with $Δχ^2 = 14.1$, a nominal $3.8σ$. Adding JUNO data significantly strengthens this preference, because the determinations of the atmospheric mass splitting agree better for normal ordering.</p></details>
-      </li>
-    </ul>
-    <h3>Thursday, 10 December 2026 <span class="count">1 paper</span></h3>
-    <ul class="papers">
-      <li class="paper">
-        <a class="paper-title" href="https://arxiv.org/abs/2612.17079">New interactions of high-energy cosmic neutrinos: From the Hubble scale to Earth</a>
-        <span class="paper-authors">Mauricio Bustamante, Maria Petropavlova, Sudipta Das, Sanjib Kumar Agarwalla</span>
-        <span class="paper-meta">
-          <a href="https://arxiv.org/abs/2612.17079">arXiv:2612.17079</a>
-          <a href="https://arxiv.org/pdf/2612.17079">PDF</a>
-          <span>hep-ph</span>
-          
-          <span class="tag">IceCube</span>
-        </span>
-        
-        <details><summary>Abstract</summary><p>High-energy astrophysical neutrinos reach the Earth with TeV-PeV energies after trips of up to gigaparsecs, over which the effects of new neutrino interactions can build up. A new mediator acts on these neutrinos through the potential of ordinary matter, through its decays and those of neutrinos, and through collisions with relic neutrinos. Since these effects depend on where they occur, we transport the neutrinos, for the first time, through extragalactic space, the Milky Way, past the Sun, and through the Earth, with all three processes together. We do so for mediator masses from $10^{-30}$~eV to 1~GeV, in three classes of models: the lepton-number symmetries $L_e - L_μ$ and $L_e - L_τ$, a dark portal, and secret neutrino interactions. We compare our predictions with the flavor composition and spectrum measured by IceCube to find limits on these models that are up to 10 orders of magnitude weaker than previous ones, which did not compute the full transport. Future telescopes could strengthen them by factors of 2-70, but will not alter this conclusion.</p></details>
-      </li>
-    </ul>
-    <h3>Wednesday, 9 December 2026 <span class="count">7 papers</span></h3>
-    <ul class="papers">
-      <li class="paper">
-        <a class="paper-title" href="https://arxiv.org/abs/2612.14500">Gravitational Mass Spectrometry of Dark Matter via Atmospheric Neutrino Tomography of Earth&#x27;s Core</a>
-        <span class="paper-authors">Bipin Singh Koranga, Vivek Kumar Nautiyal</span>
-        <span class="paper-meta">
-          <a href="https://arxiv.org/abs/2612.14500">arXiv:2612.14500</a>
-          <a href="https://arxiv.org/pdf/2612.14500">PDF</a>
-          <span>hep-ph</span>
-          
-          <span class="tag">IceCube</span><span class="tag">KM3NeT</span>
-        </span>
-        
-        <details><summary>Abstract</summary><p>Quantifying the particle mass of dark matter (DM) that primarily interacts with the neutrino sector presents a significant experimental obstacle, since astrophysical and cosmological investigations only limit cumulative scattering rates, while colliders or nuclear-recoil experiments are oblivious to neutrinophilic dark sectors. We formulate the general theorem of gravitational thermodynamics: any celestial entity in hydrostatic equilibrium functions as a Boltzmann-weighted gravitational mass spectrometer, trapping asymmetric dark matter within an isothermal Gaussian core, where the scale height $\rth\propto\sqrt{T_c/(ρ_c\mchi)}$ is exclusively determined by the dark matter particle mass $\mchi$. When linked to active neutrinos through a light mediator, this core-bound group produces a localized matter potential that creates a mass-dependent zenith-angle interference horizon $\thedge\approx\arcsin(\rth/\Rearth)$ for multi-GeV atmospheric neutrinos passing through the geocenter. Employing continuous geophysical Earth models, an anomaly-free $U(1)_{L_μ-L_τ}$ benchmark aligned with early-Universe cosmology, and topology-resolved detector simulations that account for non-Gaussian angular tails and correlated flux systematics, we demonstrate that the combined 6-year exposures of IceCube-Upgrade and KM3NeT/ORCA resolve $N_χ$--$κ$--$\mchi$ and CP-phase degeneracies, simultaneously determine the electron density of Earth&#x27;s inner core $\rhoIC Y_e$, investigate effective couplings down to $κ=4.5\times10^{-17}\,\mathrm{eV^{-2}}$, exclude a uniform step-density core profile at $2.8σ$ ($Δχ^2=7.9$), and accurately reconstruct $\mchi$ to within 25\% precision</p></details>
-      </li>
-      <li class="paper">
-        <a class="paper-title" href="https://arxiv.org/abs/2612.15858">A Comparison of Machine-Learning Methods to Identify Rare PeV Cosmic-Ray Photons in Simulated Fluorescence-Detector Data</a>
-        <span class="paper-authors">Anna Lynne Christopherson, Jamie Zvirzdin, Lucas Pavlicek, Robert John D&#x27;Avignon, Charles Jui</span>
-        <span class="paper-meta">
-          <a href="https://arxiv.org/abs/2612.15858">arXiv:2612.15858</a>
-          <a href="https://arxiv.org/pdf/2612.15858">PDF</a>
-          <span>astro-ph.HE</span>
-          
-          <span class="tag">air shower</span>
-        </span>
-        
-        <details><summary>Abstract</summary><p>Recent detections of PeV gamma rays from Galactic sources have motivated searches for cosmic-ray photon primaries in fluorescence-detector (FD) data. However, identifying these rare events in datasets is challenging because photon-induced showers and hadronic air showers overlap in reconstructed observables. Machine-learning methods allow us to combine correlated shower features, but the classification performance and reproducibility of these models must be validated before applying them to real data. In this work, we created a simulated FD dataset designed to reproduce reconstructed feature distributions under controlled conditions. We trained decision trees, ensemble methods (random forest and AdaBoost), and two fully connected neural networks (FCNNs) on this dataset, with one FCNN developed with generative-AI assistance and one without. We then evaluated their performance and reproducibility in a separate computing environment. We find that random forests provide the highest precision and strong background rejection, with unchanged aggregate performance across repeated runs on separate hardware. In contrast, the neural network built without AI assistance achieves the highest recall and balanced accuracy but shows a larger shift between repeated runs than the tree-based methods. These results establish practical benchmarks for machine-learning approaches to fluorescence-detector photon searches.</p></details>
-      </li>
-      <li class="paper">
-        <a class="paper-title" href="https://arxiv.org/abs/2612.15653">Multi-messenger probes of heavy dark matter in intermediate-mass black hole spikes</a>
-        <span class="paper-authors">Roberto Caiozzo, Takuya Okawa, Piero Ullio</span>
-        <span class="paper-meta">
-          <a href="https://arxiv.org/abs/2612.15653">arXiv:2612.15653</a>
-          <a href="https://arxiv.org/pdf/2612.15653">PDF</a>
-          <span>astro-ph.HE</span>
-          
-          <span class="tag">IceCube</span>
-        </span>
-        
-        <details><summary>Abstract</summary><p>Intermediate mass black holes (IMBHs) wandering in the Galactic halo could be surrounded by dense dark matter (DM) spikes, providing very bright sources of DM annihilation products. Such spikes are particularly promising targets for indirect searches for super heavy DM, since annihilation-induced depletion of their innermost regions can lead to a milder suppression of the signal with increasing DM mass than for conventional targets. We investigate the prospects for detecting gamma-ray and neutrino point sources associated with a Galactic population of IMBHs, modeled using a mock catalogue of Milky Way analogues from the EAGLE simulations, estimating the projected sensitivities of LHAASO and IceCube. Within the adopted population scenario, annihilation cross sections as small as $\mathcal{O}(10^{-32})\,{\rm cm}^3\,{\rm s}^{-1}$ can be probed for PeV-scale DM, well below the characteristic partial-wave unitarity benchmark. Gamma-ray searches generally provide the largest reach, while neutrino observations offer complementary sensitivity, particularly to leptonic final states. We discuss the robustness of these results against uncertainties in spike formation and compare them with searches targeting spikes around supermassive black holes. Our findings motivate dedicated multi-messenger searches for this population of exotic sources, opening a new window onto super heavy DM.</p></details>
-      </li>
+    </ol>
+    <h3>Wednesday, 9 December 2026 <span class="count">1 paper</span></h3>
+    <ol class="papers">
       <li class="paper">
         <a class="paper-title" href="https://arxiv.org/abs/2612.15108">Superheavy Dark Matter Decaying through Clockwork-Suppressed Portal - Probing &quot;$ν$-Nightmare Dark Matter&quot; with KM3-230213A?</a>
         <span class="paper-authors">O. Deligny</span>
@@ -213,55 +136,16 @@
           <a href="https://arxiv.org/abs/2612.15108">arXiv:2612.15108</a>
           <a href="https://arxiv.org/pdf/2612.15108">PDF</a>
           <span>hep-ph</span>
+          <span class="score">Relevance 6/10</span>
           
-          <span class="tag">IceCube</span>
         </span>
-        
+        <p class="summary">The authors propose a superheavy fermion dark matter model whose clockwork-suppressed decay produces only neutrinos. They derive Auger and IceCube lifetime limits and find the KM3-230213A event is in tension with them by a factor of about two to a few tens.</p><p class="why"><span>For my research:</span> The neutrino-only, cutoff spectrum and KM3NeT event are relevant to my UHE neutrino checks, though the dark matter model is outside my prompt-flux work.</p>
         <details><summary>Abstract</summary><p>We present a model of superheavy dark matter in which the feeble coupling responsible for its lifetime emerges from the clockwork mechanism. The dark matter particle is a fermion $χ$ of mass $M_χ\sim10^9$~GeV, identified with the chiral mode of a clockwork chain that is exponentially localised at one end, the mass being generated by a Majorana term at that end, whereas the decay products are located at the opposite end. Its effective coupling is consequently suppressed exponentially with the length of the chain, starting from fundamental parameters of order one. A $Z_2$ symmetry, the locality of the interactions and an approximate lepton-number symmetry forbid the faster decay channels, and no hierarchy problem is generated for the Higgs mass. The dominant decay channel produces a right-handed neutrino and a light pseudo-Goldstone scalar, with no Standard Model particles in the final state, and hence no electroweak or QCD cascade and no gamma ray. Active neutrinos appear only through the oscillation of the pseudo-Dirac right-handed neutrinos over cosmological distances. The model therefore provides a testable framework for a neutrino-only, extragalactic and isotropic signal with a cut-off at $E=M_χ/2$. We derive the constraints from the Pierre Auger Observatory and IceCube in the lifetime--mass plane, $τ_χ\gtrsim10^{20}$~yr, and we apply the framework to the ultra-high-energy event KM3-230213A. The flux inferred from this single event is in tension with these limits, by a factor ranging from about two to a few tens depending on the matching procedure and on the parameter choices.</p></details>
       </li>
-      <li class="paper">
-        <a class="paper-title" href="https://arxiv.org/abs/2612.15658">Swallowed by the Sun: Neutrino Signals from Dark Matter Absorption</a>
-        <span class="paper-authors">Sulagna Bhattacharya, Anupam Ray</span>
-        <span class="paper-meta">
-          <a href="https://arxiv.org/abs/2612.15658">arXiv:2612.15658</a>
-          <a href="https://arxiv.org/pdf/2612.15658">PDF</a>
-          <span>hep-ph</span>
-          
-          <span class="tag">IceCube</span>
-        </span>
-        
-        <details><summary>Abstract</summary><p>We introduce dark matter absorption on celestial bodies as a novel probe for dark matter detection. Dark matter particles from the Galactic halo, while transiting through the solar interior, can be absorbed by solar electrons via $χ+ e \to ν+ e$, producing a mono-energetic neutrino with energy set by the dark matter mass - a sharp spectral signature pointing directly at the Sun and detectable at terrestrial neutrino observatories. We search for this neutrino line with Super-Kamiokande and IceCube data and find no statistically significant excess from the solar direction, placing significant constraints on the dark matter absorption cross section across the MeV - GeV mass range. This absorption mechanism is notably distinct from the canonical solar capture-annihilation paradigm in two key respects: it produces a signal even for non-annihilating dark matter, and remains efficient well below the $\sim 4$ GeV evaporation threshold that renders conventional solar searches insensitive to sub-GeV candidates. We further demonstrate that future observations of cold neutron stars with next-generation telescopes provide strong and complementary sensitivity to this absorption mechanism, probing parameter space inaccessible to solar searches. Taken together, our results establish stellar absorption as a powerful new window to hunt for dark matter.</p></details>
-      </li>
-      <li class="paper">
-        <a class="paper-title" href="https://arxiv.org/abs/2612.15834">Towards Inclusive Nucleon and Dinucleon Decay Searches with Neutrino Telescopes</a>
-        <span class="paper-authors">Matheus Hostert, Stephan A. Meighen-Berger, Linyan Wan</span>
-        <span class="paper-meta">
-          <a href="https://arxiv.org/abs/2612.15834">arXiv:2612.15834</a>
-          <a href="https://arxiv.org/pdf/2612.15834">PDF</a>
-          <span>hep-ph</span>
-          
-          <span class="tag">neutrino telescope</span>
-        </span>
-        
-        <details><summary>Abstract</summary><p>Optical modules with many photomultipliers are becoming standard in the next generation of neutrino telescopes. We argue that each such module can act as a standalone detector for nucleon decay signals from within a few meters, and that thousands of these modules, as deployed in neutrino telescopes, add up to a target mass comparable to the largest underground neutrino detectors. Because the light from the GeV signals is detected without reconstructing the final state, this method is naturally an inclusive search for baryon number violation and related signals. We find that nucleon decays light more of a module&#x27;s photomultipliers than ambient radioactivity, and with a comprehensive background simulation of this and other backgrounds, we find sensitivities to nucleon lifetimes of up to $10^{33}$ years in ten years, above the existing limits for many decay modes. Realizing this potential requires dedicated work on muon vetoes, triggering, and optical modeling but, if successful, could open a new frontier for rare-event searches at low energies.</p></details>
-      </li>
-      <li class="paper">
-        <a class="paper-title" href="https://arxiv.org/abs/2612.15630">VERITAS observations of blazar PKS 0446+11 coincident with astrophysical neutrino candidate IceCube-240105A</a>
-        <span class="paper-authors">W. Benbow, N. R. Bond, Y. Chen, N. B. Y. Chin, J. L. Christiansen, A. J. Chromey and 44 more</span>
-        <span class="paper-meta">
-          <a href="https://arxiv.org/abs/2612.15630">arXiv:2612.15630</a>
-          <a href="https://arxiv.org/pdf/2612.15630">PDF</a>
-          <span>astro-ph.HE</span>
-          
-          <span class="tag">IceCube</span>
-        </span>
-        
-        <details><summary>Abstract</summary><p>We report on VERITAS observations of the IceCube-240105A region and the nearby flaring blazar PKS 0446+11. No significant gamma-ray excess was observed in the direction of PKS 0446+11 during 5.6 hours of VERITAS observations on 6, 11, and 12 January 2024 following the IceCube-240105A event. We report gamma-ray flux upper limits for PKS 0446+11.</p></details>
-      </li>
-    </ul>
+    </ol>
     <details class="watching">
       <summary>What the bot looks for</summary>
-      <p>Keywords: prompt atmospheric, prompt neutrino, prompt muon, prompt lepton, atmospheric lepton, atmospheric muon, atmospheric neutrino flux, intrinsic charm, charm production, charm hadroproduction, MCEq, cascade equation, air shower, muon puzzle, sub-orbital, suborbital, balloon-borne, EUSO, POEMMA, PUEO, neutrino telescope, IceCube, KM3NeT, Forward Physics Facility.<br>Authors: Reno, Garzelli, Sigl, Fedynitch, Diksha Garg.</p>
+      <p>Claude shows papers it rates 6/10 or higher, plus every paper by an author I follow. The keywords below are hints for Claude.<br>Keywords: prompt atmospheric, prompt neutrino, prompt muon, prompt lepton, atmospheric lepton, atmospheric muon, atmospheric neutrino flux, intrinsic charm, charm production, charm hadroproduction, MCEq, cascade equation, air shower, muon puzzle, sub-orbital, suborbital, balloon-borne, EUSO, POEMMA, PUEO, neutrino telescope, IceCube, KM3NeT, Forward Physics Facility.<br>Authors: Reno, Garzelli, Sigl, Fedynitch, Diksha Garg.</p>
     </details>
   </div>
 </section>
