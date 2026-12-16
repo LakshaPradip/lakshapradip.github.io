@@ -3,6 +3,6 @@
      To change the letter, replace ν with your initials (e.g. AB) and
      make font-size smaller (about 28) if it is two letters. -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#0c1222"/>
-  <text x="32" y="45" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="40" fill="#8fb7ff">ν</text>
+  <rect width="64" height="64" rx="14" fill="#14100c"/>
+  <text x="32" y="45" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="40" fill="#f2b45a">ν</text>
 </svg>

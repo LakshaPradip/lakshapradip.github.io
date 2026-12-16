@@ -515,12 +515,10 @@ def render_page(memory, settings, shared, now_local, next_search):
   <title>Conferences | {esc(owner)}</title>
   <meta name="robots" content="noindex">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=STIX+Two+Text:ital,wght@0,400;0,600;1,400&display=swap">
   <link rel="stylesheet" href="style.css">
   <style>
-    .block h3 {{ margin-top: 32px; }}
+    .page > h3 {{ margin-top: 36px; }}
+    .source-note {{ font-family: var(--font-ui); font-size: 13.5px; color: var(--muted); margin-top: 36px; }}
     .conf {{ padding: 20px 0 22px; border-bottom: 1px solid var(--line); }}
     .conf:last-of-type {{ border-bottom: 0; }}
     .conf h3 {{ margin: 0; font-size: 19px; line-height: 1.35; }}
@@ -548,7 +546,6 @@ def render_page(memory, settings, shared, now_local, next_search):
     .pending {{ color: var(--muted); font-size: 16px; margin: 10px 0 0; }}
     details.others, details.about {{ margin-top: 28px; }}
     summary {{ cursor: pointer; font-family: var(--font-ui); font-size: 15px; color: var(--accent); }}
-    .topbar-links a[aria-current] {{ color: var(--text); }}
     @media (max-width: 720px) {{
       .dl {{ grid-template-columns: minmax(0, 1fr) auto; }}
       .dl > span:nth-child(2) {{ grid-column: 1 / -1; grid-row: 2; }}
@@ -556,20 +553,14 @@ def render_page(memory, settings, shared, now_local, next_search):
   </style>
 </head>
 <body>
+<div class="layout">
 
-<header class="topbar">
-  <a class="topbar-name" href="index.html">{esc(owner)}</a>
-  <nav class="topbar-links" aria-label="Pages">
-    <a href="index.html">Home</a>
-    <a href="arxiv.html">arXiv digest</a>
-    <a href="conferences.html" aria-current="page">Conferences</a>
-  </nav>
-</header>
+  <!-- The top bar, sidebar and footer come from sidebar.js (same on every page). -->
+  <header class="topbar" id="topbar"></header>
+  <aside class="sidebar" id="sidebar"></aside>
 
-<main>
-<section class="block" id="conferences">
-  <h2>Conferences</h2>
-  <div class="block-body">
+  <main class="page">
+    <h1 class="page-title">Conferences</h1>
     <p class="note">
       Upcoming conferences, workshops and schools on my research topics. Once a week Claude collects them
       from INSPIRE-HEP and the web, reads each meeting's website, and notes the deadlines for talks and posters.
@@ -588,13 +579,11 @@ def render_page(memory, settings, shared, now_local, next_search):
       and from websites listed in conference-bot/settings.txt. Claude Haiku reads each website and only
       reports dates it found there, but it can still misread a page.</p>
     </details>
-  </div>
-</section>
-</main>
+    <p class="source-note">Conference data from INSPIRE-HEP and the meetings' own websites.</p>
+  </main>
 
-<footer class="footer">
-  <p>Conference data from INSPIRE-HEP and the meetings' own websites.</p>
-</footer>
+  <footer class="footer" id="footer"></footer>
+</div>
 
 <script>
   // Updates "in N days" each time the page is opened.
@@ -611,6 +600,9 @@ def render_page(memory, settings, shared, now_local, next_search):
     }}
   }}
 </script>
+<!-- sidebar.js builds the sidebar, top bar and footer; space.js draws the night sky. -->
+<script src="sidebar.js"></script>
+<script src="space.js"></script>
 
 </body>
 </html>

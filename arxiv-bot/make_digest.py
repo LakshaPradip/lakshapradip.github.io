@@ -425,9 +425,6 @@ def render_page(memory, settings, now_local, claude_on, minimum=7):
   <!-- keeps this reading list out of Google, so searches for your name show your main page -->
   <meta name="robots" content="noindex">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=STIX+Two+Text:ital,wght@0,400;0,600;1,400&display=swap">
   <link rel="stylesheet" href="style.css">
   <style>
     .papers {{ margin: 0 0 8px; padding-left: 2em; }}
@@ -451,28 +448,21 @@ def render_page(memory, settings, now_local, claude_on, minimum=7):
     details p {{ font-size: 16.5px; color: var(--muted); margin: 8px 0 0; }}
     .count {{ font-family: var(--font-ui); font-size: 14px; font-weight: 400; color: var(--muted); margin-left: 8px; }}
     .empty {{ color: var(--muted); }}
-    .block h3:first-of-type {{ margin-top: 28px; }}
-    .topbar-links a[aria-current] {{ color: var(--text); }}
+    .page h3:first-of-type {{ margin-top: 28px; }}
+    .source-note {{ font-family: var(--font-ui); font-size: 13.5px; color: var(--muted); margin-top: 36px; }}
   </style>
   <script>window.MathJax = {{ tex: {{ inlineMath: [['$', '$'], ['\\\\(', '\\\\)']] }} }};</script>
   <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
 </head>
 <body>
+<div class="layout">
 
-<header class="topbar">
-  <a class="topbar-name" href="index.html">{esc(owner)}</a>
-  <nav class="topbar-links" aria-label="Pages">
-    <a href="index.html">Home</a>
-    <a href="index.html#publications">Publications</a>
-    <a href="arxiv.html" aria-current="page">arXiv digest</a>
-    <a href="conferences.html">Conferences</a>
-  </nav>
-</header>
+  <!-- The top bar, sidebar and footer come from sidebar.js (same on every page). -->
+  <header class="topbar" id="topbar"></header>
+  <aside class="sidebar" id="sidebar"></aside>
 
-<main>
-<section class="block" id="arxiv">
-  <h2>arXiv digest</h2>
-  <div class="block-body">
+  <main class="page">
+    <h1 class="page-title">arXiv digest</h1>
     <p class="note">
       {intro}
       Updated {stamp}.
@@ -482,14 +472,15 @@ def render_page(memory, settings, now_local, claude_on, minimum=7):
       <summary>What the bot looks for</summary>
       <p>{criteria}<br>Keywords: {keyword_list}.<br>Authors: {author_list}.</p>
     </details>
-  </div>
-</section>
-</main>
+    <p class="source-note">Paper titles, authors and abstracts come from arXiv.org.</p>
+  </main>
 
-<footer class="footer">
-  <p>Paper titles, authors and abstracts come from arXiv.org.</p>
-</footer>
+  <footer class="footer" id="footer"></footer>
+</div>
 
+<!-- sidebar.js builds the sidebar, top bar and footer; space.js draws the night sky. -->
+<script src="sidebar.js"></script>
+<script src="space.js"></script>
 </body>
 </html>
 """

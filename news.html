@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<!--
+  =====================================================================
+   news.html  (news items, newest at the top)
+  =====================================================================
+   Newest item at the top. Each item is a date and one sentence.
+
+   The sidebar (photo, links, menu, contact), the top bar and the
+   footer are the same on every page. They come from sidebar.js, so
+   change them there, not here. The colours and fonts are in style.css.
+   New to HTML? There is a short guide at the top of index.html.
+  =====================================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- The text on the browser tab and in Google results -->
+  <title>News | Laksha Pradip Das</title>
+  <meta name="description" content="News of Laksha Pradip Das, PhD student in physics at the University of Iowa.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="layout">
+
+  <!-- Filled in by sidebar.js: the same on every page. -->
+  <header class="topbar" id="topbar"></header>
+  <aside class="sidebar" id="sidebar"></aside>
+
+  <main class="page">
+    <h1 class="page-title">News</h1>
+
+    <ul class="rows">
+
+      <!-- COPY FROM HERE (one news item) -->
+      <li>
+        <span class="label">Oct 2026</span>
+        <span>Our paper on atmospheric pion, kaon and muon fluxes for sub-orbital experiments
+          is published in <a href="https://doi.org/10.1016/j.astropartphys.2026.103279"><em>Astroparticle Physics</em></a>.</span>
+      </li>
+      <!-- TO HERE -->
+
+      <!-- COPY FROM HERE (one news item) -->
+      <li>
+        <span class="label">Sep 2026</span>
+        <span>Our paper on the role of charm and unflavored mesons in prompt atmospheric lepton fluxes
+          is published in <a href="https://doi.org/10.1007/JHEP09(2026)066"><em>Journal of High Energy Physics</em></a>.</span>
+      </li>
+      <!-- TO HERE -->
+
+      <li>
+        <span class="label">Jun 2026</span>
+        <span>Presented posters at Neutrino 2026 in Irvine and at the
+          17th International Neutrino Summer School in Santa Barbara.</span>
+      </li>
+
+      <li>
+        <span class="label">Dec 2025</span>
+        <span>New preprint on the role of charm and unflavored mesons in prompt
+          atmospheric lepton fluxes: <a href="https://arxiv.org/abs/2512.17886">arXiv:2512.17886</a>.</span>
+      </li>
+
+      <li>
+        <span class="label">Jul 2025</span>
+        <span>Gave an invited talk at DESY in Hamburg, and talks at ICRC 2025 in Geneva
+          and the PhD Summer School on Neutrinos in Copenhagen.</span>
+      </li>
+
+    </ul>
+
+  </main>
+
+  <footer class="footer" id="footer"></footer>
+</div>
+
+<!-- sidebar.js builds the sidebar, top bar and footer; space.js draws the night sky. -->
+<script src="sidebar.js"></script>
+<script src="space.js"></script>
+</body>
+</html>

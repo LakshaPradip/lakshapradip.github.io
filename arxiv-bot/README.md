@@ -84,7 +84,7 @@ Changing the settings affects papers from the next run on. Papers the bot alread
 ## Good to know
 
 - **When it runs:** every day at about 4:37 AM Iowa time. GitHub sometimes starts scheduled runs a bit late. arXiv announces new papers Sunday to Thursday evenings, so Saturday and Sunday mornings usually say "No new matches today".
-- **Putting it in your site's menu:** the page isn't linked from your main page yet. To add it, open `index.html`, find the MENU BAR section, and add this line with the other menu links: `<a href="arxiv.html">arXiv digest</a>`
+- **Where it shows on your site:** the top bar of every page links to it. That link is set in `sidebar.js` (`TOP_LINKS`), and the page uses the same sidebar as the rest of your site.
 - **Google:** the page asks search engines not to list it, so searching for your name still shows your main page first.
 - **Pausing it:** in `settings.txt`, set `collect papers = no`. Your website keeps publishing as normal. Don't disable the whole workflow on the Actions tab: it also publishes your website.
 - **If GitHub pauses it:** GitHub can switch off scheduled runs in a repository that has had no activity for 60 days. If it emails you about this, open the **Actions** tab, click the workflow, and click **Enable workflow**.

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<!--
+  =====================================================================
+   research.html  (your research overview and projects)
+  =====================================================================
+   A short overview paragraph, then one block per project.
+
+   The sidebar (photo, links, menu, contact), the top bar and the
+   footer are the same on every page. They come from sidebar.js, so
+   change them there, not here. The colours and fonts are in style.css.
+   New to HTML? There is a short guide at the top of index.html.
+  =====================================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- The text on the browser tab and in Google results -->
+  <title>Research | Laksha Pradip Das</title>
+  <meta name="description" content="Research of Laksha Pradip Das, PhD student in physics at the University of Iowa.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <!-- MathJax: turns LaTeX like $\nu_\mu$ into proper math. -->
+  <script>window.MathJax = { tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] } };</script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div class="layout">
+
+  <!-- Filled in by sidebar.js: the same on every page. -->
+  <header class="topbar" id="topbar"></header>
+  <aside class="sidebar" id="sidebar"></aside>
+
+  <main class="page">
+    <h1 class="page-title">Research</h1>
+
+
+    <!-- Overview of your research interests -->
+    <p>
+      My interests are cosmic-ray physics, high-energy neutrinos and astroparticle
+      physics. When cosmic rays hit air nuclei they produce hadrons whose decays
+      feed the atmospheric muon and neutrino fluxes. I calculate these fluxes with
+      cascade equations, mainly using the code MCEq (Matrix Cascade Equations).
+    </p>
+
+    <!-- COPY FROM HERE (one research project) -->
+    <article class="project">
+      <h3>Intrinsic charm and prompt atmospheric leptons</h3>
+      <p>
+        At very high energies ($10^4$ to $10^6$ GeV) the atmospheric muon spectrum
+        measured by IceCube hardens, a sign of a prompt component from short-lived
+        hadrons. I implement models of intrinsic charm in the colliding nucleons
+        (Brodsky-Hoyer-Peterson-Sakai and a Regge ansatz) in MCEq, and study how they
+        raise the prompt muon flux together with the prompt muon-neutrino flux, which
+        IceCube constrains. Our latest work adds the contribution of light unflavored
+        mesons such as $\eta$ and $\rho^0$ to the prompt muon flux.
+      </p>
+      <!-- OPTIONAL FIGURE: save a picture in the images folder, then remove
+           the comment marks around the next line and change the file name.
+      <img src="images/project1.png" alt="Short description of the figure">
+      -->
+    </article>
+    <!-- TO HERE -->
+
+    <article class="project">
+      <h3>Atmospheric backgrounds for sub-orbital neutrino telescopes</h3>
+      <p>
+        Balloon-borne and space-based telescopes search for the Cherenkov, fluorescence
+        and radio emission of air showers from high-energy cosmic rays and neutrinos.
+        Atmospheric pions, kaons and muons that hit the detector directly can mimic or
+        hide these signals. Using coupled cascade equations, we calculate these fluxes
+        at different altitudes, resolved in angle and energy.
+      </p>
+    </article>
+
+    <article class="project">
+      <h3>MSc thesis: bulk reconstruction of gauge fields</h3>
+      <p>
+        At IIT Indore, with Dr. Debajyoti Sarkar, I worked on the bulk reconstruction
+        of gauge fields in Rindler coordinates.
+      </p>
+    </article>
+
+  </main>
+
+  <footer class="footer" id="footer"></footer>
+</div>
+
+<!-- sidebar.js builds the sidebar, top bar and footer; space.js draws the night sky. -->
+<script src="sidebar.js"></script>
+<script src="space.js"></script>
+</body>
+</html>

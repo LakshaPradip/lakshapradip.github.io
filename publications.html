@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<!--
+  =====================================================================
+   publications.html  (your papers)
+  =====================================================================
+   The numbers are added AUTOMATICALLY, newest at the top.
+   Put your own name inside <strong> ... </strong> so it stands out.
+   A paper not yet published? Write the arXiv number where the
+   journal would go.
+
+   The sidebar (photo, links, menu, contact), the top bar and the
+   footer are the same on every page. They come from sidebar.js, so
+   change them there, not here. The colours and fonts are in style.css.
+   New to HTML? There is a short guide at the top of index.html.
+  =====================================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- The text on the browser tab and in Google results -->
+  <title>Publications | Laksha Pradip Das</title>
+  <meta name="description" content="Publications of Laksha Pradip Das, PhD student in physics at the University of Iowa.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <!-- MathJax: turns LaTeX like $\nu_\mu$ into proper math. -->
+  <script>window.MathJax = { tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] } };</script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div class="layout">
+
+  <!-- Filled in by sidebar.js: the same on every page. -->
+  <header class="topbar" id="topbar"></header>
+  <aside class="sidebar" id="sidebar"></aside>
+
+  <main class="page">
+    <h1 class="page-title">Publications</h1>
+
+
+    <p class="note">
+      Also listed on <a href="https://inspirehep.net/authors/2757492">INSPIRE-HEP</a>.
+    </p>
+
+    <ol class="pubs" reversed>
+
+      <!-- COPY FROM HERE (one paper) -->
+      <li>
+        <span class="pub-title">The role of charm and unflavored mesons in prompt atmospheric lepton fluxes</span>
+        <span class="pub-authors"><strong>L. P. Das</strong>, D. Garg, M. V. Garzelli, M. H. Reno, and G. Sigl</span>
+        <span class="pub-venue"><em>JHEP 09 (2026) 066</em>, arXiv:2512.17886 [hep-ph] (2025)</span>
+        <span class="pub-links">
+          <!-- Each link: change the address between the quotes. Delete a link you don't need. -->
+          <a href="https://doi.org/10.1007/JHEP09(2026)066">JHEP</a>
+          <a href="https://arxiv.org/pdf/2512.17886">arXiv</a>
+        </span>
+      </li>
+      <!-- TO HERE -->
+
+      <li>
+        <span class="pub-title">Atmospheric pion, kaon, and muon fluxes for sub-orbital experiments</span>
+        <span class="pub-authors">D. Garg, <strong>L. P. Das</strong>, and M. H. Reno</span>
+        <span class="pub-venue"><em>Astroparticle Physics</em> 182, 103279 (2026)</span>
+        <span class="pub-links">
+          <a href="https://doi.org/10.1016/j.astropartphys.2026.103279">Journal</a>
+          <a href="https://arxiv.org/abs/2510.03428">arXiv</a>
+        </span>
+      </li>
+
+      <li>
+        <span class="pub-title">Prompt atmospheric leptons and the potential role of intrinsic charm</span>
+        <span class="pub-authors"><strong>L. P. Das</strong>, D. Garg, M. V. Garzelli, M. H. Reno, and G. Sigl</span>
+        <span class="pub-venue"><em>PoS</em> (ICRC2025) 1021 (2025), conference proceedings</span>
+        <span class="pub-links">
+          <a href="https://doi.org/10.22323/1.501.1021">Proceedings</a>
+          <a href="https://arxiv.org/abs/2508.06473">arXiv</a>
+        </span>
+      </li>
+
+    </ol>
+
+  </main>
+
+  <footer class="footer" id="footer"></footer>
+</div>
+
+<!-- sidebar.js builds the sidebar, top bar and footer; space.js draws the night sky. -->
+<script src="sidebar.js"></script>
+<script src="space.js"></script>
+</body>
+</html>

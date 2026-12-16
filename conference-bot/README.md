@@ -53,5 +53,5 @@ It uses your Claude API key, the same one as the arXiv bot. Reading a website co
 ## Good to know
 
 - **Always confirm on the official website.** Claude only reports dates it read on a meeting's website and never guesses a deadline, but it can misread a page. Some websites only work with JavaScript, and Claude can't read those; they show "Deadlines not announced on the website yet".
-- **Putting it in your site's menu:** in `index.html`, find the MENU BAR section and add `<a href="conferences.html">Conferences</a>` with the other links. The arXiv and conference pages already link to each other.
+- **Where it shows on your site:** the top bar of every page links to it. That link is set in `sidebar.js` (`TOP_LINKS`), and the page uses the same sidebar as the rest of your site.
 - **Google:** like the arXiv page, this page asks search engines not to list it.

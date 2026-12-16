@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<!--
+  =====================================================================
+   talks.html  (talks and posters)
+  =====================================================================
+   Know the title of a talk? Put it on the first line in <em> ... </em>
+   followed by <br>, like the ICRC entry below.
+
+   The sidebar (photo, links, menu, contact), the top bar and the
+   footer are the same on every page. They come from sidebar.js, so
+   change them there, not here. The colours and fonts are in style.css.
+   New to HTML? There is a short guide at the top of index.html.
+  =====================================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- The text on the browser tab and in Google results -->
+  <title>Talks | Laksha Pradip Das</title>
+  <meta name="description" content="Talks of Laksha Pradip Das, PhD student in physics at the University of Iowa.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="layout">
+
+  <!-- Filled in by sidebar.js: the same on every page. -->
+  <header class="topbar" id="topbar"></header>
+  <aside class="sidebar" id="sidebar"></aside>
+
+  <main class="page">
+    <h1 class="page-title">Talks and posters</h1>
+
+    <ul class="rows">
+
+      <!-- COPY FROM HERE (one talk or poster) -->
+      <li>
+        <span class="label">Jun 2026</span>
+        <span>Poster, Neutrino 2026, Irvine, CA, USA</span>
+      </li>
+      <!-- TO HERE -->
+
+      <li>
+        <span class="label">Jun 2026</span>
+        <span>Poster, 17th International Neutrino Summer School, Santa Barbara, CA, USA</span>
+      </li>
+
+      <li>
+        <span class="label">Jul 2025</span>
+        <span>Invited talk, Deutsches Elektronen-Synchrotron (DESY), Hamburg, Germany</span>
+      </li>
+
+      <li>
+        <span class="label">Jul 2025</span>
+        <span>
+          <em>Prompt atmospheric leptons and the potential role of intrinsic charm</em><br>
+          Talk, 39th International Cosmic Ray Conference (ICRC 2025), Geneva, Switzerland
+        </span>
+      </li>
+
+      <li>
+        <span class="label">Jul 2025</span>
+        <span>
+          <em>Prompt atmospheric leptons and the potential role of intrinsic charm</em><br>
+          Talk, IV PhD Summer School on Neutrinos, Niels Bohr Institute, Copenhagen, Denmark
+        </span>
+      </li>
+
+    </ul>
+
+  </main>
+
+  <footer class="footer" id="footer"></footer>
+</div>
+
+<!-- sidebar.js builds the sidebar, top bar and footer; space.js draws the night sky. -->
+<script src="sidebar.js"></script>
+<script src="space.js"></script>
+</body>
+</html>

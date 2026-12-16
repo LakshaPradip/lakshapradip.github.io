@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<!--
+  =====================================================================
+   cv.html  (short CV and the button to download the full PDF)
+  =====================================================================
+   To update the PDF: save your CV as CV.pdf in the "files" folder,
+   replacing the one that is there now.
+
+   The sidebar (photo, links, menu, contact), the top bar and the
+   footer are the same on every page. They come from sidebar.js, so
+   change them there, not here. The colours and fonts are in style.css.
+   New to HTML? There is a short guide at the top of index.html.
+  =====================================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- The text on the browser tab and in Google results -->
+  <title>CV | Laksha Pradip Das</title>
+  <meta name="description" content="CV of Laksha Pradip Das, PhD student in physics at the University of Iowa.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="layout">
+
+  <!-- Filled in by sidebar.js: the same on every page. -->
+  <header class="topbar" id="topbar"></header>
+  <aside class="sidebar" id="sidebar"></aside>
+
+  <main class="page">
+    <h1 class="page-title">CV</h1>
+
+
+    <p><a class="button" href="files/CV.pdf">Download full CV (PDF)</a></p>
+
+    <h3>Education</h3>
+    <ul class="rows">
+      <!-- COPY FROM HERE (one degree) -->
+      <li>
+        <span class="label">2023 to now</span>
+        <span>PhD in Physics, University of Iowa<br>
+          Advisor: Prof. Mary Hall Reno</span>
+      </li>
+      <!-- TO HERE -->
+      <li>
+        <span class="label">2021 to 2023</span>
+        <span>MSc in Physics, Indian Institute of Technology Indore<br>
+          Advisor: Dr. Debajyoti Sarkar. Thesis: <em>Bulk reconstruction of gauge fields in Rindler coordinates</em></span>
+      </li>
+      <li>
+        <span class="label">2017 to 2020</span>
+        <span>BSc in Physics, University of Delhi</span>
+      </li>
+    </ul>
+
+    <h3>Research experience</h3>
+    <ul class="rows">
+      <!-- COPY FROM HERE (one position) -->
+      <li>
+        <span class="label">2025 to now</span>
+        <span>Graduate Research Assistant, University of Iowa<br>
+          Effects of intrinsic charm on atmospheric muon and muon-neutrino fluxes;
+          simulations of atmospheric lepton fluxes with MCEq</span>
+      </li>
+      <!-- TO HERE -->
+      <li>
+        <span class="label">Summer 2024</span>
+        <span>Graduate Research Assistant, University of Iowa<br>
+          Atmospheric muon flux with MCEq</span>
+      </li>
+    </ul>
+
+  </main>
+
+  <footer class="footer" id="footer"></footer>
+</div>
+
+<!-- sidebar.js builds the sidebar, top bar and footer; space.js draws the night sky. -->
+<script src="sidebar.js"></script>
+<script src="space.js"></script>
+</body>
+</html>
