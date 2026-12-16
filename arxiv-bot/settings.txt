@@ -1,0 +1,91 @@
+# =====================================================================
+#  settings.txt  (the ONLY file you need to edit to control the bot)
+# =====================================================================
+#  The bot reads this file every morning. Change it on GitHub (click
+#  the file, then the pencil icon), commit, and the next run uses it.
+#
+#  Rules:
+#  * Lines starting with # are notes for you; the bot ignores them.
+#  * Each [section] holds one item per line.
+#  * Capital letters and hyphens don't matter: "cosmic-ray" and
+#    "Cosmic Ray" are treated the same.
+# =====================================================================
+
+
+[categories]
+# arXiv categories to scan. Papers cross-listed into these count too.
+# Full list of category codes: https://arxiv.org/category_taxonomy
+hep-ph
+astro-ph.HE
+# Remove the # in front of a line to switch that category on:
+# hep-ex
+# astro-ph.IM
+
+
+[keywords]
+# A paper is picked if its title or abstract contains any of these.
+# A keyword also catches longer forms: "air shower" finds "air showers".
+# Very broad words (like "neutrino" alone) will flood the list.
+prompt atmospheric
+prompt neutrino
+prompt muon
+prompt lepton
+atmospheric lepton
+atmospheric muon
+atmospheric neutrino flux
+intrinsic charm
+charm production
+charm hadroproduction
+MCEq
+cascade equation
+air shower
+muon puzzle
+sub-orbital
+suborbital
+balloon-borne
+EUSO
+POEMMA
+PUEO
+neutrino telescope
+IceCube
+KM3NeT
+Forward Physics Facility
+
+
+[authors]
+# Papers by these people are always picked, whatever they are about.
+# Write a surname alone ("Reno") or a full name ("Diksha Garg") to be
+# more specific. Accents don't matter: "Sigl" also finds "Günter Sigl".
+Reno
+Garzelli
+Sigl
+Fedynitch
+Diksha Garg
+
+
+[my research]
+# Only used if you switch on Claude (see README.md in this folder).
+# Describe your research in plain words; Claude uses this to judge how
+# relevant each new paper is to YOU, including papers that use none of
+# your keywords.
+I am a PhD student in astroparticle physics. I study atmospheric muon and
+neutrino fluxes produced by cosmic-ray air showers, especially the prompt
+flux from charm and light unflavored meson decays, intrinsic charm in the
+nucleon, and cascade-equation calculations with MCEq. I also compute
+atmospheric pion, kaon and muon backgrounds for sub-orbital (balloon and
+satellite) neutrino and cosmic-ray telescopes, and follow IceCube results
+on atmospheric and astrophysical neutrinos.
+
+
+[options]
+# Set to "no" to pause the bot (your website keeps publishing as usual).
+collect papers = yes
+# How many days of daily lists to keep on the page.
+days to keep = 14
+# Only used with Claude: the lowest relevance score (0 to 10) to show
+# for papers that match none of your keywords or authors.
+claude minimum score = 7
+# Your name, shown at the top of the page.
+site owner = Laksha Pradip Das
+# Time zone for dates on the page (a name from the tz database).
+time zone = America/Chicago

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<!--
+  =====================================================================
+   arxiv.html is WRITTEN BY THE ARXIV BOT every morning.
+   Don't edit it by hand: your changes would be overwritten.
+   To change what the bot looks for, edit arxiv-bot/settings.txt.
+  =====================================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>arXiv digest | Laksha Pradip Das</title>
+  <!-- keeps this reading list out of Google, so searches for your name show your main page -->
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=STIX+Two+Text:ital,wght@0,400;0,600;1,400&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .papers { list-style: none; margin: 0 0 8px; padding: 0; }
+    .paper { padding: 16px 0 18px; border-bottom: 1px solid var(--line); }
+    .paper:last-child { border-bottom: 0; }
+    .paper-title { display: block; color: var(--text); font-weight: 600; line-height: 1.4; text-decoration: none; }
+    .paper-title:hover { color: var(--accent); text-decoration: underline; }
+    .paper-authors { display: block; color: var(--muted); font-size: 16px; margin-top: 2px; }
+    .paper-authors strong { color: var(--text); font-weight: 600; }
+    .paper-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin-top: 8px;
+                  font-family: var(--font-ui); font-size: 14px; color: var(--muted); }
+    .tag { border: 1px solid var(--line); border-radius: 999px; padding: 1px 10px; }
+    .score { color: var(--accent); font-weight: 500; }
+    .why { margin: 10px 0 0; }
+    .why span { font-family: var(--font-ui); font-size: 14px; font-weight: 500; color: var(--accent); }
+    details { margin-top: 8px; }
+    summary { cursor: pointer; font-family: var(--font-ui); font-size: 14px; color: var(--accent); }
+    details p { font-size: 16.5px; color: var(--muted); margin: 8px 0 0; }
+    .count { font-family: var(--font-ui); font-size: 14px; font-weight: 400; color: var(--muted); margin-left: 8px; }
+    .empty { color: var(--muted); }
+    .block h3:first-of-type { margin-top: 28px; }
+    .topbar-links a[aria-current] { color: var(--text); }
+  </style>
+  <script>window.MathJax = { tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] } };</script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <a class="topbar-name" href="index.html">Laksha Pradip Das</a>
+  <nav class="topbar-links" aria-label="Pages">
+    <a href="index.html">Home</a>
+    <a href="index.html#publications">Publications</a>
+    <a href="arxiv.html" aria-current="page">arXiv digest</a>
+  </nav>
+</header>
+
+<main>
+<section class="block" id="arxiv">
+  <h2>arXiv digest</h2>
+  <div class="block-body">
+    <p class="note">
+      New papers in hep-ph, astro-ph.HE that match my topics, collected every morning by a small bot.
+      Updated 14 December 2026, 8:45 PM CST.
+    </p>
+
+    <p class="empty">The bot hasn't run yet. Its first run fills this page with the last week of papers.</p>
+    <details class="watching">
+      <summary>What the bot looks for</summary>
+      <p>Keywords: prompt atmospheric, prompt neutrino, prompt muon, prompt lepton, atmospheric lepton, atmospheric muon, atmospheric neutrino flux, intrinsic charm, charm production, charm hadroproduction, MCEq, cascade equation, air shower, muon puzzle, sub-orbital, suborbital, balloon-borne, EUSO, POEMMA, PUEO, neutrino telescope, IceCube, KM3NeT, Forward Physics Facility.<br>Authors: Reno, Garzelli, Sigl, Fedynitch, Diksha Garg.</p>
+    </details>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <p>Paper titles, authors and abstracts come from arXiv.org.</p>
+</footer>
+
+</body>
+</html>
