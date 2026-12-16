@@ -23,9 +23,11 @@ astro-ph.HE
 
 
 [keywords]
-# A paper is picked if its title or abstract contains any of these.
-# A keyword also catches longer forms: "air shower" finds "air showers".
-# Very broad words (like "neutrino" alone) will flood the list.
+# With Claude switched on, these are hints that tell Claude what you
+# follow; Claude's relevance score decides what is shown.
+# Without Claude, a paper is picked if its title or abstract contains
+# any of these. A keyword also catches longer forms: "air shower" finds
+# "air showers". Very broad words (like "neutrino" alone) flood the list.
 prompt atmospheric
 prompt neutrino
 prompt muon
@@ -53,7 +55,9 @@ Forward Physics Facility
 
 
 [authors]
-# Papers by these people are always picked, whatever they are about.
+# Papers by these people are always picked, whatever they are about,
+# except big collaboration papers (more than 30 authors), which are left
+# to Claude's score or your keywords.
 # Write a surname alone ("Reno") or a full name ("Diksha Garg") to be
 # more specific. Accents don't matter: "Sigl" also finds "Günter Sigl".
 Reno
@@ -64,17 +68,36 @@ Diksha Garg
 
 
 [my research]
-# Only used if you switch on Claude (see README.md in this folder).
-# Describe your research in plain words; Claude uses this to judge how
-# relevant each new paper is to YOU, including papers that use none of
-# your keywords.
-I am a PhD student in astroparticle physics. I study atmospheric muon and
-neutrino fluxes produced by cosmic-ray air showers, especially the prompt
-flux from charm and light unflavored meson decays, intrinsic charm in the
-nucleon, and cascade-equation calculations with MCEq. I also compute
-atmospheric pion, kaon and muon backgrounds for sub-orbital (balloon and
-satellite) neutrino and cosmic-ray telescopes, and follow IceCube results
-on atmospheric and astrophysical neutrinos.
+# THE MOST IMPORTANT SECTION when Claude is switched on.
+# Claude reads this before every paper to judge how relevant it is to
+# YOU. Write it like you'd explain your work to a colleague: what you
+# work on, which methods and data you use, and which kinds of papers
+# you'd want to hear about. The more specific, the better the ranking.
+I am a PhD student in astroparticle physics at the University of Iowa,
+working with Mary Hall Reno.
+
+What I work on: atmospheric muon and neutrino fluxes produced by
+cosmic-ray air showers, calculated with cascade equations (MCEq). My
+main focus is the prompt flux from the decays of charmed hadrons and of
+light unflavored mesons such as eta and rho0, intrinsic charm in the
+nucleon (BHPS and Regge-type models), and how IceCube's high-energy
+muon and neutrino measurements constrain these. I also compute
+atmospheric pion, kaon and muon fluxes at different altitudes, as
+backgrounds for sub-orbital (balloon-borne and satellite) neutrino and
+cosmic-ray telescopes.
+
+Papers I want to see: charm and forward hadron production (theory, LHC
+and LHCb data, forward neutrinos at the LHC), hadronic interaction
+models for air showers and the muon puzzle, cosmic-ray flux and
+composition models, calculations and measurements of atmospheric
+lepton fluxes, and IceCube or KM3NeT atmospheric and astrophysical
+neutrino spectra.
+
+My papers: "The role of charm and unflavored mesons in prompt
+atmospheric lepton fluxes" (JHEP 2026); "Atmospheric pion, kaon, and
+muon fluxes for sub-orbital experiments" (Astroparticle Physics 2026);
+"Prompt atmospheric leptons and the potential role of intrinsic charm"
+(ICRC 2025).
 
 
 [options]
@@ -82,9 +105,15 @@ on atmospheric and astrophysical neutrinos.
 collect papers = yes
 # How many days of daily lists to keep on the page.
 days to keep = 14
-# Only used with Claude: the lowest relevance score (0 to 10) to show
-# for papers that match none of your keywords or authors.
-claude minimum score = 7
+# With Claude: the lowest relevance score (0 to 10) a paper needs to be
+# shown. 6 = "related, worth a look". Raise it for a shorter list.
+claude minimum score = 6
+# With Claude: also show papers that contain one of your keywords even
+# when Claude rates them below the minimum (yes or no).
+always show keyword matches = no
+# Which Claude model does the reading. claude-haiku-5-5 is the cheapest
+# and works well; claude-sonnet-5-5 judges more carefully but costs more.
+claude model = claude-haiku-5-5
 # Your name, shown at the top of the page.
 site owner = Laksha Pradip Das
 # Time zone for dates on the page (a name from the tz database).

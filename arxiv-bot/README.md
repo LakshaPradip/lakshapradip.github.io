@@ -1,10 +1,12 @@
 # Your arXiv bot
 
-Every morning this bot looks at the new papers in your arXiv categories and picks the ones that match your keywords or are written by people you follow. It then publishes them as a daily list at:
+Every morning this bot reads the new papers in your arXiv categories and publishes a ranked daily list at:
 
 **https://lakshapradip.github.io/arxiv.html**
 
-If you switch on Claude (step 4 below), Claude also reads every new abstract, rates how relevant it is to your research from 0 to 10, and writes a one-sentence note. That way you also see good papers that use none of your keywords.
+**With Claude switched on (step 4 below):** Claude reads every new abstract and rates how relevant it is to your own research, from 0 to 10. For each paper that makes the cut it writes a two-sentence summary and a note on why it matters for your work. Each day's list is ranked best first. Papers by people you follow always appear, and so do good papers that use none of your keywords.
+
+**Without Claude:** the bot picks papers that contain one of your keywords or are written by people you follow.
 
 ## What's in here
 
@@ -48,7 +50,7 @@ Nothing changes in how you edit your site. Every time you change a file, the wor
 
 The first run fills the page with the last week of papers. After that, each morning adds a new day's list.
 
-### 4. Optional: switch on Claude
+### 4. Switch on Claude
 
 This needs a Claude API key, which is separate from a Claude.ai subscription and paid per use.
 
@@ -57,7 +59,11 @@ This needs a Claude API key, which is separate from a Claude.ai subscription and
 3. In your GitHub repository, go to **Settings → Secrets and variables → Actions → New repository secret**.
 4. For the name, type `ANTHROPIC_API_KEY`. Paste the key as the secret and click **Add secret**.
 
-From the next run on, Claude rates the papers. The bot uses Claude Haiku 5.5, the cheapest model. A normal day of about 150 new abstracts costs well under one cent, and the first run (a whole week of papers) a few cents. So $5 should last a long time. You can see your spending on the Billing page.
+From the next run on, Claude rates the papers. On its first run with the key it also goes back over the past week, so the whole page gets ranked and summarised straight away.
+
+The bot uses Claude Haiku 5.5, the cheapest model. A normal day costs well under one cent, and the first run (a whole week of papers) a few cents, so $5 should last a long time. If you'd like sharper judgment, set `claude model = claude-sonnet-5-5` in `settings.txt`; it costs about 20 times more, still only a few dollars a month. You can see your spending on the Billing page.
+
+If Claude can't be reached one morning (or your credit runs out), that day's papers are picked by keywords and Claude rates them on the next run that works.
 
 GitHub keeps the key secret: it never appears on your website or in your files.
 
@@ -67,11 +73,11 @@ GitHub keeps the key secret: it never appears on your website or in your files.
 
 Open `arxiv-bot/settings.txt` on GitHub, click the **pencil icon**, edit, and click **Commit changes**. The notes inside the file explain each section:
 
+- **[my research]**: the most important part when Claude is on. Claude reads it before judging every paper, so describe your work, your methods and the kinds of papers you want, as specifically as you can. Adding a new paper of yours here helps too.
 - **[categories]**: which arXiv listings to scan (for example `hep-ph`, `astro-ph.HE`).
-- **[keywords]**: words or phrases to look for in titles and abstracts.
-- **[authors]**: people whose papers you always want to see.
-- **[my research]**: a description Claude uses to judge relevance.
-- **[options]**: how many days to keep, Claude's minimum score, your time zone, and a switch to pause the bot.
+- **[keywords]**: with Claude, hints about what you follow; without Claude, the words that decide what is picked.
+- **[authors]**: people whose papers you always want to see (except big collaboration papers with more than 30 authors).
+- **[options]**: Claude's minimum score (raise it for a shorter list), whether to keep low-scoring keyword matches, which Claude model to use, how many days to keep, your time zone, and a switch to pause the bot.
 
 Changing the settings affects papers from the next run on. Papers the bot already looked at are not checked again.
 
