@@ -79,7 +79,7 @@ const CONTACT = {
 
 // ---- 6. FOOTER ----------------------------------------------------------------
 // Remember to update the date now and then.
-const FOOTER = "© 2026 Laksha Pradip Das. Last updated December 2026.";
+const FOOTER = "© 2026 Laksha Pradip Das. Last updated December 2026. Built with help from Claude.";
 
 
 // ---- 7. VISITOR STATISTICS (GoatCounter) -----------------------------------
