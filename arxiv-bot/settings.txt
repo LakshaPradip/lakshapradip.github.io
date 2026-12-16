@@ -52,19 +52,29 @@ neutrino telescope
 IceCube
 KM3NeT
 Forward Physics Facility
-
+dark matter
+neutrino oscillations
+cosmic rays
+supernova neutrinos
+non standard interactions
+neutrino-nucleon cross sections
+cosmic neutrino background
+cosmogenic neutrinos
+neutrino cosmology
 
 [authors]
 # Papers by these people are always picked, whatever they are about,
 # except big collaboration papers (more than 30 authors), which are left
 # to Claude's score or your keywords.
-# Write a surname alone ("Reno") or a full name ("Diksha Garg") to be
+# Write a surname alone ("Reno") or a full name to be
 # more specific. Accents don't matter: "Sigl" also finds "Günter Sigl".
 Reno
 Garzelli
 Sigl
 Fedynitch
-Diksha Garg
+Hostert
+Bustamante
+
 
 
 [my research]
@@ -84,7 +94,7 @@ nucleon (BHPS and Regge-type models), and how IceCube's high-energy
 muon and neutrino measurements constrain these. I also compute
 atmospheric pion, kaon and muon fluxes at different altitudes, as
 backgrounds for sub-orbital (balloon-borne and satellite) neutrino and
-cosmic-ray telescopes.
+cosmic-ray telescopes. I also work on neutrino physics, so papers which discuss neutrino oscillations, neutrino production from dark matter, NSI, supernova neutrinos etc. are interesting to me.
 
 Papers I want to see: charm and forward hadron production (theory, LHC
 and LHCb data, forward neutrinos at the LHC), hadronic interaction
@@ -104,16 +114,16 @@ muon fluxes for sub-orbital experiments" (Astroparticle Physics 2026);
 # Set to "no" to pause the bot (your website keeps publishing as usual).
 collect papers = yes
 # How many days of daily lists to keep on the page.
-days to keep = 14
+days to keep = 30
 # With Claude: the lowest relevance score (0 to 10) a paper needs to be
 # shown. 6 = "related, worth a look". Raise it for a shorter list.
-claude minimum score = 6
+claude minimum score = 5
 # With Claude: also show papers that contain one of your keywords even
 # when Claude rates them below the minimum (yes or no).
-always show keyword matches = no
+always show keyword matches = yes
 # Which Claude model does the reading. claude-haiku-5-5 is the cheapest
 # and works well; claude-sonnet-5-5 judges more carefully but costs more.
-claude model = claude-haiku-5-5
+claude model = claude-sonnet-5-5
 # Your name, shown at the top of the page.
 site owner = Laksha Pradip Das
 # Time zone for dates on the page (a name from the tz database).
