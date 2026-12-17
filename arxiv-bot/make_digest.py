@@ -3,7 +3,8 @@
 =======================================================================
  make_digest.py  (the arXiv bot)
 =======================================================================
- Runs every morning on GitHub (see .github/workflows/arxiv-daily.yml).
+ Runs every evening, soon after arXiv announces new papers, with a few
+ backup runs overnight (see .github/workflows/arxiv-daily.yml).
  You never need to edit this file: everything you might want to change
  is in settings.txt, next to it.
 
@@ -22,6 +23,8 @@
    5. WITHOUT a key (keyword mode): picks papers whose title or abstract
       contains one of your keywords, or written by someone you follow.
    6. Writes arxiv.html, the page on your website with one list per day.
+      Papers announced in the evening are listed under the next day,
+      the same date arXiv gives them.
 
  It uses only Python's built-in modules, so nothing has to be installed.
 =======================================================================
@@ -56,6 +59,11 @@ CLAUDE_BATCH = 80           # abstracts per request to Claude
 USER_AGENT = "personal-arxiv-digest/1.0 (GitHub Actions)"
 
 ATOM = {"a": "http://www.w3.org/2005/Atom", "arxiv": "http://arxiv.org/schemas/atom"}
+
+# arXiv announces new papers at 8 PM New York time (7 PM in Iowa) and dates
+# them the next day. Papers collected from this hour on go on tomorrow's list.
+ARXIV_ZONE = ZoneInfo("America/New_York")
+NEXT_DAY_FROM = 19          # 7 PM New York time, an hour before the announcement
 
 
 # ---------------------------------------------------------------------
@@ -371,7 +379,7 @@ def sort_key(paper):
             paper["title"].lower())
 
 
-def render_page(memory, settings, now_local, claude_on, minimum=7):
+def render_page(memory, settings, now_local, list_day, claude_on, minimum=7):
     owner = option(settings, "site owner", "My")
     categories = ", ".join(settings["categories"])
     by_day = {}
@@ -379,13 +387,13 @@ def render_page(memory, settings, now_local, claude_on, minimum=7):
         by_day.setdefault(paper["first_seen"], []).append(paper)
 
     days_html = []
-    today = now_local.date().isoformat()
+    today = list_day.isoformat()
     if not memory["checked"]:
         days_html.append("""
     <p class="empty">The bot hasn't run yet. Its first run fills this page with the last week of papers.</p>""")
     elif today not in by_day:
         days_html.append(f"""
-    <h3>{now_local:%A, %-d %B %Y}</h3>
+    <h3>{list_day:%A, %-d %B %Y}</h3>
     <p class="empty">No new matches today. (arXiv announces no new papers on Friday and Saturday nights.)</p>""")
     for day in sorted(by_day, reverse=True):
         papers = sorted(by_day[day], key=sort_key)
@@ -398,12 +406,13 @@ def render_page(memory, settings, now_local, claude_on, minimum=7):
     </ol>""")
 
     if claude_on:
-        intro = (f"Every morning Claude reads all new abstracts in {esc(categories)}, ranks the papers "
-                 "by how relevant they are to my research, and summarises the best ones.")
+        intro = (f"Every evening, when arXiv announces new papers, Claude reads all new abstracts in "
+                 f"{esc(categories)}, ranks the papers by how relevant they are to my research, "
+                 "and summarises the best ones.")
         criteria = (f"Claude shows papers it rates {minimum}/10 or higher, plus every paper by an author I follow. "
                     "The keywords below are hints for Claude.")
     else:
-        intro = f"New papers in {esc(categories)} that match my topics, collected every morning by a small bot."
+        intro = f"New papers in {esc(categories)} that match my topics, collected every evening by a small bot."
         criteria = "Papers are picked when they match a keyword or an author below."
     stamp = f"{now_local:%-d %B %Y, %-I:%M %p} {now_local:%Z}"
     keyword_list = ", ".join(esc(k) for k in settings["keywords"])
@@ -412,7 +421,7 @@ def render_page(memory, settings, now_local, claude_on, minimum=7):
     return f"""<!DOCTYPE html>
 <!--
   =====================================================================
-   arxiv.html is WRITTEN BY THE ARXIV BOT every morning.
+   arxiv.html is WRITTEN BY THE ARXIV BOT every evening.
    Don't edit it by hand: your changes would be overwritten.
    To change what the bot looks for, edit arxiv-bot/settings.txt.
   =====================================================================
@@ -500,6 +509,18 @@ def should_show(paper, minimum, keep_keyword_matches):
     return bool(paper.get("keyword_hits"))       # not rated (no key, or Claude was down): keywords decide
 
 
+def list_date(now):
+    """The date this run's papers are listed under: arXiv's date for them.
+
+    From 7 PM New York time on, that is tomorrow, so papers collected on
+    Wednesday evening appear under Thursday, ready for Thursday morning.
+    """
+    new_york = now.astimezone(ARXIV_ZONE)
+    if new_york.hour >= NEXT_DAY_FROM:
+        return new_york.date() + timedelta(days=1)
+    return new_york.date()
+
+
 def listing_day(paper, memory):
     """The day a paper belongs to on the page: the day the bot first saw it.
 
@@ -516,7 +537,7 @@ def run(offline=False):
     settings = read_settings()
     zone = ZoneInfo(option(settings, "time zone", "America/Chicago"))
     now_local = datetime.now(zone)
-    today = now_local.date()
+    today = list_date(now_local)               # in the evening: tomorrow's list
     today_s = today.isoformat()
     days_to_keep = max(1, option(settings, "days to keep", 14))
     minimum = option(settings, "claude minimum score", 6)
@@ -590,8 +611,19 @@ def run(offline=False):
     claude_on = bool(api_key) and any("score" in p for p in memory["papers"].values())
     prune(memory, today, days_to_keep)
     save_memory(memory)
-    PAGE_FILE.write_text(render_page(memory, settings, now_local, claude_on, minimum), encoding="utf-8")
+    page = render_page(memory, settings, now_local, today, claude_on, minimum)
+    old_page = PAGE_FILE.read_text(encoding="utf-8") if PAGE_FILE.exists() else ""
+    if without_time(page) == without_time(old_page):
+        # Only the "Updated" time would change: keep the old page, so the
+        # backup runs overnight don't change the website for nothing.
+        print(f"No changes for {PAGE_FILE.name}")
+        return
+    PAGE_FILE.write_text(page, encoding="utf-8")
     print(f"Wrote {PAGE_FILE.name} with {len(memory['papers'])} papers")
+
+
+def without_time(page):
+    return re.sub(r"\n\s*Updated [^\n]*", "", page)
 
 
 if __name__ == "__main__":
