@@ -2,8 +2,9 @@
 #  arxiv-daily.yml  (the schedule for your arXiv bot)
 # =====================================================================
 #  GitHub runs this automatically:
-#    * every morning, to collect new arXiv papers (and, once a week,
-#      to look for conferences), and
+#    * every evening, soon after arXiv announces new papers, plus three
+#      backup checks overnight, so tomorrow's list is ready long before
+#      morning (and, once a week, to look for conferences), and
 #    * every time you change a file, to republish your website.
 #  Each run looks for new papers, saves the bots' memory, and then
 #  publishes the whole website (index.html, arxiv.html, conferences.html).
@@ -17,9 +18,25 @@ name: Daily arXiv digest and website
 
 on:
   schedule:
-    # Every day at 10:37 UTC, which is 4:37 AM in Iowa (5:37 AM in summer).
-    # The five fields are: minute hour day-of-month month day-of-week.
-    - cron: "37 10 * * *"
+    # arXiv announces new papers at about 7 PM Iowa time (Sunday to
+    # Thursday), so the bot collects them that evening and lists them
+    # under the next day, the date arXiv gives them.
+    #
+    # GitHub sometimes starts scheduled runs late, or skips one when it
+    # is busy, so the same check runs three more times overnight. A
+    # backup run that finds nothing new changes nothing and costs nothing.
+    #
+    # Times are Iowa time all year (the timezone line takes care of
+    # daylight saving). The five fields are:
+    # minute hour day-of-month month day-of-week.
+    - cron: "12 20 * * *"        # 8:12 PM
+      timezone: "America/Chicago"
+    - cron: "12 23 * * *"        # 11:12 PM (backup)
+      timezone: "America/Chicago"
+    - cron: "12 2 * * *"         # 2:12 AM (backup)
+      timezone: "America/Chicago"
+    - cron: "12 4 * * *"         # 4:12 AM (last backup, still before 5 AM)
+      timezone: "America/Chicago"
   push:
     branches: [main]      # republish whenever you change something
   workflow_dispatch:      # adds a "Run workflow" button on the Actions tab
@@ -75,7 +92,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "Nothing new to save."
           else
-            git commit -m "Daily bots: arXiv digest and conferences for $(date -u +%Y-%m-%d)"
+            git commit -m "Daily bots: arXiv digest and conferences, $(TZ=America/Chicago date '+%Y-%m-%d %-I:%M %p')"
             git pull --rebase --autostash
             git push
           fi
