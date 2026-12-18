@@ -546,7 +546,110 @@
   "2612.27160": "2026-12-17",
   "2612.27161": "2026-12-17",
   "2612.27188": "2026-12-17",
-  "2612.27204": "2026-12-17"
+  "2612.27204": "2026-12-17",
+  "2612.27318": "2026-12-18",
+  "2612.27336": "2026-12-18",
+  "2612.27337": "2026-12-18",
+  "2612.27339": "2026-12-18",
+  "2612.27342": "2026-12-18",
+  "2612.27343": "2026-12-18",
+  "2612.27345": "2026-12-18",
+  "2612.27350": "2026-12-18",
+  "2612.27354": "2026-12-18",
+  "2612.27355": "2026-12-18",
+  "2612.27357": "2026-12-18",
+  "2612.27359": "2026-12-18",
+  "2612.27360": "2026-12-18",
+  "2612.27368": "2026-12-18",
+  "2612.27371": "2026-12-18",
+  "2612.27372": "2026-12-18",
+  "2612.27381": "2026-12-18",
+  "2612.27383": "2026-12-18",
+  "2612.27384": "2026-12-18",
+  "2612.27388": "2026-12-18",
+  "2612.27390": "2026-12-18",
+  "2612.27427": "2026-12-18",
+  "2612.27434": "2026-12-18",
+  "2612.27436": "2026-12-18",
+  "2612.27442": "2026-12-18",
+  "2612.27457": "2026-12-18",
+  "2612.27460": "2026-12-18",
+  "2612.27464": "2026-12-18",
+  "2612.27468": "2026-12-18",
+  "2612.27476": "2026-12-18",
+  "2612.27489": "2026-12-18",
+  "2612.27549": "2026-12-18",
+  "2612.27554": "2026-12-18",
+  "2612.27571": "2026-12-18",
+  "2612.27583": "2026-12-18",
+  "2612.27739": "2026-12-18",
+  "2612.27753": "2026-12-18",
+  "2612.27819": "2026-12-18",
+  "2612.27863": "2026-12-18",
+  "2612.27868": "2026-12-18",
+  "2612.27889": "2026-12-18",
+  "2612.27966": "2026-12-18",
+  "2612.27988": "2026-12-18",
+  "2612.28027": "2026-12-18",
+  "2612.28065": "2026-12-18",
+  "2612.28086": "2026-12-18",
+  "2612.28104": "2026-12-18",
+  "2612.28122": "2026-12-18",
+  "2612.28151": "2026-12-18",
+  "2612.28198": "2026-12-18",
+  "2612.28213": "2026-12-18",
+  "2612.28225": "2026-12-18",
+  "2612.28263": "2026-12-18",
+  "2612.28271": "2026-12-18",
+  "2612.28281": "2026-12-18",
+  "2612.28295": "2026-12-18",
+  "2612.28300": "2026-12-18",
+  "2612.28356": "2026-12-18",
+  "2612.28406": "2026-12-18",
+  "2612.28462": "2026-12-18",
+  "2612.28488": "2026-12-18",
+  "2612.28490": "2026-12-18",
+  "2612.28491": "2026-12-18",
+  "2612.28493": "2026-12-18",
+  "2612.28502": "2026-12-18",
+  "2612.28539": "2026-12-18",
+  "2612.28546": "2026-12-18",
+  "2612.28577": "2026-12-18",
+  "2612.28633": "2026-12-18",
+  "2612.28640": "2026-12-18",
+  "2612.28712": "2026-12-18",
+  "2612.28731": "2026-12-18",
+  "2612.28732": "2026-12-18",
+  "2612.28737": "2026-12-18",
+  "2612.28780": "2026-12-18",
+  "2612.28805": "2026-12-18",
+  "2612.28840": "2026-12-18",
+  "2612.28899": "2026-12-18",
+  "2612.28921": "2026-12-18",
+  "2612.28952": "2026-12-18",
+  "2612.28961": "2026-12-18",
+  "2612.28973": "2026-12-18",
+  "2612.28985": "2026-12-18",
+  "2612.29013": "2026-12-18",
+  "2612.29024": "2026-12-18",
+  "2612.29042": "2026-12-18",
+  "2612.29073": "2026-12-18",
+  "2612.29088": "2026-12-18",
+  "2612.29113": "2026-12-18",
+  "2612.29193": "2026-12-18",
+  "2612.29243": "2026-12-18",
+  "2612.29257": "2026-12-18",
+  "2612.29263": "2026-12-18",
+  "2612.29279": "2026-12-18",
+  "2612.29281": "2026-12-18",
+  "2612.29283": "2026-12-18",
+  "2612.29288": "2026-12-18",
+  "2612.29289": "2026-12-18",
+  "2612.29293": "2026-12-18",
+  "2612.29302": "2026-12-18",
+  "2612.29369": "2026-12-18",
+  "2612.29381": "2026-12-18",
+  "2612.29432": "2026-12-18"
  },
  "papers": {
   "2612.15108": {
@@ -1515,6 +1618,398 @@
    "summary": "",
    "title": "Spin-discriminating prospects of Higgs portal dark matter at future muon colliders: Beyond the single-component WIMP scenario",
    "why": ""
+  },
+  "2612.27337": {
+   "abstract": "Self-interacting dark matter is a well-motivated solution to the small-scale puzzles of cold dark matter. The cross sections it requires are so large that, for weak-scale dark matter, self-scattering through a light mediator is inherently non-perturbative, even at small couplings. If the mediator couples to much lighter particles, their pair exchange generates a quantum force that falls off as a power law at distances where the tree-level Yukawa is exponentially suppressed. We show that, despite its loop suppression, this quantum force can dominate low-energy scattering. This is because strong low-energy scattering is controlled primarily by the \\emph{size} of the interaction region rather than the \\emph{strength} of the force. The power-law tail extends this region far beyond the logarithmically growing Yukawa core, enhancing the cross section by much more than the naive loop factor. We illustrate this mechanism with the $1/r^5$ potential from light fermion pair exchange, although it applies more generally to particles of other spins and Lorentz structures. Using a piecewise potential that captures the short- and long-distance behavior of the full one, we derive closed-form scattering lengths at low energy and identify when the quantum force becomes dominant. For repulsive scattering, the enhancement grows with the dark-matter-to-mediator mass ratio until limited by unitarity. For attractive scattering, the quantum force introduces additional resonances, while the resonance-averaged cross section follows the repulsive enhancement. These effects can significantly shift the parameter space preferred by small-scale structure, showing that quantum forces should be taken into account in self-interacting dark matter phenomenology.",
+   "author_hits": [],
+   "authors": [
+    "Steven Ferrante",
+    "Maxim Perelstein",
+    "Chinhsan Sieng",
+    "Bingrong Yu"
+   ],
+   "first_seen": "2026-12-18",
+   "id": "2612.27337",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "hep-ph",
+   "published": "2026-12-16",
+   "score": 2,
+   "summary": "",
+   "title": "Dark matter self-interactions from quantum forces",
+   "why": ""
+  },
+  "2612.27342": {
+   "abstract": "A stable dark matter scalar $χ$ can obtain a mass from its coupling to a scalar field $φ$ that undergoes a second-order thermal phase transition. If $φ$ tracks its equilibrium minimum through the transition, the condensate contribution to the squared mass of $χ$ switches on linearly at the critical temperature $T_c$, creating $χ$ particles through non-adiabatic mass generation. The $χ$ modes obey the Airy equation, and the yield is set by the momentum scale $k_*^3 = 2m_χ^2H_c$, with $H_c$ the Hubble rate at $T_c$. For example, if $T_c\\sim10^{12}\\,\\mathrm{GeV}$, this would account for dark matter with $m_χ\\sim 10^{8}\\,\\mathrm{GeV}$. Evolving $φ$ numerically from a small displacement that survives reheating, we reproduce the observed dark matter abundance, with nearly $90\\%$ produced in the first roll of $φ$.",
+   "author_hits": [],
+   "authors": [
+    "Edward W. Kolb",
+    "Gio Leone",
+    "Sarunas Verner"
+   ],
+   "first_seen": "2026-12-18",
+   "id": "2612.27342",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "hep-ph",
+   "published": "2026-12-16",
+   "score": 2,
+   "summary": "",
+   "title": "Dark Matter from a Second-Order Phase Transition",
+   "why": ""
+  },
+  "2612.27345": {
+   "abstract": "We present a compact test of tree unitarity and determine the associated cutoff scales. Using Higgs-portal (HP) scalar and vector dark matter (SDM and VDM) models as benchmarks, we start from general mass-basis interactions of dimension $\\leq 4$ without assuming their usual portal operators. In SDM, the missing relation between independent portal couplings first emerges at five points from tree unitarity. Its violation gives a finite cutoff, whereas the infinite-cutoff limit uniquely recovers the usual HP SDM model. In VDM, four-point tree unitarity requires additional degrees of freedom. With one additional scalar as the minimal possibility, four-point conditions establish two orthogonal radial structures but do not constrain their mixed potential couplings. At five points, we determine the missing conditions and finite cutoff scales for their violations. In the infinite-cutoff limit, the additional scalar sector reproduces the dark-Higgs realization, whose low-energy description can avoid the small-vector-mass singularities of the usual HP VDM model.",
+   "author_hits": [],
+   "authors": [
+    "Jaehoon Jeong",
+    "Pyungwon Ko",
+    "Yu-Hui Zheng"
+   ],
+   "first_seen": "2026-12-18",
+   "id": "2612.27345",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "hep-ph",
+   "published": "2026-12-16",
+   "score": 2,
+   "summary": "",
+   "title": "Missing Five-Point Conditions in Higgs-Portal Dark Matter from Tree-Level Unitarity",
+   "why": ""
+  },
+  "2612.27355": {
+   "abstract": "We consider the modulus of a complex scalar field charged under a local $\\mathrm{U}(1)$ as a quintessence candidate. In this simple model, evolving dark energy arises naturally at late times through radiative symmetry breaking. In addition, if the field is very weakly coupled to dark matter, it can also give rise to a sizeable yet transient energy contribution around matter-radiation equality, thereby providing a unified description of early and late dark energy with potential applications to both the Hubble tension and the DESI anomaly. An initial test against late-time cosmological datasets yields a fit improvement comparable to that obtained by varying the Taylor coefficients of the equation-of-state parameter.",
+   "author_hits": [],
+   "authors": [
+    "Aleksandr Chatrchyan",
+    "Florian Niedermann",
+    "Martin S. Sloth"
+   ],
+   "first_seen": "2026-12-18",
+   "id": "2612.27355",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "astro-ph.CO",
+   "published": "2026-12-16",
+   "score": 1,
+   "summary": "",
+   "title": "Coleman-Weinberg Dark Energy",
+   "why": ""
+  },
+  "2612.27357": {
+   "abstract": "Cosmological bounds on neutrino masses are approaching, or even contradicting, the lower limit from oscillations. Upcoming galaxy surveys should detect neutrino mass via the matter power spectrum, where neutrino free-streaming suppresses structure growth. In previous work, we separated neutrino-mass effects on the CMB into background ``energy-density'' effects, which modify the expansion rate; and perturbations ``neutrino-speed'' effects, which set the scale where neutrinos cluster. Here, we apply this separation to BAO and the matter power spectrum, determining which physical effects drive sensitivity and what a detection would measure. We find that CMB+BAO limits on perturbations effects are an order of magnitude weaker than on background effects. Importantly, we forecast that surveys such as Euclid can detect background effects at $\\sim 3σ$, but may lack sensitivity to perturbations effects: the anticipated measurement would mainly probe the expansion history. Further work is needed to measure the neutrino free-streaming scale; we outline the requirements.",
+   "author_hits": [],
+   "authors": [
+    "T. Bertólez-Martínez",
+    "I. Esteban. R. Hajjar",
+    "O. Mena",
+    "J. Salvado"
+   ],
+   "first_seen": "2026-12-18",
+   "id": "2612.27357",
+   "keyword_hits": [],
+   "primary": "astro-ph.CO",
+   "published": "2026-12-16",
+   "score": 5,
+   "summary": "Separates neutrino-mass effects on BAO and the matter power spectrum into background energy-density and perturbation free-streaming effects. Forecasts that Euclid-like surveys can detect the background effects at about 3σ but may lack sensitivity to the free-streaming scale.",
+   "title": "Origin of cosmological neutrino mass bounds II: the power of matter",
+   "why": "Neutrino cosmology is on my topic list, so this is useful background on how cosmology constrains neutrino mass, though it is far from my flux work."
+  },
+  "2612.27388": {
+   "abstract": "We build an inelastic dark matter model that can explain the recent high-energy event seen at the LZ experiment where the dark matter mass splitting is connected at the loop level to the light neutrino mass scale. This involves a spontaneously broken gauged U(1)$_D$ and softly broken global lepton number. Inelastic dark matter scattering is realized through kinetic mixing of the U(1)$_D$ gauge boson with the photon. Explaining the observed scale of neutrino masses and the LZ scattering rate favours dark matter masses below about $500~{\\rm GeV}$ and dark photon masses above about $10~{\\rm GeV}$ with a kinetic mixing angle above $10^{-3}$. A two-Higgs U(1)$_D$ model allows this to be compatible with terrestrial dark photon searches and strong constraints on neutrinos from dark matter annihilation in the sun.",
+   "author_hits": [],
+   "authors": [
+    "David McKeen",
+    "John N. Ng",
+    "Douglas Tuckler",
+    "Martha Ulloa"
+   ],
+   "first_seen": "2026-12-18",
+   "id": "2612.27388",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "hep-ph",
+   "published": "2026-12-16",
+   "score": 3,
+   "summary": "",
+   "title": "Neutrino masses from inelastic dark matter in light of LZ",
+   "why": ""
+  },
+  "2612.27390": {
+   "abstract": "We present an updated global analysis of neutrino oscillation data as of December 2026. We provide updated ranges for all oscillation parameters, featuring percent-level precision on $θ_{12}$, $θ_{13}$, $Δm^2_{21}$, and $|Δm^2_{3\\ell}|$. We then focus on the robustness of the emerging preference for the normal mass ordering. In the global analysis, this tendency is driven mostly by atmospheric neutrino data in combination with the JUNO reactor experiment. Quantitatively, we find that the best-fit point in normal ordering is favored with respect to that in inverted ordering by $Δχ^2 = 2.1$, $5.0$, $14.2$ for fits without atmospheric data, with our own analysis of IceCube atmospheric results, and adding the $χ^2$ tables for atmospheric data provided by IceCube, Super-Kamiokande and ORCA, respectively. We discuss in detail how these preferences emerge, the contribution of the various experiments, and the caveats and fragility of these results. We also study the consistency of different data sets with respect to the results of the global analysis and identify the two most severe tensions, both above $3σ$: Super-Kamiokande reactor data in the determination of $Δm^2_{21}$, and ORCA atmospheric data in the determination of $|Δm^2_{3\\ell}|$, the latter with a potential impact on the mass ordering determination.",
+   "author_hits": [],
+   "authors": [
+    "Ivan Esteban",
+    "M. C. Gonzalez-Garcia",
+    "Michele Maltoni",
+    "Ivan Martinez-Soler",
+    "Joao Paulo Pinheiro",
+    "Thomas Schwetz"
+   ],
+   "first_seen": "2026-12-18",
+   "id": "2612.27390",
+   "keyword_hits": [
+    "IceCube",
+    "neutrino oscillations"
+   ],
+   "primary": "hep-ph",
+   "published": "2026-12-16",
+   "score": 7,
+   "summary": "Updated NuFit 7.0 global three-flavor oscillation fit, with percent-level precision on several parameters. Examines how the normal-ordering preference arises, driven mostly by IceCube, Super-K and ORCA atmospheric data plus JUNO, and flags tensions above 3σ.",
+   "title": "NuFit 7.0: global analysis of three-flavor neutrino oscillations: robustness or fragility of the mass ordering determination",
+   "why": "Atmospheric neutrino data from IceCube and ORCA drive the mass-ordering result, linking to my atmospheric neutrino and oscillation interests."
+  },
+  "2612.27427": {
+   "abstract": "Dark matter charged under a hidden $U(1)$ with a massless dark photon, including minicharged models, allows both black holes and dark compact objects to carry charge-to-mass ratios of order unity. We study the tidal disruption of such charged, self-gravitating configuration falling radially into a Reissner-Nordström black hole. The relevant relative-acceleration equation is the worldline-deviation equation of the Lorentz-force law. In the Fermi-Walker comoving frame we obtain the exact tidal tensor, which can be described by an effective mass and charge involving both configurations. It coincides with that of a neutral body in a fictitious Reissner-Nordström geometry with mass $M_{\\rm eff}=M-κεQ$ and squared charge $Q_{\\rm eff}^2=(1-κ^2)Q^2$, where $κ$ is the body's charge-to-mass ratio and $ε$ its energy per unit mass. Including the mutual gravitational and Coulomb interactions, the ratio of tidal to binding forces depends on $κ$ and $ε$ only through $g=(1-κεQ/M)/(1-κ^2)$. Far from the hole, like-sign charges with $0<κ<εQ/M$ shrink the Roche radius. Near the horizon, reducing the radial stretching can expose the body to transverse stretching, which bounds the useful charges from below as well. For infall from rest at infinity, the horizon potential $Q/r_+$ minimizes the Hills mass up to $Q/M\\simeq0.951$ and halves it for $Q=0.9M$; at higher black hole charges, transverse stretching near the horizon shifts the optimum. Boosted infall can lower the Hills mass further, and opposite-sign charges always make disruption easier than for a neutral body. An interacting charged binary integrated in the comoving frame confirms these trends. We discuss the prospects of our results for dark-sector realization of charged objects.",
+   "author_hits": [],
+   "authors": [
+    "Victor F. C. Vieira",
+    "Caio F. B. Macedo",
+    "Leandro A. Oliveira",
+    "Jeferson de Oliveira"
+   ],
+   "first_seen": "2026-12-18",
+   "id": "2612.27427",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "gr-qc",
+   "published": "2026-12-16",
+   "score": 0,
+   "summary": "",
+   "title": "Swallowed whole or torn apart? Tidal disruption of charged bodies by charged black holes",
+   "why": ""
+  },
+  "2612.27434": {
+   "abstract": "High-energy astrophysical neutrinos are predominantly produced through charged-pion decay, yielding a flavour ratio of $f_e:f_μ:f_τ=1/3:2/3:0$ at the source. During propagation, neutrino oscillations modify this composition, and the flavour ratio measured at Earth is commonly expected to correspond to the oscillation-averaged value. Deviations from this standard picture are typically interpreted as signatures of new physics in the neutrino sector or alternative production mechanisms at the source. However, before invoking physics beyond the standard picture, it is essential to establish the validity of the conventional prediction itself. In this work, we review and quantify the conditions under which the oscillation-averaged transition probability is applicable, thereby laying the groundwork for future studies of astrophysical neutrino flavour ratios.",
+   "author_hits": [],
+   "authors": [
+    "Paul C. W. Lai"
+   ],
+   "first_seen": "2026-12-18",
+   "id": "2612.27434",
+   "keyword_hits": [
+    "neutrino oscillations"
+   ],
+   "primary": "astro-ph.HE",
+   "published": "2026-12-16",
+   "score": 6,
+   "summary": "Reviews and quantifies when the oscillation-averaged transition probability applies to high-energy astrophysical neutrinos, which start with a 1:2:0 flavour ratio at the source. Sets the groundwork for flavour-ratio studies and new-physics searches.",
+   "title": "The applicability of the averaged transition probability of neutrino oscillation in astrophysics",
+   "why": "Useful for interpreting IceCube and KM3NeT astrophysical flavour ratios and checking oscillation-averaging assumptions in my neutrino work."
+  },
+  "2612.27442": {
+   "abstract": "We study how the Light Dark Matter eXperiment (LDMX) can probe rare decays of $η$ and $η'$ mesons produced by bremsstrahlung photons in the target and calorimeter. With the standard LDMX missing-momentum trigger, we project sensitivity to invisible branching fractions of order $10^{-8}$ for both mesons, an improvement of roughly three orders of magnitude over current limits. We also propose searching for a light scalar or axion-like particle produced in $η$ and $η'$ decays in the target. The forward boost of the parent mesons brings much of the final state within the detector's acceptance, allowing a search for a narrow peak in the electron or muon pair invariant mass. For light scalars, we project branching-fraction limits up to three orders of magnitude below existing bounds since these channels have negligible Standard Model backgrounds. For axion-like particle channels, ordinary $η/η'$ decays produce a smooth background, and we project an improvement of about an order of magnitude over current limits in parts of the axion mass range.",
+   "author_hits": [],
+   "authors": [
+    "Shayarneel Kundu",
+    "Philip Schuster"
+   ],
+   "first_seen": "2026-12-18",
+   "id": "2612.27442",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "hep-ph",
+   "published": "2026-12-16",
+   "score": 4,
+   "summary": "",
+   "title": "Probing $η/η'$ decays at LDMX",
+   "why": ""
+  },
+  "2612.27489": {
+   "abstract": "We present predictions for the rapidity distribution of a pseudoscalar Higgs boson produced via gluon-gluon fusion at the Large Hadron Collider (LHC). The calculation employs next-to-soft-virtual resummation at next-to-next-to-leading logarithmic accuracy ($\\overline{\\mathrm{NNLL}}$) for the rapidity spectrum matched to approximate fixed-order perturbation theory at next-to-next-to-leading order (NNLO$_A$) in QCD. Using modern parton distribution functions (PDFs), we provide predictions at $\\sqrt{s}$ = 13, 13.6 and 14 ~TeV (Run 2, Run 3 and Run 4, respectively), and assess PDF-induced uncertainty spread across rapidity bins. The resummed predictions exhibit an enhancement relative to the NNLO fixed-order results \\textcolor{black}{in all rapidity bins, especially in the forward region. The choice of PDF set leads to additional variations, which also become most pronounced in the forward rapidity region.} Our results quantify the interplay between higher-order QCD corrections from resummation and PDF uncertainties in the rapidity distribution of pseudoscalar Higgs bosons at the LHC.",
+   "author_hits": [
+    "Garzelli"
+   ],
+   "authors": [
+    "Maria Vittoria Garzelli",
+    "Sven-Olaf Moch",
+    "Surabhi Tiwari"
+   ],
+   "first_seen": "2026-12-18",
+   "id": "2612.27489",
+   "keyword_hits": [],
+   "primary": "hep-ph",
+   "published": "2026-12-16",
+   "score": 3,
+   "summary": "",
+   "title": "Pseudoscalar Higgs boson rapidity distributions in gluon-gluon fusion: next-to-soft virtual resummation with modern PDFs",
+   "why": ""
+  },
+  "2612.27549": {
+   "abstract": "Thanks to their much larger statistics, better characterization of the neutrino fluxes, and excellent detection capabilities, the upcoming generation of neutrino experiments will be in an excellent position to search for possible deviations in the oscillation pattern due to new physics. On one hand, JUNO has recently started data taking with reactor neutrinos and will collect a large solar neutrino sample in the coming years. On the other hand, while DUNE was primarily designed for the detection of multi-GeV neutrinos produced from a conventional neutrino beam, its very low detection threshold potentially makes it suitable to observe solar neutrinos with energies above 5~MeV. This work derives the ultimate sensitivity to new effective NC-like interactions with quarks and electrons (obtained either from effective operators, or in theories with light $U(1)'$ bosons), from the combination of long-baseline and solar neutrino data at DUNE and JUNO. We also make publicly available the code developed in this work.",
+   "author_hits": [],
+   "authors": [
+    "Pilar Coloma",
+    "Alberto Sánchez-Vargas"
+   ],
+   "first_seen": "2026-12-18",
+   "id": "2612.27549",
+   "keyword_hits": [],
+   "primary": "hep-ph",
+   "published": "2026-12-16",
+   "score": 6,
+   "summary": "Derives sensitivity of DUNE and JUNO, combining long-baseline and solar neutrino data, to new neutral-current-like interactions with quarks and electrons, including light U(1)' models. Code is made public.",
+   "title": "A Solar Boost to New Physics searches at Future Neutrino Oscillation Experiments",
+   "why": "Relevant to my interest in neutrino oscillations and NSI; the public code could be reused for NSI studies."
+  },
+  "2612.28295": {
+   "abstract": "The scoto-singlet model adds an inert scalar doublet, a real scalar singlet, and two singlet fermions to the Standard Model. A single $\\mathbb{Z}_2$ symmetry then generates neutrino masses at one loop and stabilizes the dark matter, while the new scalars can change the nature of the electroweak phase transition. We ask whether this transition can be strong enough to produce a gravitational-wave background observable by LISA, DECIGO, or BBO, while the model remains perturbative up to 10~TeV. Combining random scans with a targeted sampling based on active learning, we find that it can, but never in a single step. Every strong transition passes first through a phase in which the singlet field acquires an expectation value, and it occurs only when the singlet vacuum is neither too shallow nor too deep compared with the electroweak one. About one percent of the parameter points with a negative singlet mass parameter yield a signal detectable by DECIGO. This fraction is stable under a change of the renormalization scale, even though the predictions for individual points are not. The same parameter points can also explain the dark matter and the neutrino masses. No scalar can be the dark matter in this region, but the lightest singlet fermion reproduces the observed abundance through coannihilation with the odd scalars. The decay $μ\\to eγ$ then emerges as the most promising complementary probe of the model.",
+   "author_hits": [],
+   "authors": [
+    "Rameswar Sahu"
+   ],
+   "first_seen": "2026-12-18",
+   "id": "2612.28295",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "hep-ph",
+   "published": "2026-12-17",
+   "score": 2,
+   "summary": "",
+   "title": "A strong electroweak phase transition through a singlet phase: gravitational waves, neutrino masses, and dark matter in the scoto-singlet model",
+   "why": ""
+  },
+  "2612.28633": {
+   "abstract": "We investigate the phenomenology of the torsion field production with few-TeV masses within the framework of the Einstein-Cartan portal at the International Linear Collider (ILC). The torsion field can decay into pairs of dark matter particles, with one of the particles being sufficiently heavy to produce dark neutral gauge bosons ($A^{\\prime}$). We conducted an analysis of events involving dimuons and missing energy from simulated electron-positron collisions at the International Linear Collider (ILC). This analysis focused on a center-of-mass energy of 500 GeV and an integrated luminosity of 4 ab$^{-1}$. The findings provide upper limits on the masses of $A^{\\prime}$ particles and the corresponding coupling parameters in the absence of new physics.",
+   "author_hits": [],
+   "authors": [
+    "Sherif Elgammal"
+   ],
+   "first_seen": "2026-12-18",
+   "id": "2612.28633",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "hep-ph",
+   "published": "2026-12-17",
+   "score": 1,
+   "summary": "",
+   "title": "Exploring the creation of new particles at the ILC within the framework of the Einstein-Cartan portal",
+   "why": ""
+  },
+  "2612.28640": {
+   "abstract": "Higgsinos with masses of order 100 TeV or above are well motivated by recent direct detection data and can evade solar capture constraints. Their thermal overproduction motivates nonthermal production with low-temperature reheating. We investigate a supersymmetric scenario in which a high-scale inflaton decays predominantly into right-handed neutrinos (RHNs) through a naturally feeble coupling. For prompt RHN decays, reproducing the observed dark matter abundance requires reheating temperatures too low for successful leptogenesis. Relativistic time dilation can delay RHN decays, allowing cosmological redshift to reduce their energies and thereby suppress higgsino production during the thermalization cascade. Remarkably, simultaneously explaining the observed dark matter abundance and baryon asymmetry selects TeV-scale RHNs with a relative mass splitting of $ΔM/M_N\\sim10^{-12}$-$10^{-8}$ to generate the required CP asymmetry. The small mass splitting is, however, shown to be technically natural. Our work thus provides a novel scenario for low-scale heavy dark matter production and leptogenesis following high-scale inflation.",
+   "author_hits": [],
+   "authors": [
+    "Jie Sheng",
+    "Salvador Urrea",
+    "Tsutomu T. Yanagida"
+   ],
+   "first_seen": "2026-12-18",
+   "id": "2612.28640",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "hep-ph",
+   "published": "2026-12-17",
+   "score": 2,
+   "summary": "",
+   "title": "TeV-Scale Right-Handed Neutrinos and Leptogenesis from Heavy Higgsino Dark Matter and High-Scale Inflaton",
+   "why": ""
+  },
+  "2612.28731": {
+   "abstract": "We propose a unified framework in which flavor hierarchies, neutrino masses, and dark matter are intrinsically connected through the hypercharge splitting $U(1)_Y\\to U(1)_\\mathcal{Y}\\times U(1)_R$ and an additional dark gauge symmetry $U(1)_D$. The anomaly-free family-dependent gauge charges give rise to a hierarchical pattern of vacuum expectation values, accounting for the observed mass hierarchies of Standard Model charged fermions without invoking strongly hierarchical Yukawa couplings. The same gauge structure naturally realizes a hybrid type-I seesaw and scotogenic mechanisms for neutrino mass generation, while yielding a residual symmetry that stabilizes a Majorana dark matter candidate and ensures the radiative origin of the scotogenic contribution to the active neutrino mass matrix. We investigate the phenomenological implications for electroweak precision observables, flavor-changing neutral currents, heavy neutral gauge boson production, and dark matter. Viable dark matter solutions consistent with the observed relic abundance and direct detection constraints are found in the multi-TeV mass regime. Remarkably, the underlying gauge structure ensures an exact cancellation of the tree-level gauge-mediated dark matter--nucleon scattering amplitude at zero momentum transfer, whereas the scalar-mediated spin-independent scattering cross section, although suppressed, can approach current experimental limits.",
+   "author_hits": [],
+   "authors": [
+    "N. T. Duy",
+    "A. E. Cárcamo Hernández",
+    "D. T. Binh",
+    "Do Thi Ha",
+    "Duong Van Loi"
+   ],
+   "first_seen": "2026-12-18",
+   "id": "2612.28731",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "hep-ph",
+   "published": "2026-12-17",
+   "score": 3,
+   "summary": "",
+   "title": "Unifying flavor hierarchies, neutrino masses, and dark matter",
+   "why": ""
+  },
+  "2612.28921": {
+   "abstract": "We present a determination of the parton distribution functions (PDFs) of the proton from deep-inelastic scattering (DIS) data based on Gaussian processes (GPs), implemented in the open-source colibri framework. Each of the eight independent PDF combinations in the evolution basis is described by a GP with a polynomial mean function and a non-stationary kernel, for a total of 40 hyperparameters. Momentum and valence sum rules and the kinematic limit are imposed by conditioning the GPs on them as linear constraints, and positivity is included as additional information on the hyperparameters. Since DIS predictions are linear in the PDFs, the GP posterior can be computed analytically for fixed hyperparameters, and the inference reduces to sampling the hyperparameters from their marginal posterior with nested sampling algorithms; PDF uncertainties then account for both the GP covariance and the spread over hyperparameters. We validate the methodology with closure tests and apply it to the full DIS dataset at approximate N$^3$LO, including missing and incomplete higher-order uncertainties, comparing the results with those of the NNPDF methodology, using identical theory and data. We find that the GP uncertainties are faithful, and slightly conservative, in the region constrained by the data, and that the GP and NNPDF determinations agree in this region, in terms of both PDF central values and uncertainties, with a slightly better $χ^2$ for the GP. Differences in the extrapolation regions reflect the different assumptions of the two models, which in the GP case are explicit and encoded in the prior.",
+   "author_hits": [],
+   "authors": [
+    "Luigi Del Debbio",
+    "Tommaso Giani",
+    "Luca Mantani",
+    "Maria Ubiali"
+   ],
+   "first_seen": "2026-12-18",
+   "id": "2612.28921",
+   "keyword_hits": [],
+   "primary": "hep-ph",
+   "published": "2026-12-17",
+   "score": 5,
+   "summary": "Determines proton PDFs from DIS data using Gaussian processes within the colibri framework, validated against NNPDF with closure tests. Finds the GP and NNPDF determinations agree in data-constrained regions, with differences in extrapolation regions.",
+   "title": "Parton distribution functions from Gaussian processes: a Bayesian determination from Deep-Inelastic Scattering data",
+   "why": "PDF uncertainties and extrapolation at small and large x matter for my charm production and intrinsic-charm inputs, though this paper does not treat charm."
+  },
+  "2612.28952": {
+   "abstract": "Large-scale, feedback-driven bubbles are ubiquitous features of disk galaxies and massive elliptical galaxies, yet their role as multi-kiloparsec cosmic-ray (CR) accelerators remains largely unconstrained. Using shock parameters derived for the South-Eastern eROSITA bubble, we investigate relativistic CR electron acceleration and non-thermal transport at expanding bubble forward shocks ($v_{\\mathrm{sh}} \\sim 700\\text{ km s}^{-1}$). By solving the 1-D steady-state transport equation with energy-dependent diffusion and radiative cooling, we find that diffusive shock acceleration can energize electrons up to $\\sim 20\\text{ TeV}$. Inverse Compton scattering by these electrons produces non-thermal $γ$-ray emission extending into the TeV band, where fast radiative cooling dominates over spatial escape. The predicted volume-averaged spectrum aligns with the Fermi-bubble and HAWC upper limits around TeV energies. Furthermore, because multi-TeV electrons cool before escaping, their emission is confined to a thin rim $\\lesssim1$kpc behind the shock front, enhancing limb brightness. We conclude that this TeV shell can be a prime observational signature to test diffuse shock acceleration of cosmic rays in these feedback-driven bubbles and presents a promising morphological target for the CTAO-South.",
+   "author_hits": [],
+   "authors": [
+    "Manami Roy"
+   ],
+   "first_seen": "2026-12-18",
+   "id": "2612.28952",
+   "keyword_hits": [
+    "cosmic rays"
+   ],
+   "primary": "astro-ph.HE",
+   "published": "2026-12-17",
+   "score": 3,
+   "summary": "",
+   "title": "Prediction of TeV $γ$-ray Emission from galactic bubbles",
+   "why": ""
+  },
+  "2612.29042": {
+   "abstract": "Young stellar ecosystems - aggregations of massive stars and the ambient medium influenced by them - have emerged as powerful accelerators of cosmic rays, as revealed through $γ$-ray observations. In this contribution, I review the current observational perspective, covering $γ$-ray energies from the GeV up to the PeV domain. Several prominent star clusters are discussed in detail: Westerlund 1, the most massive young star cluster in the Milky Way; the enigmatic Cygnus region hosting the Cygnus OB2 association; the 30 Doradus region in the Large Magellanic Cloud, containing the super star cluster R136 and the X-ray superbubble 30 Dor C; and the Galactic mini-starburst W43.",
+   "author_hits": [],
+   "authors": [
+    "Lars Mohrmann"
+   ],
+   "first_seen": "2026-12-18",
+   "id": "2612.29042",
+   "keyword_hits": [
+    "cosmic rays"
+   ],
+   "primary": "astro-ph.HE",
+   "published": "2026-12-17",
+   "score": 3,
+   "summary": "",
+   "title": "Gamma-ray emission from young stellar ecosystems",
+   "why": ""
+  },
+  "2612.29289": {
+   "abstract": "We study an effective mechanism by which stellar-mass primordial black holes (PBHs) assemble into massive seeds for the first galaxies, which naturally avoids the cosmic microwave background $μ$-distortion constraints associated with forming massive PBHs directly. Energy loss to the surrounding dark matter draws the PBHs towards the halo centre, where they form a dense cluster and can merge into a larger black hole. Our model shows how gas cooling accelerates this process, allowing massive seeds to form within tens of millions of years under favourable conditions. Subsequent accretion can grow these seeds into the massive early black holes revealed by the James Webb Space Telescope, connecting a population of small primordial objects with the emergence of the first galactic nuclei.",
+   "author_hits": [],
+   "authors": [
+    "Wei-Xiang Feng",
+    "Florian Kühnel"
+   ],
+   "first_seen": "2026-12-18",
+   "id": "2612.29289",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "astro-ph.GA",
+   "published": "2026-12-17",
+   "score": 0,
+   "summary": "",
+   "title": "Seeding the First Galaxies through Primordial Black Hole Clustering",
+   "why": ""
   }
  },
  "rated": {
@@ -2059,7 +2554,110 @@
   "2612.27160": "2026-12-17",
   "2612.27161": "2026-12-17",
   "2612.27188": "2026-12-17",
-  "2612.27204": "2026-12-17"
+  "2612.27204": "2026-12-17",
+  "2612.27318": "2026-12-18",
+  "2612.27336": "2026-12-18",
+  "2612.27337": "2026-12-18",
+  "2612.27339": "2026-12-18",
+  "2612.27342": "2026-12-18",
+  "2612.27343": "2026-12-18",
+  "2612.27345": "2026-12-18",
+  "2612.27350": "2026-12-18",
+  "2612.27354": "2026-12-18",
+  "2612.27355": "2026-12-18",
+  "2612.27357": "2026-12-18",
+  "2612.27359": "2026-12-18",
+  "2612.27360": "2026-12-18",
+  "2612.27368": "2026-12-18",
+  "2612.27371": "2026-12-18",
+  "2612.27372": "2026-12-18",
+  "2612.27381": "2026-12-18",
+  "2612.27383": "2026-12-18",
+  "2612.27384": "2026-12-18",
+  "2612.27388": "2026-12-18",
+  "2612.27390": "2026-12-18",
+  "2612.27427": "2026-12-18",
+  "2612.27434": "2026-12-18",
+  "2612.27436": "2026-12-18",
+  "2612.27442": "2026-12-18",
+  "2612.27457": "2026-12-18",
+  "2612.27460": "2026-12-18",
+  "2612.27464": "2026-12-18",
+  "2612.27468": "2026-12-18",
+  "2612.27476": "2026-12-18",
+  "2612.27489": "2026-12-18",
+  "2612.27549": "2026-12-18",
+  "2612.27554": "2026-12-18",
+  "2612.27571": "2026-12-18",
+  "2612.27583": "2026-12-18",
+  "2612.27739": "2026-12-18",
+  "2612.27753": "2026-12-18",
+  "2612.27819": "2026-12-18",
+  "2612.27863": "2026-12-18",
+  "2612.27868": "2026-12-18",
+  "2612.27889": "2026-12-18",
+  "2612.27966": "2026-12-18",
+  "2612.27988": "2026-12-18",
+  "2612.28027": "2026-12-18",
+  "2612.28065": "2026-12-18",
+  "2612.28086": "2026-12-18",
+  "2612.28104": "2026-12-18",
+  "2612.28122": "2026-12-18",
+  "2612.28151": "2026-12-18",
+  "2612.28198": "2026-12-18",
+  "2612.28213": "2026-12-18",
+  "2612.28225": "2026-12-18",
+  "2612.28263": "2026-12-18",
+  "2612.28271": "2026-12-18",
+  "2612.28281": "2026-12-18",
+  "2612.28295": "2026-12-18",
+  "2612.28300": "2026-12-18",
+  "2612.28356": "2026-12-18",
+  "2612.28406": "2026-12-18",
+  "2612.28462": "2026-12-18",
+  "2612.28488": "2026-12-18",
+  "2612.28490": "2026-12-18",
+  "2612.28491": "2026-12-18",
+  "2612.28493": "2026-12-18",
+  "2612.28502": "2026-12-18",
+  "2612.28539": "2026-12-18",
+  "2612.28546": "2026-12-18",
+  "2612.28577": "2026-12-18",
+  "2612.28633": "2026-12-18",
+  "2612.28640": "2026-12-18",
+  "2612.28712": "2026-12-18",
+  "2612.28731": "2026-12-18",
+  "2612.28732": "2026-12-18",
+  "2612.28737": "2026-12-18",
+  "2612.28780": "2026-12-18",
+  "2612.28805": "2026-12-18",
+  "2612.28840": "2026-12-18",
+  "2612.28899": "2026-12-18",
+  "2612.28921": "2026-12-18",
+  "2612.28952": "2026-12-18",
+  "2612.28961": "2026-12-18",
+  "2612.28973": "2026-12-18",
+  "2612.28985": "2026-12-18",
+  "2612.29013": "2026-12-18",
+  "2612.29024": "2026-12-18",
+  "2612.29042": "2026-12-18",
+  "2612.29073": "2026-12-18",
+  "2612.29088": "2026-12-18",
+  "2612.29113": "2026-12-18",
+  "2612.29193": "2026-12-18",
+  "2612.29243": "2026-12-18",
+  "2612.29257": "2026-12-18",
+  "2612.29263": "2026-12-18",
+  "2612.29279": "2026-12-18",
+  "2612.29281": "2026-12-18",
+  "2612.29283": "2026-12-18",
+  "2612.29288": "2026-12-18",
+  "2612.29289": "2026-12-18",
+  "2612.29293": "2026-12-18",
+  "2612.29302": "2026-12-18",
+  "2612.29369": "2026-12-18",
+  "2612.29381": "2026-12-18",
+  "2612.29432": "2026-12-18"
  },
  "started": "2026-12-15"
 }
