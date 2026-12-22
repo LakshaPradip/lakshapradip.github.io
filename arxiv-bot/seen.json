@@ -876,7 +876,16 @@
   "2612.35273": "2026-12-22",
   "2612.35281": "2026-12-22",
   "2612.35303": "2026-12-22",
-  "2612.35330": "2026-12-22"
+  "2612.35330": "2026-12-22",
+  "2612.35388": "2026-12-22",
+  "2612.35422": "2026-12-22",
+  "2612.35436": "2026-12-22",
+  "2612.35438": "2026-12-22",
+  "2612.35453": "2026-12-22",
+  "2612.35463": "2026-12-22",
+  "2612.35482": "2026-12-22",
+  "2612.35489": "2026-12-22",
+  "2612.35521": "2026-12-22"
  },
  "papers": {
   "2612.15108": {
@@ -3128,6 +3137,48 @@
    "summary": "",
    "title": "Probing coannihilating scalar dark matter with semi-visible Higgs decays",
    "why": ""
+  },
+  "2612.35436": {
+   "abstract": "The gravitational potential of the Milky Way modifies the local distribution of relic neutrinos, making the expected signal from the Cosmic Neutrino Background (C$ν$B) sensitive to the properties of the galactic dark matter halo. Since such dependence is primarily affected by the mass of the Milky Way, $M_\\mathrm{MW}$, we aim to use a direct detection experiment in order to constrain it. Focusing on a PTOLEMY-like experiment, we investigate the sensitivity to the halo mass under different assumptions on the detector energy resolution, target mass and neutrino mass. Although the neutrino clustering exhibits a clear dependence on the Milky Way halo mass, we find that obtaining constraints on it is difficult because an observation of multiple neutrino capture peaks is required in order to break the degeneracies with other parameters. In the most optimistic case identified in our analysis, we find that a bigger and more precise PTOLEMY-like experiment could obtain an indication of a positive neutrino measurement of the Milky Way halo mass, while a claim for a measurement would require an even better experimental setup. Such constraint would be not competitive with existing astrophysical measurements, but since it will be obtained with a totally complementary method, it will confirm our knowledge of the Milky Way halo in an independent way.",
+   "author_hits": [],
+   "authors": [
+    "Pietro Ghedini",
+    "Stefano Gariazzo"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "2612.35436",
+   "keyword_hits": [
+    "dark matter",
+    "cosmic neutrino background"
+   ],
+   "primary": "astro-ph.CO",
+   "published": "2026-12-21",
+   "score": 5,
+   "summary": "The paper studies how the Milky Way halo mass affects relic neutrino clustering and whether a PTOLEMY-like experiment could constrain it through neutrino capture. It finds constraints are difficult and need multiple capture peaks, with a larger, higher-resolution detector needed for an indication.",
+   "title": "The Lightest (Cannot Quite) Weigh the Heaviest: Dark Matter Halo Masses from the C$\\boldsymbolν$B",
+   "why": "Cosmic neutrino background detection touches my neutrino and dark matter interests, though it is not connected to atmospheric fluxes."
+  },
+  "2612.35438": {
+   "abstract": "The Tenerife Microwave Spectrometer (TMS) will measure the cosmic microwave background spectrum at $10$--$20$\\,GHz. We forecast its sensitivity to photon conversion using both the mean temperature across the band and the spectral shape. The latter benefits from an expected relative stability of $3\\,μ$K per sub-band, compared with an absolute accuracy of $91.3\\,μ$K on the band mean. For axion-like particles converting in a primordial magnetic field, the spectral shape improves on the COBE/FIRAS coupling bound by a factor of $5$--$15$ over $2\\times10^{-9}$--$10^{-4}$\\,eV. For comoving fields above $0.05$\\,nG, photon--axion conversion could therefore leave a measurable spectral signature at couplings still allowed by astrophysical searches that do not assume axion dark matter. In the Milky Way, the observed hot gaseous halo confines the projected reach to a narrow mass window near $10^{-12}$\\,eV. The most favourable halo models give a reach comparable to CAST, well above the existing X-ray limits on the coupling. For dark photons, the spectral shape improves on the COBE/FIRAS kinetic-mixing bound by about an order of magnitude over $2\\times10^{-15}$--$10^{-4}$\\,eV. Forhigh-frequency gravitational waves converting into photons in a primordial magnetic field, the projected strain reach improves on ARCADE\\,2 by a factor of about $44$ at $10.5$\\,GHz. Conversion in the Galactic magnetic field provides a measurement independent of cosmological magnetic field uncertainties, although both channels require energy densities far above closure for a broad background.",
+   "author_hits": [],
+   "authors": [
+    "Jorge Terol Calvo",
+    "Mateo Fernández Torreiro",
+    "Jorge Martín Camalich",
+    "José Alberto Rubiño-Martín",
+    "Ruben Zatini"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "2612.35438",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "astro-ph.CO",
+   "published": "2026-12-21",
+   "score": 1,
+   "summary": "",
+   "title": "Probing Axions, Dark Photons and Gravitational Waves with the Tenerife Microwave Spectrometer",
+   "why": ""
   }
  },
  "rated": {
@@ -4002,7 +4053,16 @@
   "2612.35273": "2026-12-22",
   "2612.35281": "2026-12-22",
   "2612.35303": "2026-12-22",
-  "2612.35330": "2026-12-22"
+  "2612.35330": "2026-12-22",
+  "2612.35388": "2026-12-22",
+  "2612.35422": "2026-12-22",
+  "2612.35436": "2026-12-22",
+  "2612.35438": "2026-12-22",
+  "2612.35453": "2026-12-22",
+  "2612.35463": "2026-12-22",
+  "2612.35482": "2026-12-22",
+  "2612.35489": "2026-12-22",
+  "2612.35521": "2026-12-22"
  },
  "started": "2026-12-15"
 }
