@@ -468,6 +468,7 @@
   "2612.25341": "2026-12-17",
   "2612.25343": "2026-12-17",
   "2612.25353": "2026-12-17",
+  "2612.25462": "2026-12-22",
   "2612.25468": "2026-12-17",
   "2612.25470": "2026-12-17",
   "2612.25523": "2026-12-17",
@@ -728,7 +729,154 @@
   "2612.31329": "2026-12-21",
   "2612.31337": "2026-12-21",
   "2612.31355": "2026-12-21",
-  "2612.31357": "2026-12-21"
+  "2612.31357": "2026-12-21",
+  "2612.31365": "2026-12-22",
+  "2612.31428": "2026-12-22",
+  "2612.31444": "2026-12-22",
+  "2612.31464": "2026-12-22",
+  "2612.31467": "2026-12-22",
+  "2612.31471": "2026-12-22",
+  "2612.31476": "2026-12-22",
+  "2612.31478": "2026-12-22",
+  "2612.31484": "2026-12-22",
+  "2612.31488": "2026-12-22",
+  "2612.31490": "2026-12-22",
+  "2612.31497": "2026-12-22",
+  "2612.31498": "2026-12-22",
+  "2612.31506": "2026-12-22",
+  "2612.31523": "2026-12-22",
+  "2612.31533": "2026-12-22",
+  "2612.31534": "2026-12-22",
+  "2612.31540": "2026-12-22",
+  "2612.31554": "2026-12-22",
+  "2612.31564": "2026-12-22",
+  "2612.31568": "2026-12-22",
+  "2612.31574": "2026-12-22",
+  "2612.31578": "2026-12-22",
+  "2612.31582": "2026-12-22",
+  "2612.31583": "2026-12-22",
+  "2612.31588": "2026-12-22",
+  "2612.31605": "2026-12-22",
+  "2612.31695": "2026-12-22",
+  "2612.31721": "2026-12-22",
+  "2612.31722": "2026-12-22",
+  "2612.31732": "2026-12-22",
+  "2612.31760": "2026-12-22",
+  "2612.31858": "2026-12-22",
+  "2612.31861": "2026-12-22",
+  "2612.31941": "2026-12-22",
+  "2612.31961": "2026-12-22",
+  "2612.31965": "2026-12-22",
+  "2612.31990": "2026-12-22",
+  "2612.32037": "2026-12-22",
+  "2612.32133": "2026-12-22",
+  "2612.32215": "2026-12-22",
+  "2612.32251": "2026-12-22",
+  "2612.32267": "2026-12-22",
+  "2612.32273": "2026-12-22",
+  "2612.32307": "2026-12-22",
+  "2612.32351": "2026-12-22",
+  "2612.32397": "2026-12-22",
+  "2612.32422": "2026-12-22",
+  "2612.32461": "2026-12-22",
+  "2612.32480": "2026-12-22",
+  "2612.32495": "2026-12-22",
+  "2612.32506": "2026-12-22",
+  "2612.32573": "2026-12-22",
+  "2612.32690": "2026-12-22",
+  "2612.32704": "2026-12-22",
+  "2612.32743": "2026-12-22",
+  "2612.32836": "2026-12-22",
+  "2612.32855": "2026-12-22",
+  "2612.32940": "2026-12-22",
+  "2612.32955": "2026-12-22",
+  "2612.32967": "2026-12-22",
+  "2612.33027": "2026-12-22",
+  "2612.33051": "2026-12-22",
+  "2612.33058": "2026-12-22",
+  "2612.33098": "2026-12-22",
+  "2612.33101": "2026-12-22",
+  "2612.33145": "2026-12-22",
+  "2612.33216": "2026-12-22",
+  "2612.33230": "2026-12-22",
+  "2612.33233": "2026-12-22",
+  "2612.33272": "2026-12-22",
+  "2612.33275": "2026-12-22",
+  "2612.33302": "2026-12-22",
+  "2612.33335": "2026-12-22",
+  "2612.33356": "2026-12-22",
+  "2612.33380": "2026-12-22",
+  "2612.33410": "2026-12-22",
+  "2612.33518": "2026-12-22",
+  "2612.33570": "2026-12-22",
+  "2612.33592": "2026-12-22",
+  "2612.33639": "2026-12-22",
+  "2612.33679": "2026-12-22",
+  "2612.33728": "2026-12-22",
+  "2612.33735": "2026-12-22",
+  "2612.33743": "2026-12-22",
+  "2612.33744": "2026-12-22",
+  "2612.33804": "2026-12-22",
+  "2612.33807": "2026-12-22",
+  "2612.33824": "2026-12-22",
+  "2612.33949": "2026-12-22",
+  "2612.33953": "2026-12-22",
+  "2612.33964": "2026-12-22",
+  "2612.34036": "2026-12-22",
+  "2612.34064": "2026-12-22",
+  "2612.34095": "2026-12-22",
+  "2612.34139": "2026-12-22",
+  "2612.34158": "2026-12-22",
+  "2612.34162": "2026-12-22",
+  "2612.34183": "2026-12-22",
+  "2612.34214": "2026-12-22",
+  "2612.34261": "2026-12-22",
+  "2612.34293": "2026-12-22",
+  "2612.34315": "2026-12-22",
+  "2612.34326": "2026-12-22",
+  "2612.34373": "2026-12-22",
+  "2612.34385": "2026-12-22",
+  "2612.34409": "2026-12-22",
+  "2612.34416": "2026-12-22",
+  "2612.34511": "2026-12-22",
+  "2612.34563": "2026-12-22",
+  "2612.34599": "2026-12-22",
+  "2612.34610": "2026-12-22",
+  "2612.34644": "2026-12-22",
+  "2612.34662": "2026-12-22",
+  "2612.34687": "2026-12-22",
+  "2612.34694": "2026-12-22",
+  "2612.34752": "2026-12-22",
+  "2612.34842": "2026-12-22",
+  "2612.34923": "2026-12-22",
+  "2612.34959": "2026-12-22",
+  "2612.34976": "2026-12-22",
+  "2612.35011": "2026-12-22",
+  "2612.35013": "2026-12-22",
+  "2612.35015": "2026-12-22",
+  "2612.35035": "2026-12-22",
+  "2612.35049": "2026-12-22",
+  "2612.35055": "2026-12-22",
+  "2612.35060": "2026-12-22",
+  "2612.35062": "2026-12-22",
+  "2612.35074": "2026-12-22",
+  "2612.35078": "2026-12-22",
+  "2612.35081": "2026-12-22",
+  "2612.35092": "2026-12-22",
+  "2612.35105": "2026-12-22",
+  "2612.35141": "2026-12-22",
+  "2612.35148": "2026-12-22",
+  "2612.35156": "2026-12-22",
+  "2612.35184": "2026-12-22",
+  "2612.35220": "2026-12-22",
+  "2612.35242": "2026-12-22",
+  "2612.35245": "2026-12-22",
+  "2612.35254": "2026-12-22",
+  "2612.35263": "2026-12-22",
+  "2612.35273": "2026-12-22",
+  "2612.35281": "2026-12-22",
+  "2612.35303": "2026-12-22",
+  "2612.35330": "2026-12-22"
  },
  "papers": {
   "2612.15108": {
@@ -2417,6 +2565,569 @@
    "summary": "",
    "title": "Searching for Ultralight Dark Matter with Pulsar Timing Correlations as a Smoking Gun",
    "why": ""
+  },
+  "2612.31365": {
+   "abstract": "Neutrino oscillation experiments sensitive to the \"atmospheric neutrino mass splitting\" effectively probe different combinations of $|Δm^2_{31}|$ and $|Δm^2_{32}|$. Combining global measurements of these parameters enables a direct determination of the neutrino mass ordering (MO), where $|Δm^2_{31}| > |Δm^2_{32}|$ indicates the normal ordering (NO) and vice versa for the inverted ordering (IO). In this paper, we combine measurements from JUNO and Daya Bay with accelerator and atmospheric neutrino data without using their internal MO sensitivity. Projected onto the difference $|Δm^2_{31}|-|Δm^2_{32}|$, the combined best fit lies 0.32$σ$ from NO and 2.69$σ$ from IO, indicating a moderate preference for NO. We observe that JUNO plays the dominant role in breaking the degeneracy among the datasets. By recasting published results into two-dimensional constraints free of prior ordering assumptions, this approach isolates the standalone external sensitivity and offers a direct way to visualize the MO.",
+   "author_hits": [],
+   "authors": [
+    "Jinjing Li",
+    "Jianglai Liu"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "2612.31365",
+   "keyword_hits": [],
+   "primary": "hep-ph",
+   "published": "2026-12-21",
+   "score": 5,
+   "summary": "Combines JUNO, Daya Bay, accelerator and atmospheric data to determine the neutrino mass ordering without using each experiment's internal ordering sensitivity. The combined fit gives a moderate preference for normal ordering, with JUNO dominating.",
+   "title": "Neutrino Mass Ordering Without Prior Hypothesis Testing",
+   "why": "Neutrino oscillation and mass-ordering result including atmospheric data, useful context for my neutrino physics interests."
+  },
+  "2612.31490": {
+   "abstract": "Dual-phase xenon experiments set the strongest limits on dark matter (DM)-nucleon scattering above a few GeV, but lose most of their sensitivity for sub-GeV masses, whose nuclear recoils fall below the keV-scale reconstruction threshold. We show that some of this reach can be recovered with data that experiments with continuous recording already have. The dark-electron rate, i.e., the raw electron hit rate, is usually discarded or heavily cut as background, but it can be used to perform an annual modulation search with the Migdal effect. This lowers the threshold to a single electron while retaining most of the exposure. We use this strategy to estimate the sensitivity of PandaX-4T, XENONnT, LZ, PandaX-xT, and XLZD. At the current measured dark-electron rate, a one-year exposure of an LZ-sized detector with continuous recording could reach the strongest existing limits for DM masses of tens of MeV for a heavy mediator. With an order-of-magnitude reduction in this rate, XLZD could improve on all current direct detection limits by at least an order of magnitude over a broad range of MeV-scale masses. Our work motivates new analyses that can be performed now with existing data, at no extra cost.",
+   "author_hits": [],
+   "authors": [
+    "Lillian Santos-Olmsted",
+    "Rebecca K. Leane",
+    "Carlos Blanco",
+    "John F. Beacom"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "2612.31490",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "hep-ph",
+   "published": "2026-12-18",
+   "score": 2,
+   "summary": "",
+   "title": "New Probe of Dark Matter-Nucleon Scattering with the Xenon Dark-Electron Rate",
+   "why": ""
+  },
+  "2612.31497": {
+   "abstract": "In this work we have considered the case of a sub-eV sterile neutrino endowed with a new interaction with ordinary baryonic matter, which modifies the neutrino-matter interaction Hamiltonian and therefore the neutrino oscillations in the $3+1$ framework. We have studied the impact of the sterile-matter interaction strength in a DUNE-like experiment as a representative long-baseline experimental setup. We performed a sensitivity analysis of the expected neutral current events at the DUNE-like experiment far detector. This signal depends on nontrivial correlations among the $3+1$ sterile parameters and the sterile interaction strength. In particular, a sizeable sterile matter interaction can suppress, rather than enhance, the conversion expected in the standard $3+1$ scenario. Besides amplitude cancellations at probability level, we found there is a significant potential to probe the sterile interaction strength in the parameter region $Δm^2_{41}\\lesssim 10^{-3}\\,\\mathrm{eV}^2$ for the sterile-mixing configurations considered, assuming a benchmark level of systematic uncertainties. We consider a $U(1)_B$ realization mediated by a light $Z'$ gauge boson and reinterpret existing collider and fixed-target mediator searches to constrain some scenarios of such a realization.",
+   "author_hits": [],
+   "authors": [
+    "Carolina Arbeláez",
+    "David V. Forero",
+    "Óscar Zapata"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "2612.31497",
+   "keyword_hits": [
+    "neutrino oscillations"
+   ],
+   "primary": "hep-ph",
+   "published": "2026-12-18",
+   "score": 6,
+   "summary": "Studies a sub-eV sterile neutrino with a new interaction with baryonic matter, modifying matter effects in 3+1 oscillations at DUNE-like long-baseline experiments. Finds neutral-current sensitivity to the sterile interaction strength and reinterprets collider constraints on a light Z' mediator.",
+   "title": "Sterile-neutrino matter effects on neutrino oscillations at long-baseline experiments",
+   "why": "Neutrino oscillations with new matter interactions, close to my NSI and oscillation interests."
+  },
+  "2612.31523": {
+   "abstract": "HEPmate is an open-source companion for the phenomenology of models beyond the Standard Model, designed to be used through an AI agent. After the user asks a question in plain words, the agent (Claude Code, Codex, or HEPmate's own application with the language model of your choice) writes the model in a short YAML file, decides what to run, and HEPmate checks the model (anomalies, gauge invariance, completeness of the Lagrangian, scalar potential, neutrino masses, dark symmetries) and drives SARAH, SPheno, micrOMEGAs, HiggsTools, Z'-explorer, MadGraph, Matchete, DsixTools, flavio, smelli, Sym2Int and GroupMath with it. The division of labor is the central idea: the agent's part is creative and may differ from one session to the next, but everything after it is fully deterministic. Every number comes from the programs, never from the language model, and every session can end with the list of commands that reproduces it. We describe the design of HEPmate, its installation and first steps, four complete sessions with an agent (scalar singlet dark matter, a vector-like lepton in a global fit, the LHC limits on a $B-L$ gauge boson and an inconsistent model that the checks stop before anything runs) and the validation of each step against independent results.",
+   "author_hits": [],
+   "authors": [
+    "Avelino Vicente"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "2612.31523",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "hep-ph",
+   "published": "2026-12-18",
+   "score": 0,
+   "summary": "",
+   "title": "HEPmate: your AI companion for high energy physics",
+   "why": ""
+  },
+  "2612.31721": {
+   "abstract": "Whether neutrinos are Dirac or Majorana particles is tied to the origin of their masses and to the conservation of lepton number, but the standard probe, neutrinoless double beta decay, can only establish the Majorana case. In the presence of general neutrino interactions (GNIs) that conserve lepton flavor, part of the space of possible electron recoil spectra in neutrino--electron scattering can only be reached by Dirac neutrinos, so that a measurement of the spectrum can establish the Dirac nature of neutrinos. Current CHARM-II and MINERvA data cannot yet decide: they are consistent with Majorana neutrinos, but also allow a large region of that space that only Dirac neutrinos can reach. We show that, in practice, the spectrum must be measured with both neutrinos and antineutrinos of the same flavor: with a single beam polarity, the part of the spectrum that only Dirac neutrinos can produce is almost exactly mimicked by changes allowed for Majorana neutrinos. Solar and reactor experiments, which detect only neutrinos or only antineutrinos, are therefore much less sensitive, despite their large statistics. The DUNE near detector, with large samples in both horn polarities and event-by-event reconstruction of the inelasticity, is the only planned facility able to make such a measurement: with two-parameter confidence regions, it would exclude Majorana neutrinos over $90\\%$ ($71\\%$) of the Dirac-only region allowed by current spectral data at 90\\% confidence level ($5σ$). We also derive updated bounds on the individual couplings, the first to include MINERvA data, and discuss what a positive signal at DUNE would imply without the assumption of lepton-flavor conservation.",
+   "author_hits": [],
+   "authors": [
+    "Werner Rodejohann",
+    "Xun-Jie Xu",
+    "Carlos E. Yaguna"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "2612.31721",
+   "keyword_hits": [],
+   "primary": "hep-ph",
+   "published": "2026-12-18",
+   "score": 6,
+   "summary": "Shows that neutrino-electron scattering spectra measured with both neutrino and antineutrino beams can establish the Dirac nature of neutrinos under general interactions. DUNE near detector could exclude Majorana neutrinos over most of the Dirac-only region allowed by current data.",
+   "title": "DUNE and the Nature of Neutrinos",
+   "why": "Neutrino physics beyond the Standard Model with DUNE; worth a look for neutrino-interaction ideas, though not my flux topics."
+  },
+  "2612.31722": {
+   "abstract": "We use 79,363 transits of 1,777 asteroids observed by Gaia to constrain the radial distribution of dark matter (DM). For a uniform density, our nominal one-sided $95\\%$ upper limit is $8.90 \\times 10^{-15}$ kg m$^{-3}$. This is $1.66 \\times 10^{7}$ times the mean DM density in the solar neighborhood commonly assumed in direct detection experiments, $\\barρ_{\\mathrm{DM}} = 0.3$ GeV $c^{-2}$ cm$^{-3}$. The region between 1.5 and 3.5 astronomical units (au) accounts for $97.3\\%$ of the response to a uniform density. Allowing the density to vary with radius, we constrain its volume-weighted average in a Gaussian window. For a standard deviation of 0.25 au, the simultaneous $95\\%$ upper limit is most stringent near 2.41 au, where it reaches $10.52 \\times 10^{-15}$ kg m$^{-3}$, or $1.97 \\times 10^{7} \\barρ_{\\mathrm{DM}}$. How much does the radial distribution matter? Placing a fixed mass in the innermost and outermost of 16 equal-width shells can reduce the astrometric signal to $30\\%$ of that for a uniform belt. Following the same asteroids over longer intervals and at different orbital phases helps distinguish the displacement due to DM from a small change in the initial orbit. For 787 asteroids, spreading the same number of transits over 5.49 years instead of three reduces the formal uncertainty by a median factor of 7.27. Our constraints cover a new regime of radii and provide a roadmap to ultimately discover dark matter, gravitationally, in the solar system.",
+   "author_hits": [],
+   "authors": [
+    "Yu-Dai Tsai"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "2612.31722",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "astro-ph.CO",
+   "published": "2026-12-18",
+   "score": 1,
+   "summary": "",
+   "title": "Constraints on the Radial Distribution of Dark Matter from Gaia DR4 Asteroid Orbits",
+   "why": ""
+  },
+  "2612.31732": {
+   "abstract": "The spatial distribution of gamma rays from dark matter (DM) annihilation is usually assumed to follow an astrophysical $J$-factor which is usually assumed to depend on the square of the density distribution of dark matter along the line-of-sight, which is valid for $s$-wave annihilation. This simple dependence of the $J$-factor can be altered through two main mechanisms: a) velocity dependence of the DM annihilation cross-section, b) inclusion of substructure in the DM halo. Combining these two is non-trivial since the substructures have different velocity dispersions which need to be taken into account when constructing the velocity-dependent $J$-factors. We calculate these factors for three Milky Way mass models, using Eddington inversion techniques in the spherically symmetric approximation and considering orbital anisotropy observed from experimental data and large scale cosmological surveys . In applying these factors to the published Fermi-LAT gamma-ray line-flux limits, the $s$-wave limit at 102~GeV in the $41^\\circ$ region changes from $7.09\\times10^{-28}$ to $2.65\\times10^{-28}$~cm$^3$\\,s$^{-1}$ as increasing complexity of milky way mass models, and inclusion of orbital anisotropy changes the $p$-wave limit by about 10\\%. The same halo models suppress endothermic scattering at the 248~keV LUX-ZEPLIN recoil energy under our adopted boundary conditions. We show that it is crucial to account for the substructure effects when trying to draw inferences of the velocity dependence of the annihilation signal. As with all J-factor inferences, our prediction has a large uncertainty in the region very close to the galactic center due to a poorly constrained inner DM density profile, however, our predictions are robust away from the galactic center.",
+   "author_hits": [],
+   "authors": [
+    "Sutirtha Mukherjee"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "2612.31732",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "astro-ph.HE",
+   "published": "2026-12-18",
+   "score": 3,
+   "summary": "",
+   "title": "Observationally Inferred Velocity-Dependent J-Factors of the Milky Way Halo for Dark Matter Indirect Detection",
+   "why": ""
+  },
+  "2612.32351": {
+   "abstract": "Multidimensional core-collapse simulations that follow the explosion for several seconds increasingly find black hole supernovae (BHSNe), in which the proto-neutron star (PNS) collapses to a black hole (BH) while the explosion is still developing. We present the gravitational wave, neutrino and light-curve signatures of 18 BHSNe simulated in two-dimensional axisymmetry. The progenitors span 20-60 $M_\\odot$, form a BH 0.75-4.7 s after bounce, and explode with energies of $2\\times10^{49}$-$3\\times10^{51}$ erg. With tracer-particle nucleosynthesis and the SNEC code, we compute the first light curves for a suite of BHSNe. The models up to 45 $M_\\odot$ resemble Type IIP supernovae, eject up to 0.15 $M_\\odot$ of $^{56}$Ni, and show no clear sign of the BH, although some eject so little oxygen that nebular spectra would underestimate their progenitor mass. The least energetic models give faint, nearly year-long plateaus with no radioactive tail. We follow the PNS oscillations up to 10 kHz in the gravitational waves, PNS radius and central density. Besides the dominant ridge, identified by perturbation analysis as the $g_1$ mode below the power gap and the f-mode above it and reaching 2.3-4.1 kHz at BH formation, these reveal p-mode overtones and further modes, not all quadrupolar, reaching from the surface into the core. These include the fundamental radial mode, whose frequency falls towards zero as the PNS approaches its maximum mass. It imprints on the neutrinos, modulating the IceCube count rate by up to 2%, with an expected single-trial significance of $4.5σ$ for a source at 3.5 kpc without flavor conversion.",
+   "author_hits": [],
+   "authors": [
+    "Oliver Eggenberger Andersen",
+    "Evan O'Connor",
+    "Shuai Zha",
+    "Haakon Andresen"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "2612.32351",
+   "keyword_hits": [
+    "IceCube"
+   ],
+   "primary": "astro-ph.HE",
+   "published": "2026-12-19",
+   "score": 5,
+   "summary": "Presents gravitational-wave, neutrino and light-curve signatures of 18 two-dimensional black hole supernova simulations. PNS radial-mode oscillations modulate the IceCube neutrino count rate by up to 2%, giving 4.5σ single-trial significance for a source at 3.5 kpc.",
+   "title": "Gravitational Waves, Neutrinos and Light Curves of Black Hole Supernovae",
+   "why": "Supernova neutrino signal in IceCube is in my neutrino interests, though far from atmospheric flux work."
+  },
+  "2612.32422": {
+   "abstract": "The diffuse supernova neutrino background (DSNB) probes stellar core collapses across cosmic history. Motivated by the recent Super-Kamiokande (SK) DSNB indication, we investigate systematically how the DSNB input ingredients shape the DSNB. We explore 10,800 model combinations of binary stellar population synthesis, core-collapse outcome criteria, core-collapse neutrino modeling, and other inputs. Our fiducial electron antineutrino DSNB flux of 3.8 cm^{-2} s^{-1} over 13.3-35 MeV is in close proximity to the SK best-fit indication. When varying inputs individually around our fiducial model, only a higher maximum proto-neutron star mass or a higher core-collapse rate raises the flux above the $1σ$ interval of the SK indication. No input by itself lowers the flux below the $1σ$ interval of the SK indication. Keeping the core-collapse rate at its nominal value and varying all other inputs together, the highest flux model reaches some three times the SK best-fit indication. Future measurements of the DSNB flux and spectral hardness would help distinguish higher core-collapse rate normalizations from a larger high energy contribution from black hole forming collapses, opening a path toward DSNB astrophysics.",
+   "author_hits": [],
+   "authors": [
+    "Andrew Caruso",
+    "Shunsaku Horiuchi",
+    "Tomoya Kinugawa",
+    "Volodymyr Takhistov"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "2612.32422",
+   "keyword_hits": [],
+   "primary": "astro-ph.HE",
+   "published": "2026-12-19",
+   "score": 6,
+   "summary": "Systematically explores 10,800 model combinations of stellar population synthesis, collapse outcomes and neutrino modeling to interpret the Super-Kamiokande DSNB indication. Finds the fiducial flux matches SK, with only higher maximum PNS mass or core-collapse rate raising it significantly.",
+   "title": "Interpreting the Diffuse Supernova Neutrino Background Signal: Flux and Spectral Hardness",
+   "why": "Relevant supernova-neutrino flux modeling; useful context for diffuse neutrino backgrounds, though not atmospheric or prompt fluxes."
+  },
+  "2612.32967": {
+   "abstract": "A broad range of models beyond the cold dark matter (CDM) paradigm affect the large-scale structure of the Universe through characteristic modulations of the linear matter power spectrum, P(k). Many of them lead to scale-dependent modifications of P(k), including free-streaming and interacting dark matter, ultralight axions, non-standard neutrinos, and primordial black holes. We propose an efficient method to constrain such models with a reconstruction of P(k) from its band-powers. Combining Planck and the Atacama Cosmology Telescope (ACT) DR6 observations of the cosmic microwave background (CMB) primary anisotropies and lensing, Dark Energy Spectroscopic Instrument (DESI) DR1 galaxy and quasar clustering, and high-resolution Lyman-$α$ (Ly-$α$) forest data from MIKE/HIRES, we reconstruct P(k) as a set of bandpowers over nearly five decades in wavenumber. We assume a $Λ$CDM expansion history and account for the cosmology dependence of the matter power spectrum via a Gaussian approximation to the full large-scale structure likelihoods. We model each tracer except the CMB primaries at one-loop order in effective field theory which allows an efficient analytic reconstruction of the underlying linear matter power spectrum. The resulting bandpowers can be used to constrain dark matter models. As an illustration, we apply it to two dark matter candidates and constrain (i) the thermal-relic warm dark matter mass to $m_{\\rm WDM} > 4.27\\,\\mathrm{keV}$ (95\\% C.L.); and (ii) density fractions $f_{\\rm ax}$ of an ultralight axion subcomponent in the range $10^{-32}\\leq m_a\\, [\\mathrm{eV}] \\leq 10^{-22}$. In particular, the Ly-$α$ forest yields the tightest constraints to date for axion masses ($m_a \\geq 10^{-25}\\,\\mathrm{eV}$), $f_{\\rm ax}\\lesssim 10\\%$~(95\\% C.L.).",
+   "author_hits": [],
+   "authors": [
+    "Roger de Belsunce",
+    "James M. Sullivan",
+    "Mikhail M. Ivanov",
+    "Vera Gluscevic",
+    "Anton Chudaykin",
+    "Oliver H. E. Philcox"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "2612.32967",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "astro-ph.CO",
+   "published": "2026-12-20",
+   "score": 2,
+   "summary": "",
+   "title": "Dark Matter Constraints from Cosmological Matter Power Reconstruction",
+   "why": ""
+  },
+  "2612.33051": {
+   "abstract": "We perform a systematic one-loop matching onto the Standard Model Effective Field Theory of the scotogenic seesaw model which extends the Standard Model by right-handed neutrinos and an inert scalar doublet. The matching is done for three phenomenologically distinct mass hierarchies by deriving hard-region contributions to one-loop Wilson coefficients of effective operators up to dimension six. Using these results, we analyze dark matter phenomenology and lepton flavor violation (LFV). We find that a single light right-handed neutrino tends to overproduce the dark matter relic density after LFV bounds are imposed, while nearly degenerate light $N_i$ can reproduce the observed relic density via coannihilation. In the scenario with a light inert doublet, only a narrow Higgs-resonance window and a small interval near $M_R\\sim 76$~GeV survive relic density and direct detection constraints. LFV processes, especially $μ\\to eγ$, impose important constraints on the model. The matching results establish a robust top-down effective field theory framework that connects the ultraviolet parameters of the scotogenic seesaw to low-energy observables.",
+   "author_hits": [],
+   "authors": [
+    "Yi Liao",
+    "Xiao-Dong Ma",
+    "Dong Zhang"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "2612.33051",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "hep-ph",
+   "published": "2026-12-20",
+   "score": 3,
+   "summary": "",
+   "title": "Matching scotogenic seesaw model onto SMEFT extended with new light particles",
+   "why": ""
+  },
+  "2612.33216": {
+   "abstract": "Contact repulsion stiffens the breathing motion of an ultralight-dark-matter core more strongly than its quadrupolar deformation. We show how a central black hole (BH), by compressing the core, can reverse the order of these two frequencies. For trial deformations of the equilibrium, the crossing occurs at $U=T$, where $U$ and $T$ are the contact and kinetic energies. Radial readjustment of the modes shifts the crossing to $U/T\\simeq 1.32$ at dimensionless coupling $κ=300$ and BH-to-core mass ratio $0.0570\\pm 0.0002$ (a conservative numerical bracket). On a spherical background the crossing survives linear BH recoil, by the dipole selection rule also found by Chaika et al. We also derive a finite-pinning upper bound on the dipole frequency in terms of the central density. In the noninteracting Coulomb limit the exact squared frequency approaches $27/256$ of this bound. For the forced quadrupole, the total tidal oscillator strength equals the core inertia and its spectral mean squared frequency equals the trial quadrupole frequency squared. These relations bound the static susceptibility and give the spectral form of the dynamical response. The static response remains smooth through the crossing: a quadrupolar tide drives the shape modes.",
+   "author_hits": [],
+   "authors": [
+    "Manan Nigam",
+    "Subhendu Rakshit"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "2612.33216",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "astro-ph.CO",
+   "published": "2026-12-20",
+   "score": 0,
+   "summary": "",
+   "title": "Collective modes and tidal response of a self-interacting ultralight-dark-matter core around a fixed black hole",
+   "why": ""
+  },
+  "2612.33380": {
+   "abstract": "Super-Resonant Dark Matter (SRDM) combines long-range Sommerfeld enhancement from a light mediator ($m_{A}\\ll m_χ$) with a narrow $s$-channel Breit--Wigner resonance ($m_Φ\\simeq 2m_χ$), generating a factorized cross-section enhancement that induces early kinetic decoupling and strong relic-abundance suppression. Existing phenomenological SRDM studies impose both the $2:1$ mass degeneracy and the mediator mass hierarchy by hand and face an Abelian coupling ceiling that restricts strong self-interactions to $\\mathcal{O}(100)\\,\\mathrm{GeV}$. We present an ultraviolet-complete framework based on a five-dimensional (5D) gauged $SO(N)$ symmetry compactified on the orbifold $S^{1}/(\\mathbb{Z}_{2}\\times\\mathbb{Z}_{2}')$ for general $N\\ge 3$. The first Kaluza--Klein (KK) fundamental fermion $χ^{(1)}\\in\\mathbf{N}$ ($m_χ=1/R$) provides KK-parity-stabilized Dirac dark matter; the zero-mode $SO(N)$ gauge bosons $A_μ^{a(0)}$ acquire a small brane-localized mass $m_{A}\\ll 1/R$ and mediate a Casimir-amplified attractive Yukawa force in the $SO(N)$-singlet channel; and the second KK mode of a $(-,-)$ bulk $SO(N)$-singlet pseudoscalar $Φ^{(2)}$ naturally satisfies $m_{Φ^{(2)}}=2/R=2m_χ$ at tree level with an unsuppressed $s$-wave ($^{1}S_{0}$) coupling. Solving the general-$N$ coupled Boltzmann equations across $SO(3)$, $SO(4)$, and $SO(6)$ for six Standard Model (SM) portal configurations ($ν\\barν$, $γγ$, $b\\bar{b}$, $W^{+}W^{-}$, mixed $ν\\barν+γγ$, and all 14 two-body SM channels simultaneously), we find relic-density suppressions down to $Ωh^{2}_{\\mathrm{cBE}}/Ωh^{2}_{\\mathrm{nBE}}\\sim 10^{-10}$ and $266$ viable Planck-band benchmarks ($0.10\\le Ωh^{2}_{\\mathrm{cBE,tot}}\\le 0.14$) satisfying BBN, direct-detection, total Planck CMB, and unitarity bounds.",
+   "author_hits": [],
+   "authors": [
+    "Murat Abdughani"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "2612.33380",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "hep-ph",
+   "published": "2026-12-20",
+   "score": 2,
+   "summary": "",
+   "title": "Naturally Super-Resonant Dark Matter from Five-Dimensional $SO(N)$ Gauge Symmetry",
+   "why": ""
+  },
+  "2612.34064": {
+   "abstract": "Present-day neutron stars (NS) can contain an abundant but extremely weakly-coupled population of $\\sim {\\cal O}(1-100)\\,{\\rm MeV}$ dark matter (DM) particles $χ$ produced in the same core-collapse supernova event that gave birth to a NS. Building on our previous work, we analyze the case of freeze-in dark matter connected to the Standard Model via a massive dark photon. The effective coupling constant that regulates dark matter abundance is very small, e.g. $α_{\\rm FI} \\sim \\mathcal{O}(10^{-26})$, but even that range can be probed by the late-time annihilation of DM and resulting energy injection that raises the observable NS temperature. The production of DM is enhanced when $m_{V}$ is close to the plasma frequency ($\\sim 20$ MeV), in which case the $\\mathcal{O}(10^{-3})$ number of $χ$ particles per baryon can be produced. Using the observational limit on PSR J2144-3933, we derive new constraint on dark photon and dark matter parameter space beyond the reach of other probes, including direct and indirect detection, laboratory beam dumps and supernovae energy loss to DM.",
+   "author_hits": [],
+   "authors": [
+    "Maxim Pospelov",
+    "Samya Roychowdhury"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "2612.34064",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "hep-ph",
+   "published": "2026-12-21",
+   "score": 3,
+   "summary": "",
+   "title": "Freeze-in Dark Matter as Late-Time Heat Engine for Neutron Stars",
+   "why": ""
+  },
+  "2612.34162": {
+   "abstract": "We show that thermal Higgs fluctuations can allow an axionlike particle (ALP) coupled to the Higgs field and the electroweak anomaly to account for both dark matter and the baryon asymmetry without additional dissipation. At high temperatures, the Higgs-induced thermal potential makes the effective ALP mass approximately proportional to temperature, advancing the onset of primordial oscillations. If oscillations begin in this regime and subsequently evolve adiabatically with negligible dissipation, the primordial relic abundance is independent of the zero-temperature ALP mass at leading order for fixed decay constant, initial misalignment angle, and relative potential parameters. For representative sub-eV masses, the primordial abundance is reduced by a factor of several tens compared with the case without the thermal contribution. For a nontrivial relative phase between the Higgs-dependent and Higgs-independent ALP potential terms, thermal Higgs fluctuations and the Higgs condensate shift the potential minimum as the Universe cools. The slow motion of the ALP following the minimum near sphaleron freeze-out drives spontaneous electroweak baryogenesis. Our estimates indicate that both observed abundances can be obtained for a photophobic ALP with a mass around $0.1\\,{\\rm eV}$, a decay constant of a few times $10^{13}\\,{\\rm GeV}$, and an electroweak anomaly scale around $5\\times10^5\\,{\\rm GeV}$, with an initial misalignment angle of a few tenths. In addition, ALP-Higgs mixing induces a Yukawa force with a micrometer-scale range, and thermally produced ALPs contribute $ΔN_{\\rm eff}\\simeq0.04$ while relativistic.",
+   "author_hits": [],
+   "authors": [
+    "Kwang Sik Jeong",
+    "Junbeom Park"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "2612.34162",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "hep-ph",
+   "published": "2026-12-21",
+   "score": 0,
+   "summary": "",
+   "title": "Thermal Higgs Effects in ALP Cogenesis",
+   "why": ""
+  },
+  "2612.34261": {
+   "abstract": "Vector boson mediation between visible and dark sectors is a popular theoretical proposal awaiting experimental tests. These tests are made possible by two potential enhancements on the thermally averaged annihilation cross section $\\langleσv_{\\rm rel}\\rangle$ as the universe cools down. One is the resonance enhancement in the limit $2m_χ\\simeq m_V$, and another is the Sommerfeld enhancement for the regime $m_χ\\gg m_V$ and $α_χ\\gg v_{\\rm rel}$. Here, $m_χ$ and $m_V$ are masses of dark matter (DM) and vector boson mediator, respectively, while $α_χ$ corresponds to $ g_χ^2/(4π)$ with $g_χ$ the DM coupling to vector boson mediator. Using ANTARES and IceCube published upper bounds on $\\langleσ(χ\\barχ \\to ν\\barν) v_{\\rm rel}\\rangle$ from their searches for $χ\\barχ \\to ν\\barν$ in the galactic halo and ANTARES upper bounds on $\\langle σ(χ\\barχ \\to VV \\to ν_μ\\barν_μν_μ\\barν_μ)v_{\\rm rel}\\rangle$ from their search for neutrino signature produced in the same region, we derive constraints on dark-sector mass and coupling parameters.",
+   "author_hits": [],
+   "authors": [
+    "Guey-Lin Lin",
+    "Thi Dieu Hien Van"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "2612.34261",
+   "keyword_hits": [
+    "IceCube",
+    "dark matter"
+   ],
+   "primary": "hep-ph",
+   "published": "2026-12-21",
+   "score": 5,
+   "summary": "Uses ANTARES and IceCube limits on dark matter annihilation to neutrinos in the galactic halo to constrain vector-mediated dark sector masses and couplings. Considers resonance and Sommerfeld enhancements.",
+   "title": "Constraining dark sectors from the search of energetic neutrinos induced by dark matter annihilation in the galactic halo",
+   "why": "Dark matter neutrino constraints from IceCube/ANTARES, relevant to my interest in neutrino production from dark matter."
+  },
+  "2612.34409": {
+   "abstract": "On 2015 October 31, IceCube detected two neutrino events within 106 s from the direction of the jetted narrow-line Seyfert 1 galaxy 1H 0323+342, during $γ$-ray activity and X-ray absorption. I reanalysed the Swift and Fermi-LAT data of that period and the public IceCube data, and compared them with the $γ$-ray outburst of 2025 September, when no neutrinos were detected. An absorption edge at a rest-frame energy of $1.06\\pm0.05$ keV, with optical depth 0.6-1.0, is required at $\\geq99\\%$ confidence on October 22 and 31; its depth follows the soft X-ray flux of the corona, which varies together with the ultraviolet emission of the disc ($L_{\\rm disc}\\simeq7\\times10^{44}$ erg s$^{-1}$). The $γ$-ray flux peaked one day before the neutrinos, at 14 times the catalogue average. The doublet is not significant, and only the more energetic event is plausibly astrophysical. An outflow producing the edge would lack, by a factor of about five, the power needed for the neutrino, but could be the target of the protons of the jet if its column is $10^{23}$-$10^{24}$ cm$^{-2}$. In 2025 the jet was brighter, whereas the absorber was weaker or absent. In the public IceCube data of 2011-2018, no other $γ$-ray outburst or X-ray edge coincides with a high-energy event, and a neutrino rate proportional to the $γ$-ray flux is disfavoured. The chance probability of the coincidence is $3\\times10^{-4}$ ($\\simeq3.5σ$) for thresholds set by the observed event, and $\\sim0.1$-0.2 after trials over the other variable $γ$-ray AGN, for the same thresholds. If the neutrino is astrophysical, the only scenario consistent with the available data is the interaction of protons accelerated in the jet with the absorber crossing it, during the rare states in which both are present.",
+   "author_hits": [],
+   "authors": [
+    "Luigi Foschini"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "2612.34409",
+   "keyword_hits": [
+    "IceCube"
+   ],
+   "primary": "astro-ph.HE",
+   "published": "2026-12-21",
+   "score": 3,
+   "summary": "",
+   "title": "Wind or jet? X-ray absorption in 1H 0323+342 in relation to a possible neutrino flare",
+   "why": ""
+  },
+  "2612.34416": {
+   "abstract": "The field-theoretical $S$-matrix approach to neutrino propagation and oscillations assumes that the initial and final particle states are wave packets, which are superpositions of plane waves, and treats the neutrino as a purely virtual particle propagating over macroscopic distances. Neutrino oscillations arise from the interference of macroscopic Feynman diagrams with intermediate neutrinos of different masses. A duality is established between the modified neutrino propagator and the effective neutrino wave packet evolving with time and distance. We predict the violation of the classical inverse-square law at sub-macroscopic or ultra-short macroscopic baselines (USBL), which are inaccessible in current experiments, as well as at macroscopic short baselines (SBL) via short-distance corrections to the long-baseline (LBL) asymptotics. Available data from former and current SBL reactor antineutrino experiments and from gallium-based solar neutrino detectors with artificial radioactive neutrino sources provide a consistent hint of this latter possibility.",
+   "author_hits": [],
+   "authors": [
+    "Vadim Naumov",
+    "Dmitry Shkirmanov"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "2612.34416",
+   "keyword_hits": [
+    "neutrino oscillations"
+   ],
+   "primary": "hep-ph",
+   "published": "2026-12-21",
+   "score": 4,
+   "summary": "",
+   "title": "Field-Theoretical Treatment of Neutrino Wave Packet Evolution with Distance",
+   "why": ""
+  },
+  "2612.34662": {
+   "abstract": "We present a global analysis of solar, atmospheric, accelerator and reactor neutrino oscillation data, including new results released in 2026. We assume the standard three-neutrino ($3ν$) framework, parametrized by three mixing angles $(θ_{12},θ_{13},\\,θ_{23})$, a Dirac phase $δ$, and two squared mass differences, $δm^2>0$ and $Δm^2 \\gtrless 0 $, where the discrete parameter $α= \\mathrm{sign}(Δm^2)$ distinguishes normal ordering (NO, $α=+1$) from inverted ordering (IO, $α=-1$) for the neutrino masses. First, we combine solar, short-baseline and long-baseline reactor data, that constrain $(θ_{12},δm^2,\\,θ_{13},\\,|Δm^2|)$ but not $(θ_{23},\\,δ,\\,α)$. Next, we introduce in sequence the constraints from the medium-baseline reactor JUNO, from accelerator searches in flavor disappearance and appearance mode, and from atmospheric neutrino experiments, whose combinations can probe the whole parameter space. Including all data, we find that: NO is preferred over IO at $3.9σ$; all the oscillation parameters are constrained at $\\pm 3σ$ level (at least); there are slight hints for $\\sinδ<0$ (at $1.4σ$) and $θ_{23}<π/4$ (at $0.3σ$). The global $3.9σ$ preference for NO is dominated by the combination of atmospheric and JUNO datasets: if JUNO (atmospheric) data are excluded from the fit, the preference is lowered to $2.7σ$ ($2.0σ$), and to $1.0σ$ if both are excluded. We discuss the interplay of different experiments (separately and in combination) in constraining the current $3ν$ scenario. We also highlight a few issues in the oscillation data analysis, that require progress in understanding various neutrino interaction processes and experimental systematics.",
+   "author_hits": [],
+   "authors": [
+    "Francesco Capozzi",
+    "Eligio Lisi",
+    "Francesco Marcone",
+    "Antonio Marrone"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "2612.34662",
+   "keyword_hits": [
+    "neutrino oscillations"
+   ],
+   "primary": "hep-ph",
+   "published": "2026-12-21",
+   "score": 6,
+   "summary": "Global three-neutrino oscillation analysis including new JUNO results, with solar, reactor, accelerator and atmospheric data. Finds normal ordering preferred at 3.9σ, driven by atmospheric plus JUNO data, and flags interaction-modeling issues.",
+   "title": "Global analysis of neutrino oscillations and mass ordering in the light of JUNO",
+   "why": "Global oscillation fit that includes atmospheric neutrino data; useful for my neutrino physics background and oscillation inputs."
+  },
+  "2612.34687": {
+   "abstract": "The annual modulation of the event rate is one of the most distinctive signatures of particle dark matter (DM) in direct detection. Since the time-dependent component is only a small fraction of the total rate, for heavy WIMP searches the signal is limited by the gradual increase in exposure of future detectors. In contrast, for sub-GeV DM the gain in sensitivity comes from a reduction of the experimental threshold and large interaction cross sections are still allowed. Future low-threshold experiments might be able to observe tens of thousands of events. We show that, in this regime, the time dependence of the signal can be used to gain information about the DM interaction, and to identify operators of the non-relativistic effective field theory that explicitly depend on the DM velocity. We illustrate this with the operator $\\mathcal{O}_8$, which can dominate when the DM couples axially to a vector mediator. Although this operator can mimic the recoil spectrum of the standard spin-independent interaction, $\\mathcal{O}_1$, the two interactions predict very different annual modulation signatures. Using SuperCDMS SNOLAB and its proposed zero-voltage upgrades, we show that the time information reduces the number of signal events needed to distinguish them by about an order of magnitude, and we determine the regions of the parameter space where such a discrimination is possible.",
+   "author_hits": [],
+   "authors": [
+    "David Alonso-González",
+    "David Cerdeño"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "2612.34687",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "hep-ph",
+   "published": "2026-12-21",
+   "score": 1,
+   "summary": "",
+   "title": "Annual modulation to discriminate velocity-dependent interactions in sub-GeV dark matter direct detection",
+   "why": ""
+  },
+  "2612.34752": {
+   "abstract": "Axion-like particles (ALPs) may mix with photons in astrophysical magnetic fields, imprinting spectral distortions on the very-high-energy (VHE) gamma-rays of blazars. The nearby BL Lac object Markarian 421 (Mrk 421; $z=0.031$) is a prime target for such a search. In this work, we constrain the ALP-photon coupling using three years of data, from 2021 to 2024, collected by Fermi-LAT and the Large High Altitude Air Shower Observatory (LHAASO). After the quiescent period in 2021, Mrk 421 entered an active phase in 2022, and 23 VHE outbursts were recorded during the campaign. We analyze the time-averaged broadband spectral energy distributions (SEDs) of the four calendar years 2021, 2022, 2023, and 2024, together with the full three-year period from March 2021 to March 2024, five epochs in total, with ALP-photon oscillations taken into account in the jet and the Galactic magnetic fields. Each epoch is fitted separately. Using the ${\\rm CL}_s<0.05$ exclusion criterion, we obtain from the three-year epoch a 95% ${\\rm CL}_s$ exclusion limit of $g_{aγ}\\lesssim3.0\\times10^{-12}\\,\\rm GeV^{-1}$ for the ALP mass range $5.0\\times10^{-9}\\,\\mathrm{eV}\\lesssim m_a\\lesssim4.0\\times10^{-8}\\,\\mathrm{eV}$. For this mass range, the limit is stronger than the earlier Mrk 421 limits obtained with different VHE instruments and exposure windows and is comparable to the strongest astrophysical constraints.",
+   "author_hits": [],
+   "authors": [
+    "Yugen Lin",
+    "Lin-Qing Gao",
+    "Jun-Guang Guo",
+    "Hai-Jun Li"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "2612.34752",
+   "keyword_hits": [
+    "air shower"
+   ],
+   "primary": "hep-ph",
+   "published": "2026-12-21",
+   "score": 1,
+   "summary": "",
+   "title": "ALP-photon coupling constraints from three-year LHAASO observations of Mrk 421",
+   "why": ""
+  },
+  "2612.34923": {
+   "abstract": "The Auger Radio Infill SKALA Extension (ARISE) is a new radio detector array installed in 2025 at the Pierre Auger Observatory in Argentina. ARISE comprises 18 SKALA v2 antennas, each featuring two polarization channels, deployed within 100 m of a surface detector station in the 433 m array of the Observatory, where surface stations are complemented by underground muon detectors. This surface detector station provides the trigger for simultaneous readout of all ARISE antenna channels. The wide frequency range of ARISE, spanning 50-350 MHz, encompasses the sub-band of optimum signal-to-noise ratio for air-shower radio emission against the Galactic radio background and, in combination with the dense antenna spacing, enables a relatively low detection threshold. ARISE therefore aims to achieve full detection efficiency for near-vertical air showers above a few 100 PeV to deliver low systematic uncertainties in physics analyses combining radio measurements with coincident muon detector data. We present a first analysis of several 100 air showers measured with ARISE during its first nine months of operation, providing an initial validation of the detector setup.",
+   "author_hits": [],
+   "authors": [
+    "Carmen Merx",
+    "for the Pierre Auger Collaboration"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "2612.34923",
+   "keyword_hits": [
+    "air shower"
+   ],
+   "primary": "astro-ph.HE",
+   "published": "2026-12-21",
+   "score": 5,
+   "summary": "Presents first results from ARISE, a radio antenna array at the Pierre Auger Observatory combined with surface and underground muon detectors. Validates the setup with several hundred air showers in nine months.",
+   "title": "First Results of the Auger Radio Infill SKALA Extension (ARISE)",
+   "why": "Radio plus muon detector air-shower measurements bear on composition and muon content, tangentially related to my muon puzzle interests."
+  },
+  "2612.34959": {
+   "abstract": "The Wavelength-shifting Optical Module (WOM) is a novel photosensor concept developed as part of the upcoming Upgrade for the IceCube Neutrino Observatory. It uses the technique of wavelength shifting and total internal reflection to increase the photon light yield in the UV-regime of the Cherenkov spectrum. The decoupling of the effective area from the size of light sensors enhances the signal-to-noise-ratio. Twelve WOM modules will be deployed in the IceCube Upgrade to increase the photon detection efficiency and thus enhance future low-energy analyses. The general concept can also be applied at the future IceCube-Gen2 detector, where passive light collecting extensions to the optical sensor modules locally increase the light collection efficiency. This technique would benefit the detection of supernova neutrinos or other particles with low light emissions. We report on new results in characterizing and optimizing the WOM concept, the production status of the modules to be deployed in 2025/26 as well as possible applications of the concept for IceCube-Gen2.",
+   "author_hits": [],
+   "authors": [
+    "Yuriy Popovych"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "2612.34959",
+   "keyword_hits": [
+    "IceCube",
+    "supernova neutrinos"
+   ],
+   "primary": "astro-ph.IM",
+   "published": "2026-12-21",
+   "score": 4,
+   "summary": "",
+   "title": "The Wavelength-Shifting Optical Module in Application to the IceCube Neutrino Observatory",
+   "why": ""
+  },
+  "2612.35055": {
+   "abstract": "We propose a novel $SU(2)_N$ horizontal symmetry acting on two singlet neutrinos utilized in the inverse seesaw mechanism for neutrino mass generation that also induces large neutrino transition magnetic moments. In the limit of $SU(2)_N$ symmetry, the two singlet neutrinos $N_i$ possess a large transition magnetic moment, but no mass. This magnetic moment is transferred to the active neutrinos via $ν-N$ mixing, which can lead to transition moments among active neutrinos as large as $10^{-11}\\,μ_B$. The $SU(2)_N$ symmetry can be a genuine gauge symmetry or a softly broken global symmetry. We also present a realization of this idea with a discrete subgroup of $SU(2)_N$, chosen to be the quaternion group $Q_4$. A small Majorana mass term for the $N$ fields needed for the successful implementation of the inverse seesaw mechanism has a natural origin as one-loop radiative correction in this setup. A new horizontal doublet of charged scalars $(η_1^+,\\,η_2^+)$ and a vector-like charged lepton $E$ are predicted in the minimal model with masses of order TeV. Generalizations of the model where the new particles are $SU(2)_L$ doublets are explored, which can also provide a stable dark matter candidate in a neutral scalar or fermion.",
+   "author_hits": [],
+   "authors": [
+    "K. S. Babu",
+    "Ajay Kaladharan"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "2612.35055",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "hep-ph",
+   "published": "2026-12-21",
+   "score": 3,
+   "summary": "",
+   "title": "Large Neutrino Magnetic Moments from Inverse Seesaw with Novel Horizontal Symmetry",
+   "why": ""
+  },
+  "2612.35060": {
+   "abstract": "We present hadron-level predictions for $D^{*\\pm}$ production in deep-inelastic scattering at the HERA collider at next-to-leading order (NLO) in QCD matched to PYTHIA8 with the POWHEG method. We compare the combined H1+ZEUS measurements of the $D^{*\\pm}$ cross sections with these predictions and with the NLO QCD fixed-order HVQDIS program, in which the charm quarks are turned into $D^{*\\pm}$ mesons using a fragmentation function. We calculate theoretical uncertainties from the scale, charm-quark mass, and matching variations. We obtain the factors that extrapolate the visible $D^{*\\pm}$ cross sections to the reduced charm cross section and redetermine it with the $D^{*\\pm}$ double-differential data. The hadron-level extrapolation factors are larger than those with the fragmentation function by up to $27\\%$ at low $y$, mainly due to hadronization and the parton shower. In several bins, mostly in the lowest $y$ bins, the difference exceeds the extrapolation uncertainties of both calculations.",
+   "author_hits": [],
+   "authors": [
+    "Santiago Castro",
+    "Clara Del Pio",
+    "Adam Kardos",
+    "Sven-Olaf Moch"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "2612.35060",
+   "keyword_hits": [
+    "charm production"
+   ],
+   "primary": "hep-ph",
+   "published": "2026-12-21",
+   "score": 6,
+   "summary": "Computes D* production in HERA deep-inelastic scattering at NLO matched to PYTHIA8 with POWHEG and compares with H1+ZEUS data. Finds hadronization and parton shower raise extrapolation factors to the reduced charm cross section by up to 27%.",
+   "title": "Charm production in deep-inelastic scattering at HERA with NLO QCD matched to a parton shower",
+   "why": "Charm hadroproduction with parton-shower and hadronization effects, useful for thinking about charm cross-section uncertainties feeding my prompt flux."
+  },
+  "2612.35062": {
+   "abstract": "Charged-current absorption on gadolinium offers a way to observe the electron-neutrino component of a nearby core-collapse supernova. We simulate the prompt energy response of an array of gadolinium gallium aluminum garnet (GAGG) crystals and study two observables at a benchmark distance of 168 pc. For a 20-solar-mass Nakazato model and adiabatic flavor conversion, 1 t of GAGG yields 419 selected signal events for normal mass ordering and 378 for inverted ordering over the full emission history. The approximate PIKACHU-based steady background is 0.067 event per ton in the first 100 ms above 3 MeV. In signal-only Poisson simulations, the larger of the two root-mean-square errors on the mean incident energy over 5-80 MeV is 0.60 MeV at 1 t and 0.22 MeV at 10 t. At 10 t it rises to 0.80 MeV when an illustrative energy-dependent cross-section distortion is injected and the nominal response is used for unfolding. For the first 100 ms we compare the joint time and energy distributions from the Nakazato, Fornax, and Kato models, allowing the signal normalization to float. With no external timing constraint, the minimum fraction of simulated experiments favoring the correct ordering is 69.1% at 1 t, 92.2% at 5 t, and 98.7% at 10 t over the tested models, orderings, and cross-section tilts. These fractions describe discrimination within the specified template set and observation window.",
+   "author_hits": [],
+   "authors": [
+    "Takashi Iida"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "2612.35062",
+   "keyword_hits": [],
+   "primary": "hep-ex",
+   "published": "2026-12-21",
+   "score": 5,
+   "summary": "Simulates a ton-scale GAGG detector observing electron neutrinos from a nearby core-collapse supernova via gadolinium absorption. Studies spectral reconstruction and shows mass ordering discrimination reaching about 99% at 10 t.",
+   "title": "Electron neutrinos from a nearby supernova: Spectral reconstruction and mass ordering sensitivity with a ton-scale GAGG detector",
+   "why": "Supernova neutrino detection and mass ordering sensitivity, matching my interest in supernova neutrinos and oscillations."
+  },
+  "2612.35092": {
+   "abstract": "Ultra-heavy dark matter, with masses above 100 TeV, remains an under-explored region of parameter space in indirect dark matter searches. Self-annihilation or decay of these particles may produce very-high-energy gamma rays, motivating observations with instruments optimized at the highest energies. The Dark100 project will consist of an array of 7 telescopes, out of which 4 are currently deployed, using the Panoramic Search for Extraterrestrial Intelligence (PANOSETI) telescope system. It will operate as an imaging atmospheric Cherenkov telescope array, designed to probe gamma rays from tens of TeV up to the PeV scale. We aim to evaluate the sensitivity of the Dark100 array to gamma-ray signals from UHDM annihilation in dwarf spheroidal galaxies, which are among the most promising targets due to their high dark matter content and low astrophysical backgrounds. The expected gamma-ray flux from dark matter annihilation is modeled using benchmark particle physics scenarios and astrophysical J-factors adopted from literature for the selected dwarf spheroidal galaxy. The Dark100 array's instrument response is derived from air-shower simulations and a preliminary instrument model. We present the first estimates of the Dark100 array's sensitivity to dark matter annihilation signals in the ultra-heavy mass regime.",
+   "author_hits": [],
+   "authors": [
+    "Sruthiranjani Ravikularaman"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "2612.35092",
+   "keyword_hits": [
+    "air shower",
+    "dark matter"
+   ],
+   "primary": "astro-ph.HE",
+   "published": "2026-12-21",
+   "score": 3,
+   "summary": "",
+   "title": "Probing ultra-heavy dark matter with PANOSETI: Prospects for dwarf spheroidal searches",
+   "why": ""
+  },
+  "2612.35156": {
+   "abstract": "We present the results of our extensive lattice QCD study of the quark-connected hadronic matrix element relevant to the $J/ψ\\to η_cγ$ and $J/ψ\\to η_c e^+e^-$ decay modes. With our results we obtain $Γ(J/ψ\\to η_cγ) = 2.175(29)$ keV, and $Γ(J/ψ\\to η_c e^+e^-) = 13.22(18)$ eV. A comparison with the literature, as well as with recent experimental studies of these decays, is provided too. In the process we also computed the hyperfine splitting between the two lightest charmonia, and the decay constant $f_{η_c}$, which allowed us to obtain the $η_c$-pole contribution to $J/ψ\\to f\\bar fγ$, where $f$ is a massive neutral fermion, such as a sterile neutrino or a dark matter particle.",
+   "author_hits": [],
+   "authors": [
+    "D. Bečirević",
+    "R. Di Palma",
+    "R. Frezzotti",
+    "G. Gagliardi",
+    "V. Lubicz",
+    "F. Sanfilippo",
+    "N. Tantalo",
+    "G. Tempestilli"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "2612.35156",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "hep-lat",
+   "published": "2026-12-21",
+   "score": 2,
+   "summary": "",
+   "title": "New results on $J/ψ\\to η_cγ$ and $J/ψ\\to η_c e^+e^-$",
+   "why": ""
+  },
+  "2612.35245": {
+   "abstract": "We study semi-visible Higgs decays, $H\\to\\ell^+\\ell^-+\\rm E{\\!\\!\\!/}_T$, as a probe of a dark sector with two complex scalars in which the heavier state decays into the lighter, stable one and a pair of leptons. Working in an effective field theory with operators up to dimension six and a $\\mathbb{Z}_2$ symmetry, the decay rate is controlled by the off-diagonal Higgs portal coupling $C_{H12}$, while the operator mediating the transition between the two scalars, either a contact interaction with leptons or an effective photon coupling, determines the kinematics. Using $pp\\to ZH$ with $Z\\to jj$ and a boosted-decision-tree analysis, we find that the HL-LHC with $3~{\\rm ab}^{-1}$ can probe $C_{H12}\\simeq(1$-$2)\\times10^{-3}$ at the $3σ$ level, beyond current limits on exotic Higgs decays. Interpreting the lighter scalar as thermal dark matter, coannihilation through the Higgs portal alone is accessible only in a narrow region near the Higgs resonance, where direct and indirect detection signals are suppressed. When the relic abundance is instead set by a muon contact interaction, the HL-LHC can test a much wider region, $m_{φ_1}\\simeq34$-55 GeV for $m_{φ_2}=45$-60 GeV, consistent with perturbative unitarity.",
+   "author_hits": [],
+   "authors": [
+    "Arnab Roy",
+    "German Valencia"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "2612.35245",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "hep-ph",
+   "published": "2026-12-21",
+   "score": 2,
+   "summary": "",
+   "title": "Probing coannihilating scalar dark matter with semi-visible Higgs decays",
+   "why": ""
   }
  },
  "rated": {
@@ -2883,6 +3594,7 @@
   "2612.25341": "2026-12-17",
   "2612.25343": "2026-12-17",
   "2612.25353": "2026-12-17",
+  "2612.25462": "2026-12-22",
   "2612.25468": "2026-12-17",
   "2612.25470": "2026-12-17",
   "2612.25523": "2026-12-17",
@@ -3143,7 +3855,154 @@
   "2612.31329": "2026-12-21",
   "2612.31337": "2026-12-21",
   "2612.31355": "2026-12-21",
-  "2612.31357": "2026-12-21"
+  "2612.31357": "2026-12-21",
+  "2612.31365": "2026-12-22",
+  "2612.31428": "2026-12-22",
+  "2612.31444": "2026-12-22",
+  "2612.31464": "2026-12-22",
+  "2612.31467": "2026-12-22",
+  "2612.31471": "2026-12-22",
+  "2612.31476": "2026-12-22",
+  "2612.31478": "2026-12-22",
+  "2612.31484": "2026-12-22",
+  "2612.31488": "2026-12-22",
+  "2612.31490": "2026-12-22",
+  "2612.31497": "2026-12-22",
+  "2612.31498": "2026-12-22",
+  "2612.31506": "2026-12-22",
+  "2612.31523": "2026-12-22",
+  "2612.31533": "2026-12-22",
+  "2612.31534": "2026-12-22",
+  "2612.31540": "2026-12-22",
+  "2612.31554": "2026-12-22",
+  "2612.31564": "2026-12-22",
+  "2612.31568": "2026-12-22",
+  "2612.31574": "2026-12-22",
+  "2612.31578": "2026-12-22",
+  "2612.31582": "2026-12-22",
+  "2612.31583": "2026-12-22",
+  "2612.31588": "2026-12-22",
+  "2612.31605": "2026-12-22",
+  "2612.31695": "2026-12-22",
+  "2612.31721": "2026-12-22",
+  "2612.31722": "2026-12-22",
+  "2612.31732": "2026-12-22",
+  "2612.31760": "2026-12-22",
+  "2612.31858": "2026-12-22",
+  "2612.31861": "2026-12-22",
+  "2612.31941": "2026-12-22",
+  "2612.31961": "2026-12-22",
+  "2612.31965": "2026-12-22",
+  "2612.31990": "2026-12-22",
+  "2612.32037": "2026-12-22",
+  "2612.32133": "2026-12-22",
+  "2612.32215": "2026-12-22",
+  "2612.32251": "2026-12-22",
+  "2612.32267": "2026-12-22",
+  "2612.32273": "2026-12-22",
+  "2612.32307": "2026-12-22",
+  "2612.32351": "2026-12-22",
+  "2612.32397": "2026-12-22",
+  "2612.32422": "2026-12-22",
+  "2612.32461": "2026-12-22",
+  "2612.32480": "2026-12-22",
+  "2612.32495": "2026-12-22",
+  "2612.32506": "2026-12-22",
+  "2612.32573": "2026-12-22",
+  "2612.32690": "2026-12-22",
+  "2612.32704": "2026-12-22",
+  "2612.32743": "2026-12-22",
+  "2612.32836": "2026-12-22",
+  "2612.32855": "2026-12-22",
+  "2612.32940": "2026-12-22",
+  "2612.32955": "2026-12-22",
+  "2612.32967": "2026-12-22",
+  "2612.33027": "2026-12-22",
+  "2612.33051": "2026-12-22",
+  "2612.33058": "2026-12-22",
+  "2612.33098": "2026-12-22",
+  "2612.33101": "2026-12-22",
+  "2612.33145": "2026-12-22",
+  "2612.33216": "2026-12-22",
+  "2612.33230": "2026-12-22",
+  "2612.33233": "2026-12-22",
+  "2612.33272": "2026-12-22",
+  "2612.33275": "2026-12-22",
+  "2612.33302": "2026-12-22",
+  "2612.33335": "2026-12-22",
+  "2612.33356": "2026-12-22",
+  "2612.33380": "2026-12-22",
+  "2612.33410": "2026-12-22",
+  "2612.33518": "2026-12-22",
+  "2612.33570": "2026-12-22",
+  "2612.33592": "2026-12-22",
+  "2612.33639": "2026-12-22",
+  "2612.33679": "2026-12-22",
+  "2612.33728": "2026-12-22",
+  "2612.33735": "2026-12-22",
+  "2612.33743": "2026-12-22",
+  "2612.33744": "2026-12-22",
+  "2612.33804": "2026-12-22",
+  "2612.33807": "2026-12-22",
+  "2612.33824": "2026-12-22",
+  "2612.33949": "2026-12-22",
+  "2612.33953": "2026-12-22",
+  "2612.33964": "2026-12-22",
+  "2612.34036": "2026-12-22",
+  "2612.34064": "2026-12-22",
+  "2612.34095": "2026-12-22",
+  "2612.34139": "2026-12-22",
+  "2612.34158": "2026-12-22",
+  "2612.34162": "2026-12-22",
+  "2612.34183": "2026-12-22",
+  "2612.34214": "2026-12-22",
+  "2612.34261": "2026-12-22",
+  "2612.34293": "2026-12-22",
+  "2612.34315": "2026-12-22",
+  "2612.34326": "2026-12-22",
+  "2612.34373": "2026-12-22",
+  "2612.34385": "2026-12-22",
+  "2612.34409": "2026-12-22",
+  "2612.34416": "2026-12-22",
+  "2612.34511": "2026-12-22",
+  "2612.34563": "2026-12-22",
+  "2612.34599": "2026-12-22",
+  "2612.34610": "2026-12-22",
+  "2612.34644": "2026-12-22",
+  "2612.34662": "2026-12-22",
+  "2612.34687": "2026-12-22",
+  "2612.34694": "2026-12-22",
+  "2612.34752": "2026-12-22",
+  "2612.34842": "2026-12-22",
+  "2612.34923": "2026-12-22",
+  "2612.34959": "2026-12-22",
+  "2612.34976": "2026-12-22",
+  "2612.35011": "2026-12-22",
+  "2612.35013": "2026-12-22",
+  "2612.35015": "2026-12-22",
+  "2612.35035": "2026-12-22",
+  "2612.35049": "2026-12-22",
+  "2612.35055": "2026-12-22",
+  "2612.35060": "2026-12-22",
+  "2612.35062": "2026-12-22",
+  "2612.35074": "2026-12-22",
+  "2612.35078": "2026-12-22",
+  "2612.35081": "2026-12-22",
+  "2612.35092": "2026-12-22",
+  "2612.35105": "2026-12-22",
+  "2612.35141": "2026-12-22",
+  "2612.35148": "2026-12-22",
+  "2612.35156": "2026-12-22",
+  "2612.35184": "2026-12-22",
+  "2612.35220": "2026-12-22",
+  "2612.35242": "2026-12-22",
+  "2612.35245": "2026-12-22",
+  "2612.35254": "2026-12-22",
+  "2612.35263": "2026-12-22",
+  "2612.35273": "2026-12-22",
+  "2612.35281": "2026-12-22",
+  "2612.35303": "2026-12-22",
+  "2612.35330": "2026-12-22"
  },
  "started": "2026-12-15"
 }
