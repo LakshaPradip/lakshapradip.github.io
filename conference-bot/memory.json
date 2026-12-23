@@ -807,7 +807,456 @@
    "start": "2027-06-28",
    "title": "Axions and Light Dark Matter: From the Primordial Universe to the Lab",
    "url": "https://conference-indico.kek.jp/event/399/overview"
+  },
+  "inspire-3244733": {
+   "acronym": "ASAPP2027",
+   "added": "2026-12-23",
+   "checked": "2026-12-23",
+   "description": "The third edition of the international conference “ Advances in Space AstroParticle Physics: frontier detectors for particle measurements in space ” will be hosted by INFN and University of Salento in Otranto (IT) – from 3rd to 7th May 2027. The ASAPP2027 International Conference aims in reviewing the progresses in design, development, integration and test of instrumentation for measurement of cosmic rays and high-energy radiation (X-rays and y-rays) in Space . The scientific tracks include R&D, Instrumentation and Missions for Direct and Indirect Cosmic Ray measurements in Space, for Direct hard-X-Ray and Gamma-Ray measurements in Space, and AI & data computing approaches for particle, hard-X-Ray and Gamma-Ray measurements in Space. The event is planned to be held with in-person participa",
+   "details": {
+    "acronym": "ASAPP2027",
+    "deadlines": [
+     {
+      "date": "2027-03-01",
+      "note": "Abstract submission closes; submissions open 15 December 2026. Acceptance communicated 9 March 2027.",
+      "what": "Abstract submission (talks and posters)"
+     },
+     {
+      "date": "2027-03-15",
+      "note": "Early-bird registration closes. Registration opens 15 January 2027; the fee is not yet published.",
+      "what": "Early-bird registration"
+     },
+     {
+      "date": "2027-04-02",
+      "note": "Deadline for registration together with a financial support request. Support opportunities are not yet published.",
+      "what": "Registration with financial support request"
+     },
+     {
+      "date": "2027-04-19",
+      "note": "Regular registration closes.",
+      "what": "Regular registration"
+     },
+     {
+      "date": "2027-05-02",
+      "note": "Late registration closes.",
+      "what": "Late registration"
+     },
+     {
+      "date": "2027-09-15",
+      "note": "Conference article submission closes.",
+      "what": "Conference article submission"
+     }
+    ],
+    "end": "2027-05-07",
+    "fee": "",
+    "format": "in person",
+    "kind": "conference",
+    "location": "Otranto, Italy",
+    "pages_read": [
+     "https://indico.cern.ch/e/asapp2027",
+     "https://indico.cern.ch/event/1747945/page/44860-important-dates",
+     "https://indico.cern.ch/event/1747945/page/44868-conference-fee",
+     "https://indico.cern.ch/event/1747945/page/44870-financial-support-and-prizes-for-young-researchers"
+    ],
+    "posters": "The prize rules mention oral and poster contributions, so posters appear to be accepted, but the website does not describe a poster session.",
+    "relevance": 3,
+    "start": "2027-05-03",
+    "status": "partly announced",
+    "summary": "ASAPP2027 reviews the design, development, integration and testing of instruments that measure cosmic rays, hard X-rays and gamma rays in space, including missions from cubesats to stratospheric balloons and possible future platforms such as a lunar observatory. It also covers AI and computing methods for space particle data. The meeting is aimed at instrument builders, mission scientists and space-based astroparticle researchers.",
+    "support": "The website says the participation of students is valued and that opportunities for student financial support will be published on the financial support page. Two 400 € prizes (sponsored by MDPI Particles and MDPI Instruments) are offered for the best young-researcher presentation and best young-researcher poster. Eligible presenters are PhD students or researchers no more than 3 years past their PhD, and eligibility must be stated at abstract submission.",
+    "talks": "Abstracts are reviewed, with acceptance communicated on 9 March 2027. The website says the programme will consist of plenary talks only, with long slots for discussion.",
+    "title": "Advances in Space AstroParticle Physics (ASAPP2027) - 3rd edition: Frontier technologies for particle and high-energy radiation measurements in space",
+    "url": "https://indico.cern.ch/e/asapp2027",
+    "why": "My work is on ground-based atmospheric muon and neutrino fluxes from cascade equations, so this meeting is mainly about space instrumentation and only touches my work where I compute atmospheric backgrounds for sub-orbital telescopes, which is why I rate it low."
+   },
+   "end": "2027-05-07",
+   "inspire": "https://inspirehep.net/conferences/3244733",
+   "key": "inspire-3244733",
+   "location": "Otranto, Italy",
+   "source": "INSPIRE-HEP",
+   "start": "2027-05-03",
+   "title": "Advances in Space AstroParticle Physics: Frontier technologies for particle measurements in space (ASAPP2027)",
+   "url": "https://indico.cern.ch/e/asapp2027"
+  },
+  "inspire-3245533": {
+   "acronym": "",
+   "added": "2026-12-23",
+   "checked": "2026-12-23",
+   "description": "The study of neutrinos is a dynamic field at the frontier of both theoretical and experimental physics. Among current research efforts are the determination of the absolute neutrino mass scale and the resolution of the neutrino mass ordering, with implications for beyond-the-Standard-Model particle physics and cosmology. In addition, a major line of research aims at establishing the fundamental nature of neutrinos, including whether they are Dirac or Majorana particles, through searches for lepton-number-violating processes. These questions are at the core of state-of-the-art experiments around the world, such as DUNE in the United States, JUNO in China, and Hyper-Kamiokande in Japan, which focus on the precision measurement of neutrino oscillations, and exploring a wide range of neutrino ",
+   "details": {
+    "acronym": "LASNPA 2027",
+    "deadlines": [
+     {
+      "date": "2027-02-02",
+      "note": "Apply online via https://sis.ictp-saifr.org/applications/claf-saifr-lasnpa2027",
+      "what": "Application deadline (participation application, also the registration form)"
+     }
+    ],
+    "end": "2027-05-14",
+    "fee": "No registration fee.",
+    "format": "in person",
+    "kind": "school",
+    "location": "São Paulo, Brazil",
+    "pages_read": [
+     "https://www.ictp-saifr.org/claf-saifr-lasnpa2027/"
+    ],
+    "posters": "Poster presentation is mentioned: presenters must bring a printed banner (max 1 m x 1.5 m). Whether poster abstracts are accepted is not stated.",
+    "relevance": 6,
+    "start": "2027-05-03",
+    "status": "details found",
+    "summary": "The school covers neutrino physics (oscillations, mass ordering, Dirac vs. Majorana nature, DUNE/JUNO/Hyper-K, reactor and accelerator experiments) and neutrino astrophysics (solar and supernova neutrinos, UHE neutrinos, IceCube astrophysical and multi-messenger neutrinos, radio detection). It is aimed at local postgraduate students, final-year undergraduates and young researchers, with an emphasis on Latin American involvement.",
+    "support": "Limited funds are available for travel and local expenses. Accommodation may be provided by the institute at Hotel Intercity the Universe Paulista for participants it covers. No separate support deadline is given beyond the application deadline.",
+    "talks": "Not stated on the website. The page lists only invited lecturers and seminar speakers, and participation is through an online application.",
+    "title": "CLAF/ICTP-SAIFR Latin-American School On Neutrino Physics And Astrophysics",
+    "url": "https://www.ictp-saifr.org/claf-saifr-lasnpa2027/",
+    "why": "I would fit as a PhD student working on IceCube-constrained atmospheric and prompt neutrino fluxes, and the astrophysical neutrino and neutrino-physics lectures are relevant, but the school does not cover atmospheric lepton fluxes or hadronic interactions, so the match is partial."
+   },
+   "end": "2027-05-14",
+   "inspire": "https://inspirehep.net/conferences/3245533",
+   "key": "inspire-3245533",
+   "location": "São Paulo, Brazil",
+   "source": "INSPIRE-HEP",
+   "start": "2027-05-03",
+   "title": "CLAF/ICTP-SAIFR Latin-American School On Neutrino Physics And Astrophysics",
+   "url": "https://www.ictp-saifr.org/claf-saifr-lasnpa2027/"
+  },
+  "inspire-3246007": {
+   "acronym": "",
+   "added": "2026-12-23",
+   "checked": "2026-12-23",
+   "description": "ICAGAC2027 – Advancing Research in Gravitation, Astrophysics, and Cosmology The 2nd International Conference on Advances in Gravitation, Astrophysics and Cosmology (ICAGAC2027) will be held on September 20-21,2027, in Amsterdam, Netherlands, bringing together researchers, physicists, astronomers, cosmologists, academicians, industry experts, and students from around the world. ICAGAC2027 provides an international platform for sharing the latest research, innovations, and emerging developments in gravitation, astrophysics, cosmology, and space science. The conference aims to foster scientific collaboration, encourage interdisciplinary discussions, and promote the exchange of ideas that advance our understanding of the universe. The conference will feature keynote lectures, plenary talks, or",
+   "details": {
+    "acronym": "ICAGAC2027",
+    "deadlines": [
+     {
+      "date": "2026-01-20",
+      "note": "Listed on the call-for-abstracts page. This date has already passed as of 2026-12-23; the page says to contact the conference secretary for late submissions.",
+      "what": "Abstract submission (talks and posters)"
+     },
+     {
+      "date": "2026-12-23",
+      "note": "Ends today. Rates: speaker $749, poster $449, delegate $899, student delegate/listener $299, virtual $199.",
+      "what": "Early-bird registration"
+     },
+     {
+      "date": "2027-01-20",
+      "note": "Rates: speaker $849, poster $549, delegate $999, student delegate/listener $399, virtual $299. The presenting author must be registered by this date or the abstract is removed from the program.",
+      "what": "Standard registration"
+     }
+    ],
+    "end": "2027-09-21",
+    "fee": "Student delegate/listener: $299 early bird (until 2026-12-23), $399 standard (until 2027-01-20), $499 on-spot (2027-09-20). Other categories are listed on the registration page. Online/wire payments carry a 5% processing fee.",
+    "format": "hybrid",
+    "kind": "conference",
+    "location": "Amsterdam, Netherlands",
+    "pages_read": [
+     "https://astrophysics2027.pagesconferences.org/",
+     "https://astrophysics2027.pagesconferences.org/call-for-papers",
+     "https://astrophysics2027.pagesconferences.org/register",
+     "https://astrophysics2027.pagesconferences.org/topics"
+    ],
+    "posters": "Poster session; abstracts accepted. Poster presentations are explicitly offered, and a separate poster registration category exists.",
+    "relevance": 3,
+    "start": "2027-09-20",
+    "status": "details found",
+    "summary": "ICAGAC2027 is a multi-topic conference covering gravitation, cosmology, gravitational waves, dark matter and dark energy, observational and computational astrophysics, and space science. Its topic list includes a session on high-energy astrophysics, nuclear and particle physics. It is aimed at researchers, academics, and graduate students in these fields.",
+    "support": "",
+    "talks": "Contributed talks selected from abstracts. Abstracts are reviewed by the committee and selected for oral or poster presentation on merit. Keynote and plenary talks are also given.",
+    "title": "2nd International Conference on Advances in Gravitation, Astrophysics and Cosmology",
+    "url": "https://astrophysics2027.pagesconferences.org/",
+    "why": "I would consider it only as a low-priority option, since the program is centred on gravitation and cosmology, and my work on atmospheric muon and neutrino fluxes from charm and light mesons fits at most the high-energy astrophysics and particle physics session."
+   },
+   "end": "2027-09-21",
+   "inspire": "https://inspirehep.net/conferences/3246007",
+   "key": "inspire-3246007",
+   "location": "Amsterdam, Netherlands",
+   "source": "INSPIRE-HEP",
+   "start": "2027-09-20",
+   "title": "2nd International Conference on Advances in Gravitation, Astrophysics and Cosmology",
+   "url": "https://astrophysics2027.pagesconferences.org/"
+  },
+  "web-iau.org/iau/iau/science/scientific-meetings/iaum2027/iauga2027.aspx": {
+   "acronym": "",
+   "added": "2026-12-23",
+   "checked": "2026-12-23",
+   "description": "",
+   "details": {
+    "acronym": "IAUGA2027 / IAU S416",
+    "deadlines": [
+     {
+      "date": "2027-01-15",
+      "note": "23:59 CET. Abstract submission opened early September 2026. Notification of acceptance is 2027-02-15.",
+      "what": "Abstract submission for talks and posters (online via conftool)"
+     },
+     {
+      "date": "2027-01-15",
+      "note": "23:59 CET. Grant acceptance notification is 2027-04-30.",
+      "what": "IAU GA grant application deadline"
+     },
+     {
+      "date": "2027-03-05",
+      "note": "23:59 CET. Contributions are dropped from the programme if full registration (form and payment) is not received by this date.",
+      "what": "Author registration deadline (presenting authors and chairs)"
+     },
+     {
+      "date": "2027-03-05",
+      "note": "23:59 CET. Early-bird registration opened 2026-09-15; regular registration opens 2027-03-06.",
+      "what": "Early-bird registration deadline"
+     },
+     {
+      "date": "2027-06-16",
+      "note": "23:59 CET. Notification for late posters is 2027-06-27.",
+      "what": "Late poster submission deadline"
+     },
+     {
+      "date": "2027-06-30",
+      "note": "23:59 CET. Late registration runs from 2027-07-01.",
+      "what": "Regular registration deadline"
+     },
+     {
+      "date": "2027-07-21",
+      "note": "23:59 CET. Onsite registration runs 2027-08-09 to 2027-08-19.",
+      "what": "Late registration deadline"
+     }
+    ],
+    "end": "2027-08-13",
+    "fee": "",
+    "format": "in person",
+    "kind": "conference",
+    "location": "Rome, Italy",
+    "pages_read": [
+     "https://iaurome2027.org/call-for-contributions/",
+     "https://symposium.ctao.org/",
+     "https://www.iau.org/IAU/Iau/Science/Scientific-Meetings/IAUM2027/IAUGA2027.aspx"
+    ],
+    "posters": "Poster sessions; abstracts for posters accepted (talks and posters submitted together by 15 January 2027)",
+    "relevance": 3,
+    "start": "2027-08-10",
+    "status": "partly announced",
+    "summary": "The CTAO symposium, listed as IAU S416 inside the 33rd IAU General Assembly (10–19 August 2027, Auditorium Parco della Musica), covers CTAO construction and early science, cosmic rays and relativistic particles, compact objects, fundamental physics and dark matter, and multi-wavelength and multi-messenger synergies. It is aimed at gamma-ray and high-energy astronomers, particle physicists and multi-messenger partners, with reserved slots for early-career researchers.",
+    "support": "IAU GA grant applications (deadline 2027-01-15, acceptance notification 2027-04-30) are listed on the call-for-contributions page; amounts and eligibility were not read.",
+    "talks": "Contributed talks selected from abstracts, with reserved opportunities for early-career researchers; abstracts are reviewed by the IAU SOCs",
+    "title": "XXXIII IAU General Assembly: CTAO multi-messenger symposium (IAU Symposium S416), Rome",
+    "url": "https://www.iau.org/IAU/Iau/Science/Scientific-Meetings/IAUM2027/IAUGA2027.aspx",
+    "why": "I would only attend for the cosmic-ray and multi-messenger sessions; the gamma-ray focus is far from my work on atmospheric muon and neutrino fluxes, so this is a weak fit unless I want to give a talk on the cosmic-ray or neutrino side of multi-messenger astronomy."
+   },
+   "end": "",
+   "key": "web-iau.org/iau/iau/science/scientific-meetings/iaum2027/iauga2027.aspx",
+   "location": "",
+   "source": "web search",
+   "start": "2027-08-10",
+   "title": "XXXIII IAU General Assembly: CTAO multi-messenger symposium, Rome",
+   "url": "https://www.iau.org/IAU/Iau/Science/Scientific-Meetings/IAUM2027/IAUGA2027.aspx"
+  },
+  "web-icrc2027.ar": {
+   "acronym": "",
+   "added": "2026-12-23",
+   "checked": "2026-12-23",
+   "description": "",
+   "details": {
+    "acronym": "ICRC2027",
+    "deadlines": [
+     {
+      "date": "2026-12-15",
+      "note": "Opening date from the homepage; not a deadline.",
+      "what": "Registration and abstract submission open"
+     },
+     {
+      "date": "2027-02-08",
+      "note": "Stated on the homepage as the abstract submission deadline.",
+      "what": "Abstract submission deadline (talks and posters)"
+     },
+     {
+      "date": "2027-02-08",
+      "note": "Applications due with the abstract deadline; needs CV, motivation letter and supervisor endorsement.",
+      "what": "Financial support application for students (email to loc@icrc2027.ar)"
+     },
+     {
+      "date": "2027-03-31",
+      "note": "Early-bird rate; fees are set by payment date, not form submission date.",
+      "what": "Early registration (in-person)"
+     },
+     {
+      "date": "2027-07-19",
+      "note": "Online registration closes on this date too.",
+      "what": "Regular registration deadline (in-person and online)"
+     }
+    ],
+    "end": "2027-07-29",
+    "fee": "In person: General 585 USD early / 650 USD regular; Student 485 USD early / 585 USD regular. Online limited (no contribution): 250 USD. Online full (with accepted contribution): 500 USD. Conference dinner optional, 75 USD.",
+    "format": "hybrid",
+    "kind": "conference",
+    "location": "Buenos Aires, Argentina",
+    "pages_read": [
+     "https://www.icrc2027.ar/",
+     "https://www.icrc2027.ar/guidelines/",
+     "https://www.icrc2027.ar/registration-2/"
+    ],
+    "posters": "",
+    "relevance": 8,
+    "start": "2027-07-20",
+    "status": "partly announced",
+    "summary": "The ICRC is the major biennial meeting in astroparticle physics, covering cosmic-ray physics (direct and indirect), gamma-ray astronomy, neutrino astronomy and physics, solar and heliospheric physics, dark matter, and multi-messenger and gravitational-wave work. The 2027 edition is held at the Universidad Católica Argentina and is aimed at the international cosmic-ray and astroparticle community, including students and early-career researchers.",
+    "support": "A limited number of registration fee reductions for Master's and PhD students and early-career researchers from low- and middle-income countries. Apply by email to loc@icrc2027.ar by 8 February 2027 with CV, motivation letter and supervisor endorsement; subject to available funds.",
+    "talks": "",
+    "title": "40th International Cosmic Ray Conference",
+    "url": "https://www.icrc2027.ar/",
+    "why": "I work on atmospheric muon and neutrino fluxes from cosmic-ray air showers, prompt charm and forward-hadron production, and IceCube constraints, and the CRI and NU tracks at ICRC cover exactly this work, so I would present my prompt-lepton and sub-orbital background results there."
+   },
+   "end": "",
+   "key": "web-icrc2027.ar",
+   "location": "",
+   "source": "web search",
+   "start": "2027-07-20",
+   "title": "40th International Cosmic Ray Conference (ICRC2027)",
+   "url": "https://www.icrc2027.ar/"
+  },
+  "web-indico.cern.ch/event/1754622": {
+   "acronym": "",
+   "added": "2026-12-23",
+   "checked": "2026-12-23",
+   "description": "",
+   "details": {
+    "acronym": "Moriond QCD 2027",
+    "deadlines": [
+     {
+      "date": "2027-01-10",
+      "note": "Submission deadline 23:59 (Europe/Zurich), per the Indico Call for Abstracts. Submissions opened 2026-11-01.",
+      "what": "Abstract submission (talks and posters)"
+     },
+     {
+      "date": "2027-01-17",
+      "note": "Grant application deadline for EW, Meso, QCD & Gravitation; results are communicated before the registration deadline. Apply for the conference first.",
+      "what": "Grant support application (QCD session)"
+     },
+     {
+      "date": "2027-01-17",
+      "note": "Regular fee applies up to this deadline; late fee applies to applications after it.",
+      "what": "Registration deadline (QCD session)"
+     }
+    ],
+    "end": "2027-03-21",
+    "fee": "Regular 400 EUR; late 450 EUR for applications after the deadline. Hotel (accommodation and all meals) is paid separately to the Planibel hotel. Registration is not automatically linked to a talk.",
+    "format": "in person",
+    "kind": "conference",
+    "location": "La Thuile, Italy",
+    "pages_read": [
+     "https://indico.cern.ch/event/1754622/",
+     "https://indico.cern.ch/event/1754622/abstracts/",
+     "https://moriond.in2p3.fr/2027/QCD/",
+     "https://moriond.in2p3.fr/2027/QCD/Topics.html",
+     "https://moriond.in2p3.fr/2027/Registration/apply.html"
+    ],
+    "posters": "No poster session mentioned",
+    "relevance": 5,
+    "start": "2027-03-14",
+    "status": "details found",
+    "summary": "A week-long winter meeting in the Italian Alps on QCD and high-energy interactions, with a main-topic list covering new physics searches, Higgs and top physics, production and decay of b and c quarks, CP violation, high-pT QCD, heavy-ion collisions, and recent QCD and particle theory developments. It is meant to encourage discussion between experimentalists and theorists in a small, friendly format.",
+    "support": "A limited number of grants may cover living expenses (room and meals on a shared-room rate), not the registration fee. Priority goes to young scientists, then to scientists from developing countries; support is based on need, and holding a presentation is not required. Application deadline 2027-01-17.",
+    "talks": "Contributed talks are possible: the Indico call for abstracts is open for reviewing. The session-specific rules for talks are on a Contributions page that I did not read, so the selection process is not confirmed.",
+    "title": "61st Rencontres de Moriond 2027: QCD & High Energy Interactions",
+    "url": "https://indico.cern.ch/event/1754622/",
+    "why": "I would like to attend because charm production and forward hadron physics at colliders bear directly on my prompt-flux and intrinsic-charm work, but the programme is collider-focused and does not list atmospheric or neutrino topics."
+   },
+   "end": "",
+   "key": "web-indico.cern.ch/event/1754622",
+   "location": "",
+   "source": "web search",
+   "start": "2027-03-14",
+   "title": "61st Rencontres de Moriond 2027: QCD & High Energy Interactions",
+   "url": "https://indico.cern.ch/event/1754622/"
+  },
+  "web-indico.global/event/18038/overview": {
+   "acronym": "",
+   "added": "2026-12-23",
+   "checked": "2026-12-23",
+   "description": "",
+   "details": {
+    "acronym": "IAUS 413",
+    "deadlines": [
+     {
+      "date": "2026-07-31",
+      "note": "Grant applications are now closed.",
+      "what": "IAU travel grant application (sent to organisers at gfpara@utu.fi)"
+     },
+     {
+      "date": "2026-09-29",
+      "note": "Call for abstracts is closed; the page lists this as the submission deadline.",
+      "what": "Abstract submission (talks and posters)"
+     },
+     {
+      "date": "2026-12-10",
+      "note": "Registration is closed as of today (2026-12-23).",
+      "what": "Registration close"
+     }
+    ],
+    "end": "2027-01-22",
+    "fee": "€350.00 registration fee (registration opened 2026-05-12 and closed 2026-12-10)",
+    "format": "in person",
+    "kind": "conference",
+    "location": "Windhoek, Namibia",
+    "pages_read": [
+     "https://indico.global/event/18038/abstracts/",
+     "https://indico.global/event/18038/overview",
+     "https://indico.global/event/18038/page/5758-iau-travel-grants-now-closed",
+     "https://indico.global/event/18038/registrations/"
+    ],
+    "posters": "No poster session mentioned",
+    "relevance": 2,
+    "start": "2027-01-18",
+    "status": "details found",
+    "summary": "An IAU Symposium on relativistic jets from active galactic nuclei, covering jet launching and collimation, particle acceleration, magnetic-field evolution, flare and polarisation signatures, and multimessenger links to neutrinos. It also compares jetted sources such as GRBs, TDEs and Galactic X-ray binaries, and is aimed at theorists, observers and instrument scientists, including early-career researchers and the African astronomy community.",
+    "support": "IAU travel grants for participants with limited means, including young scientists, were available. The application deadline was 2026-07-31 and the page is marked as now closed.",
+    "talks": "Contributed talks were chosen from abstracts submitted through the Call for Abstracts (now closed); the website does not describe the selection process.",
+    "title": "IAUS 413: AGN Jets from Gamsberg to the Multi-Messenger Frontier",
+    "url": "https://indico.global/event/18038/overview",
+    "why": "My work is on atmospheric muon and neutrino fluxes and neutrino physics, so this meeting is mainly outside my field; the only link is its neutrino-multimessenger topic (blazar and AGN neutrino sources), which is not what I work on."
+   },
+   "end": "",
+   "key": "web-indico.global/event/18038/overview",
+   "location": "",
+   "source": "web search",
+   "start": "2027-01-18",
+   "title": "IAUS 413: AGN Jets from Gamsberg to the Multi-Messenger Frontier",
+   "url": "https://indico.global/event/18038/overview"
+  },
+  "web-indico.in2p3.fr/event/41530": {
+   "acronym": "",
+   "added": "2026-12-23",
+   "checked": "2026-12-23",
+   "description": "",
+   "details": {
+    "acronym": "MuMeNTA",
+    "deadlines": [],
+    "end": "2027-07-01",
+    "fee": "A single all-inclusive boarding fee of about 500 € covers breakfast, lunch, dinner and lodging at the Villa, with the exact amount to be confirmed once co-funding is settled. Accompanying persons pay 55 €/night extra for accommodation. No separate registration fee is stated.",
+    "format": "hybrid",
+    "kind": "conference",
+    "location": "Fréjus, France",
+    "pages_read": [
+     "https://indico.in2p3.fr/event/41530/",
+     "https://indico.in2p3.fr/event/41530/page/5206-venue-and-accommodation",
+     "https://indico.in2p3.fr/event/41530/page/5210-call-for-abstracts-and-registration"
+    ],
+    "posters": "No poster session mentioned",
+    "relevance": 2,
+    "start": "2027-06-27",
+    "status": "partly announced",
+    "summary": "MuMeNTA is an annual three-day international conference on numerical modeling of astrophysical sources and their multi-messenger emission. Topics include new numerical techniques for multi-messenger source modeling, beyond-single-zone frameworks for time-domain, polarimetry and morphology data, and machine-learning or AI-assisted tools for multi-messenger analysis. It is aimed at astrophysicists and modelers working on multi-messenger source modeling and predictions for upcoming facilities.",
+    "support": "No student-specific financial support is mentioned. The website only says the boarding fee depends on co-funding that is still being settled.",
+    "talks": "Contributed short talks selected from abstracts. The organizers expect about 40 talks, and the SOC will select contributions if there are more abstract submissions than slots. Invited talks are not mentioned.",
+    "title": "5th MuMeNTA: Multimessenger and Numerical Techniques in Astrophysics",
+    "url": "https://indico.in2p3.fr/event/41530/",
+    "why": "I would be a weak fit here, since my work is on atmospheric muon and neutrino fluxes from cascade equations rather than astrophysical source modeling, so I would attend only if a talk on multi-messenger neutrino modeling or numerical methods looked directly useful."
+   },
+   "end": "",
+   "key": "web-indico.in2p3.fr/event/41530",
+   "location": "",
+   "source": "web search",
+   "start": "2027-06-27",
+   "title": "5th MuMeNTA: Multimessenger and Numerical Techniques in Astrophysics",
+   "url": "https://indico.in2p3.fr/event/41530/"
   }
  },
- "last_search": "2026-12-16"
+ "last_search": "2026-12-23"
 }
