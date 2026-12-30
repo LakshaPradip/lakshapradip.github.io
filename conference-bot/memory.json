@@ -3,31 +3,32 @@
   "inspire-3095737": {
    "acronym": "ICDMS2027",
    "added": "2026-12-16",
-   "checked": "2026-12-16",
+   "checked": "2026-12-30",
    "description": "The International Conference \"Dark Matter and Stars: Multi-Messenger Probes of Dark Matter and Modified Gravity\" aims to bring together scientists working across the different research fields of astrophysics, cosmology, and modified gravity. We want to look at the dark matter problem from different perspectives, considering it to be of a particle nature, as well as a modification of gravity. This meeting is intended to initiate cross-field discussions of dark matter searches, their current status, and future prospects. CONFERENCE TOPICS Dark matter in compact stars (neutron stars, white dwarfs, exotic stars) Multi-messenger and gravitational wave probes of dark matter Supernovae simulations with dark matter Stars, Sun-like stars Exoplanets and brown dwarfs Cosmology Primordial black holes ",
    "details": {
     "acronym": "ICDMS2027",
     "deadlines": [],
     "end": "2027-07-14",
-    "fee": "Registration to be announced",
+    "fee": "",
     "format": "in person",
     "kind": "conference",
     "location": "Cambridge, United States",
     "pages_read": [
      "https://indico.cern.ch/event/1606005",
      "https://indico.cern.ch/event/1606005/abstracts/",
-     "https://indico.cern.ch/event/1606005/page/44469-fee-and-key-dates"
+     "https://indico.cern.ch/event/1606005/page/44469-fee-and-key-dates",
+     "https://indico.cern.ch/event/1606005/page/44472-accommodation"
     ],
     "posters": "No poster session mentioned",
     "relevance": 3,
     "start": "2027-07-12",
     "status": "partly announced",
-    "summary": "The conference brings together astrophysicists, cosmologists and modified-gravity researchers to discuss dark matter as a particle and as a modification of gravity. Its topics include dark matter in compact and main-sequence stars, supernova simulations with dark matter, multi-messenger and gravitational-wave probes, primordial black holes and direct detection. It is also meant to introduce the field to young scientists, including PhD students.",
+    "summary": "The conference brings together astrophysicists, cosmologists, and modified-gravity researchers to discuss dark matter from both particle and gravitational perspectives. Topics include dark matter in compact and other stars, supernova simulations with dark matter, multi-messenger and gravitational-wave probes, primordial black holes, direct detection, and modified gravity. It is meant to start cross-field discussions and to encourage PhD students to join the field.",
     "support": "",
-    "talks": "Call for abstracts page says the call is closed; the selection process for talks is not stated. Invited speakers are to be announced.",
+    "talks": "The Call for Abstracts page says the call is closed; no selection process is described, and invited speakers are 'to be announced'.",
     "title": "Dark Matter and Stars: Multi-Messenger Probes of Dark Matter and Modified Gravity",
     "url": "https://indico.cern.ch/event/1606005",
-    "why": "My work is on atmospheric prompt lepton fluxes and neutrino physics, so the overlap is limited to the supernova-neutrino and dark-matter-neutrino parts of the program, and this meeting is mainly about stars, compact objects and gravity rather than air showers or neutrino fluxes."
+    "why": "I work on atmospheric lepton fluxes and IceCube constraints rather than dark matter astrophysics, so the main overlap for me is the neutrino side of multi-messenger and supernova topics, and I would attend mainly for that."
    },
    "end": "2027-07-14",
    "inspire": "https://inspirehep.net/conferences/3095737",
@@ -85,27 +86,27 @@
   "inspire-3175323": {
    "acronym": "XSCRC2027",
    "added": "2026-12-16",
-   "checked": "2026-12-16",
+   "checked": "2026-12-30",
    "description": "Cosmic-ray (CR) physics in the GeV-TeV range has entered a precision era with recent data from space-based experiments. However, the poor knowledge of nuclear reactions (production of antimatter and secondary nuclei) limits the information that can be extracted from these data (such as source properties, transport in the Galaxy, and indirect searches for dark matter). The first edition of this workshop was held in 2017 ( XSCRC17 ). Its goal, bringing together different communities (CR theorists, CR experimentalists, nuclear and particle physicists), was to review theoretical motivations for CR studies, new CR data, and how the modelling of CRs crucially depends on nuclear reactions. The workshop was also strongly aimed at presenting current efforts and discussing forthcoming perspectives f",
    "details": {
     "acronym": "XSCRC2027",
     "deadlines": [
      {
-      "date": "2026-10-20",
-      "note": "Submission deadline, 23:59; already passed as of 2026-12-16",
+      "date": "2026-11-03",
+      "note": "Per the Call for Abstracts page (opened 26 Oct 2026, 13:00). That page says the call is now closed. The overview page instead gives a window of 1 Sept to 20 Oct 2026, which conflicts with it.",
       "what": "Abstract submission (talks and posters)"
      },
      {
       "date": "2026-12-31",
-      "note": "Registration form deadline; participation is moderated and organisers must approve applications",
+      "note": "Registration form deadline. Registration is open and moderated: the organisers must approve each application.",
       "what": "Registration"
      }
     ],
     "end": "2027-01-15",
-    "fee": "No registration fee (hosted by CERN)",
+    "fee": "No registration fee (hosted by CERN).",
     "format": "in person",
     "kind": "workshop",
-    "location": "Prevessin (CERN), Switzerland",
+    "location": "Prevessin, Switzerland",
     "pages_read": [
      "https://indico.cern.ch/event/1686265/",
      "https://indico.cern.ch/event/1686265/abstracts/",
@@ -115,12 +116,12 @@
     "relevance": 3,
     "start": "2027-01-13",
     "status": "details found",
-    "summary": "The workshop covers nuclear cross sections needed to interpret precision GeV-TeV cosmic-ray data, including antimatter and secondary-nuclei production, CR transport, and indirect dark matter searches. It brings together CR theorists, experimentalists, and nuclear and particle physicists, and this edition adds round tables on experimental facilities, cross-section databases and codes, and coordination of initiatives.",
-    "support": "CERN hostel rooms have been pre-booked for participants; no financial support for students mentioned",
-    "talks": "Invited talks listed on the website; a Call for Abstracts ran for contributed contributions, closing 20 Oct 2026, which has passed as of today",
-    "title": "XSCRC2027: Cross Sections for Cosmic Rays @ CERN",
+    "summary": "The workshop covers nuclear cross sections for cosmic rays in the GeV-TeV range, including antimatter and secondary-nuclei production, and how these reactions limit the interpretation of precision space-based CR data for source properties, Galactic transport and dark-matter searches. It brings together CR theorists and experimentalists with nuclear and particle physicists, and includes round tables on experimental facilities, cross-section databases and codes, and coordination of efforts.",
+    "support": "No grant or financial-support programme is mentioned. CERN hostel rooms have been pre-booked for participants.",
+    "talks": "Invited talks are listed on the site, and a call for abstracts ran for this edition, but the site does not state how contributed talks are selected.",
+    "title": "Cross Sections for Cosmic Rays at CERN",
     "url": "https://indico.cern.ch/event/1686265/",
-    "why": "I work on atmospheric lepton fluxes and hadronic interaction inputs, so the hadronic cross-section and cosmic-ray composition talks could be useful background, but the meeting is focused on nuclear reactions for Galactic cosmic rays and does not center on the prompt or air-shower topics I work on."
+    "why": "My work is on atmospheric muon and neutrino fluxes from charm and light-meson production, so this meeting is mostly outside my focus; the overlap is limited to hadronic interaction cross sections and forward production, which could matter for my cascade-equation inputs."
    },
    "end": "2027-01-15",
    "inspire": "https://inspirehep.net/conferences/3175323",
@@ -134,20 +135,20 @@
   "inspire-3188359": {
    "acronym": "DM2027",
    "added": "2026-12-16",
-   "checked": "2026-12-16",
+   "checked": "2026-12-30",
    "description": "Dark Matter 2027 (DM2027) is a conference devoted to discussing the latest developments in the field of dark matter. Presentations will include results from experiments on earth (accelerators, direct detection, gamma rays) and space (cosmic/gamma rays, X-rays), and indirect detection through astrophysical observations. The latest developments in the theory and phenomenology of dark matter will also be presented by world experts. This conference follows five successful conferences in previous years ( 2016 , 2018 , 2021 , 2023 , 2025 ). It will be held in the beautiful beach-side city of Santander, Spain.",
    "details": {
     "acronym": "DM2027",
     "deadlines": [
      {
       "date": "2027-02-28",
-      "note": "Submission deadline listed as 28 Feb 2027, 23:59 (the page uses the Europe/Zurich timezone). First round of accepted contributions to be notified by 16 March 2027.",
+      "note": "Submission deadline listed as 28 Feb 2027, 23:59 on the Call for Abstracts page. Notification of the first round of accepted contributions is by 16 March 2027.",
       "what": "Abstract submission (talks and posters)"
      }
     ],
     "end": "2027-06-04",
     "fee": "",
-    "format": "unknown",
+    "format": "in person",
     "kind": "conference",
     "location": "Santander, Spain",
     "pages_read": [
@@ -155,16 +156,16 @@
      "https://indico.global/event/20187/abstracts/",
      "https://indico.ifca.es/e/DM2027"
     ],
-    "posters": "Some contributions may be offered a poster with a lightning talk; abstracts can be submitted with a poster preference. No dedicated poster session is mentioned.",
+    "posters": "Posters are mentioned: some contributions may be offered a poster with a lightning talk, and the option can be selected at abstract submission. No separate poster session is described.",
     "relevance": 3,
     "start": "2027-05-31",
     "status": "partly announced",
-    "summary": "DM2027 covers the latest developments in dark matter, from experiments (accelerators, direct detection, gamma rays, space X-ray and cosmic-ray observations) to astrophysical indirect detection and theory and phenomenology. It is aimed at the dark matter community, with a small number of invited talks and most of the programme made up of contributed talks and posters.",
+    "summary": "DM2027 is a conference on the latest developments in dark matter, covering experiments on Earth (accelerators, direct detection, gamma rays), space-based cosmic-ray, gamma-ray and X-ray observations, and astrophysical indirect detection, along with theory and phenomenology. It is aimed at dark matter experimentalists, theorists and phenomenologists, and it follows earlier editions in 2016, 2018, 2021, 2023 and 2025.",
     "support": "",
-    "talks": "Contributed talks selected from abstracts. The default contribution is a short talk of about 15-20 minutes, and all talks are plenary. Some contributions may be offered a poster and lightning talk, and the author can also request this when submitting.",
+    "talks": "Contributed talks selected from abstracts, with a small number of invited talks. Abstracts are reviewed by the organising committees and the first round of accepted contributions is notified by 16 March 2027. Default format is a 15-20 minute contributed short talk, and all talks are plenary. Some contributions may be offered as a poster plus lightning talk, which can be chosen at submission.",
     "title": "Dark Matter 2027: From the Smallest to the Largest Scales",
-    "url": "https://indico.global/e/DM2027",
-    "why": "I work on atmospheric lepton fluxes and neutrino physics, so this meeting is mainly outside my field; I would only consider it for neutrino-related dark matter talks, such as neutrino signals from dark matter."
+    "url": "https://indico.global/event/20187/",
+    "why": "The meeting is centred on dark matter, while my work is on atmospheric lepton fluxes, so it fits only where I could present atmospheric backgrounds for neutrino or indirect dark matter searches; the site does not mention neutrinos or atmospheric backgrounds explicitly."
    },
    "end": "2027-06-04",
    "inspire": "https://inspirehep.net/conferences/3188359",
@@ -223,20 +224,20 @@
   "inspire-3195485": {
    "acronym": "",
    "added": "2026-12-16",
-   "checked": "2026-12-16",
+   "checked": "2026-12-30",
    "description": "Building on the success of previous editions in Carnon (2009), Montpellier ( 2011 , 2014 ), and Grenoble ( 2018 ), this conference brings together leading experts to explore the frontiers of cosmic ray research. Since 2018, groundbreaking studies have revealed the expanding role of cosmic rays in shaping the interstellar medium—from ionizing dense molecular clouds to driving galactic winds and influencing star formation. While supernova remnants remain the established sources of Galactic cosmic rays (below 1–100 PeV), new discoveries—such as massive star clusters, microquasars, novae, and the Galactic Centre—have emerged as critical players in particle acceleration. Parallel advances in laboratory astrophysics and high-performance computing now allow unprecedented insights into the microph",
    "details": {
-    "acronym": "CRISM",
+    "acronym": "CRISM 2027",
     "deadlines": [
      {
       "date": "2027-03-05",
-      "note": "Stated as the abstract submission deadline on the overview page.",
+      "note": "Listed on the overview page as the abstract submission deadline.",
       "what": "Abstract submission (talks and posters)"
      },
      {
       "date": "2027-03-31",
-      "note": "Stated as the registration deadline on the overview page.",
-      "what": "Registration deadline"
+      "note": "Listed on the overview page as the registration deadline.",
+      "what": "Registration"
      }
     ],
     "end": "2027-07-09",
@@ -248,16 +249,16 @@
      "https://crism2027.sciencesconf.org/",
      "https://crism2027.sciencesconf.org/program?lang=en"
     ],
-    "posters": "No poster session mentioned on the pages I could read.",
+    "posters": "",
     "relevance": 2,
     "start": "2027-07-05",
     "status": "partly announced",
-    "summary": "CRISM 2027 is the fifth edition of a meeting on cosmic rays and their role in the interstellar medium, covering cosmic-ray measurements, multi-wavelength observations, the Galactic Centre, transport and feedback, acceleration mechanisms, and laboratory experiments. The programme is built around invited speakers from astrophysics, plasma physics and high-energy astrophysics. It is aimed at researchers working on Galactic cosmic-ray origin, propagation and their coupling to the ISM.",
+    "summary": "The meeting covers cosmic-ray research with a focus on cosmic-ray measurements, multi-wavelength observations, the Galactic Centre, transport and feedback in the interstellar medium, acceleration mechanisms, and laboratory experiments. It is aimed at astrophysicists and plasma physicists working on cosmic rays and their role in the interstellar medium.",
     "support": "",
-    "talks": "Invited talks listed on the website (17 confirmed speakers); the website does not say how contributed talks are selected.",
+    "talks": "",
     "title": "Cosmic Rays and the InterStellar Medium (CRISM 2027)",
     "url": "https://crism2027.sciencesconf.org/",
-    "why": "I work on atmospheric muon and neutrino fluxes from cosmic-ray air showers, and this meeting focuses on Galactic cosmic-ray acceleration and ISM feedback, so it is only loosely connected to my prompt-lepton and hadronic-interaction work."
+    "why": "I work on atmospheric lepton fluxes and neutrino physics rather than Galactic cosmic-ray acceleration or the interstellar medium, so this meeting has little overlap with my research, although the cosmic-ray measurement session might touch on composition inputs."
    },
    "end": "2027-07-09",
    "inspire": "https://inspirehep.net/conferences/3195485",
@@ -271,7 +272,7 @@
   "inspire-3198870": {
    "acronym": "Neutel 27",
    "added": "2026-12-16",
-   "checked": "2026-12-16",
+   "checked": "2026-12-30",
    "description": "The topics that will be discussed will cover the following topics: Neutrino Properties Neutrinos Telescopes and Multi-Messenger Neutrinos Theory and Cosmology Data Science and Detector R&D The Workshop is structured in Plenary and Parallel Sessions and a Poster Session is also scheduled. Talks in Plenary Sessions are reserved for invited speakers only.",
    "details": {
     "acronym": "Neutel 27",
@@ -282,25 +283,25 @@
     "kind": "workshop",
     "location": "Padova, Italy",
     "pages_read": [
+     "https://agenda.infn.it/category/346/",
      "https://agenda.infn.it/event/33107/",
      "https://agenda.infn.it/event/44606/",
      "https://agenda.infn.it/event/53541/",
-     "https://cerncourier.com/a/neutel-as-vibrant-as-ever/",
-     "https://conferences.weizmann.ac.il/RTN2027/abstract-submission",
-     "https://eci2027.org/wp-content/uploads/2026/10/ABSTRACT-SUBMISSION-GUIDELINES-ECI-2027.pdf",
-     "https://euroma27.org/call-for-papers/",
-     "https://event.fourwaves.com/ic27"
+     "https://appec.org/news/xviii-international-workshop-on-neutrino-telescopes/",
+     "https://home.ba.infn.it/~marrone/Neutrino-News.html",
+     "https://indico.ict.inaf.it/event/3769/",
+     "https://inspirehep.net/conferences/2869607"
     ],
-    "posters": "Poster session scheduled; poster abstract acceptance not stated. The page says all talks and posters will be included in the proceedings.",
+    "posters": "Poster session scheduled; the overview says a Poster Session is also scheduled. I did not read the abstract rules for posters.",
     "relevance": 7,
     "start": "2027-02-15",
-    "status": "website not reachable",
-    "summary": "The biennial workshop covers neutrino properties, neutrino telescopes and multi-messenger astronomy, neutrino theory and cosmology, and data science with detector R&D. It is run in plenary and parallel sessions with a poster session, and its talks and posters go into a Zenodo-published proceedings volume. It is aimed at neutrino and astroparticle physicists working on experiments, theory and instrumentation.",
+    "status": "partly announced",
+    "summary": "The workshop covers neutrino properties, neutrino telescopes and multi-messenger neutrino astronomy, and neutrino theory and cosmology, plus data science and detector R&D. It is organized in plenary and parallel sessions with a poster session, and is held at Palazzo del Bo and Centro Culturale San Gaetano in Padova. It is aimed at neutrino and astroparticle physicists working on experiments, astrophysics and theory.",
     "support": "",
-    "talks": "Parallel sessions are part of the programme; the official page I could read does not say how contributed talks are selected. For the 2025 edition, plenary talks were given only by invited speakers.",
-    "title": "XXII International Workshop on Neutrino Telescopes 2027",
+    "talks": "The 2027 overview page only says the workshop has plenary and parallel sessions. For the 2025 edition the same organizers stated that talks in plenary sessions are given only by invited speakers; I could not confirm how parallel talks are selected for 2027.",
+    "title": "XXII International Workshop on Neutrino Telescopes",
     "url": "https://agenda.infn.it/event/53541/",
-    "why": "I think this fits my work well because the atmospheric lepton flux and IceCube neutrino-spectrum constraints I study sit at the meeting's telescope and multi-messenger theme, and my neutrino-physics interests fall under its properties and theory tracks, though I could not confirm the format or abstract rules on the official page."
+    "why": "I think this fits my work well because my atmospheric muon and neutrino flux calculations, IceCube constraints and neutrino-oscillation and dark-matter neutrino interests all fall within the listed topics, although the prompt-flux and air-shower material may be a smaller part of the programme."
    },
    "end": "2027-02-19",
    "inspire": "https://inspirehep.net/conferences/3198870",
@@ -314,30 +315,27 @@
   "inspire-3209504": {
    "acronym": "",
    "added": "2026-12-16",
-   "checked": "2026-12-16",
+   "checked": "2026-12-30",
    "description": "The key objective of this workshop is to discuss and develop a research agenda on interconnecting software tools for real-time multi-messenger astronomy. This international workshop provides a forum for leading scientists and young researchers to foster communication between developers and users covering a large range of expertise in the production and use of software tools that make life easier in the rapidly evolving domain of real-time multi-messenger astronomy.",
    "details": {
     "acronym": "Astro-COLIBRI",
     "deadlines": [],
-    "end": "",
+    "end": "2027-10-08",
     "fee": "",
     "format": "unknown",
     "kind": "workshop",
     "location": "Paris-Saclay, France",
-    "pages_read": [
-     "https://indico.ijclab.in2p3.fr/event/13635/overview",
-     "https://multimessenger-astrophysics.com/"
-    ],
+    "pages_read": [],
     "posters": "",
     "relevance": 2,
-    "start": "",
+    "start": "2027-10-04",
     "status": "website not reachable",
-    "summary": "The official site and its linked Indico page describe the 5th edition (October 12-16, 2026, Institut Pascal, Orsay), not a 6th edition in 2027, so I could not confirm the 2027-10-04 to 2027-10-08 dates. The 5th edition covers real-time multi-messenger software, with sessions on transients, neutrino facilities such as IceCube and KM3NeT, gamma-ray observatories, alert brokers, and a 48-hour Sciathon, and it is aimed at developers, users and young researchers.",
+    "summary": "The workshop aims to discuss and develop a research agenda for software tools that interconnect real-time multi-messenger astronomy, covering how these tools are built and used. It is meant for developers and users of such tools, including leading scientists and young researchers. The official website could not be reached, so this summary relies on the description supplied with the request.",
     "support": "",
     "talks": "",
     "title": "6th Astro-COLIBRI Multi-Messenger Astrophysics workshop",
     "url": "https://multimessenger-astrophysics.com/",
-    "why": "I work on atmospheric lepton fluxes and neutrino physics rather than real-time alert software, so this workshop only touches my field through its neutrino session and I would attend mainly for the IceCube and KM3NeT talks."
+    "why": "I work on atmospheric muon and neutrino fluxes and neutrino physics rather than on real-time alert software, so this workshop only touches my work indirectly, perhaps through IceCube or multi-messenger alert infrastructure."
    },
    "end": "2027-10-08",
    "inspire": "https://inspirehep.net/conferences/3209504",
@@ -351,35 +349,35 @@
   "inspire-3215810": {
    "acronym": "SIDM Donostia 2027",
    "added": "2026-12-16",
-   "checked": "2026-12-16",
+   "checked": "2026-12-30",
    "description": "The microphysical nature of dark matter remains one of the outstanding challenges in modern physics. Astrophysical observations provide a powerful means of addressing this question by connecting dark matter particle properties to its distribution and dynamics across cosmic scales. Current and upcoming observatories, including JWST, Euclid, Rubin-LSST, Roman, DESI, Via, and ARRAKIHS, are opening new windows into this connection and will provide unprecedented data to test dark matter models. Interpreting these observations requires understanding how dark matter physics shapes cosmic structure and how baryonic processes affect these signatures across diverse scales and astrophysical environments. The workshop will bring together researchers with theoretical, numerical, and observational exper",
    "details": {
     "acronym": "SIDM Donostia 2027",
     "deadlines": [
      {
       "date": "2027-01-15",
-      "note": "Application form at forms.gle/BhhZseJCzo5sBXoZ6; the website does not explicitly call this an abstract submission.",
-      "what": "Application form for talks and posters (the website says formal registration opens only after talks and posters are accepted)"
+      "note": "Google Forms application linked from the Registration section.",
+      "what": "Application form (expression of interest to attend; talks and posters are decided after this)"
      }
     ],
     "end": "2027-06-18",
-    "fee": "Not yet finalised. The organisers expect the registration cost not to exceed 250 EUR per week. Accommodation is not included.",
+    "fee": "Not final. The organisers expect the registration cost not to exceed 250 € per week. Accommodation is not included.",
     "format": "in person",
     "kind": "workshop",
     "location": "San Sebastián, Spain",
     "pages_read": [
      "https://sidm-donostia-2027.dipc.org/"
     ],
-    "posters": "Poster sessions are part of week 1 of the programme; poster abstracts are accepted via the application form.",
-    "relevance": 1,
+    "posters": "Poster sessions are mentioned in the week 1 programme outline; the site does not say whether abstracts are accepted for posters.",
+    "relevance": 2,
     "start": "2027-06-07",
     "status": "partly announced",
-    "summary": "A two-week workshop on inferring dark matter microphysics from its distribution and dynamics across cosmic scales, covering probes such as strong lensing, dwarf galaxies, stellar streams, black holes, and galaxy clustering, and connecting theory and simulations to JWST, Euclid, Rubin-LSST and similar observations. Week 1 gives an overview of dark matter probes, and week 2 focuses on self-interacting dark matter. It is aimed at theorists, numerical modellers and observers, including astronomers, astrophysicists and particle physicists.",
+    "summary": "A two-week workshop on inferring dark matter microphysics from its distribution and dynamics across cosmic scales, covering probes such as strong lensing, dwarf galaxies, stellar streams, black holes and galaxy clustering, with week 2 devoted to self-interacting dark matter. It is aimed at theorists, simulators and observers working on dark matter astrophysics and its connection to particle physics.",
     "support": "",
-    "talks": "Talks and posters are accepted through the application form; the website does not describe how selection is done.",
+    "talks": "Not stated. The site says talks and posters 'have been accepted' after the application form, but it does not describe how talks are selected.",
     "title": "SIDM Donostia 2027: Dark Matter Dynamics Across Cosmic Epochs",
     "url": "https://sidm-donostia-2027.dipc.org/",
-    "why": "I work on atmospheric muon and neutrino fluxes and neutrino physics rather than dark matter dynamics or galactic structure, so this workshop does not match my research; I would only attend for broader dark matter context."
+    "why": "I work on atmospheric lepton fluxes and neutrino physics, and this workshop is about astrophysical dark matter probes and self-interacting dark matter, which is outside my research area, so I would only attend for the dark-matter-to-particle-physics connection."
    },
    "end": "2027-06-18",
    "inspire": "https://inspirehep.net/conferences/3215810",
@@ -393,14 +391,14 @@
   "inspire-3216024": {
    "acronym": "",
    "added": "2026-12-16",
-   "checked": "2026-12-16",
+   "checked": "2026-12-30",
    "description": "This three-week program will be devoted to the out-of-equilibrium universe, emphasizing both methodological aspects as well as applications. Applications are open https://indico.mitp.uni-mainz.de/event/489/ About the MITP scientific programs: The workshops in this series take place over a span of 2 weeks or more, and are designed to provide ample time for discussions and informal interactions in order to facilitate the emergence of new collaborations. Participants are provided with office space, and MITP will cover local housing expenses as well as arrange accommodation if desired.",
    "details": {
-    "acronym": "",
+    "acronym": "MITP",
     "deadlines": [
      {
       "date": "2027-03-19",
-      "note": "Stated on the application page (event 490); applications are made via the Application Form linked from the overview.",
+      "note": "Stated on the registration page (indico event 490): 'Application deadline is 19 March 2027.'",
       "what": "Application deadline (participation application form)"
      }
     ],
@@ -418,12 +416,12 @@
     "relevance": 2,
     "start": "2027-07-19",
     "status": "details found",
-    "summary": "A three-week MITP program on methods for describing out-of-equilibrium quantum processes in cosmology and astroparticle physics, such as numerical methods, QFT computational techniques, ab initio approaches and analogue systems. Phenomenological connections are discussed, including reheating, baryogenesis, dark matter production, the cosmic collider, compact stars and supernovae. It is aimed at experts working on these methods, and participants are expected to stay at least two weeks.",
-    "support": "MITP offers office space and access to computing facilities to all participants, and will cover local housing expenses for accepted participants; accommodation can also be arranged on request. No travel grants mentioned.",
-    "talks": "No talk list or call for contributions; the program runs as informal seminars and discussions, so talks are not selected from abstracts.",
+    "summary": "A three-week MITP scientific program on nonequilibrium quantum processes in cosmology and astroparticle physics, with the focus on methods such as QFT computational techniques, ab initio approaches, numerical methods and analogue systems. Connections to phenomenology are included, for example reheating, baryogenesis, dark matter production, compact stars and supernovae. It is aimed at researchers working on these methods and their applications, and participants are expected to stay at least two weeks.",
+    "support": "MITP offers office space and computing access to all participants and will cover local housing expenses for accepted participants; accommodation can also be arranged. No student-specific grant is mentioned.",
+    "talks": "Invited/program-based: the program runs mainly as informal seminars and discussions rather than a list of talks; no call for contributed talks is mentioned",
     "title": "Non-equilibrium Systems in Cosmology and Astroparticle Physics: Methods and Applications",
     "url": "https://indico.mitp.uni-mainz.de/event/489/",
-    "why": "I would not attend this for my own work: my research is on atmospheric charm and meson fluxes computed with cascade equations, and this program is about non-equilibrium quantum methods in the early universe, with only a loose overlap through supernova and dark-matter-production topics."
+    "why": "I work on atmospheric lepton fluxes from cascade equations, so this methods program on early-universe nonequilibrium QFT is mostly outside my field; I would only consider it for the supernova or dark-matter-production overlap with my neutrino work."
    },
    "end": "2027-08-06",
    "inspire": "https://inspirehep.net/conferences/3216024",
@@ -437,15 +435,15 @@
   "inspire-3216033": {
    "acronym": "",
    "added": "2026-12-16",
-   "checked": "2026-12-16",
+   "checked": "2026-12-30",
    "description": "This MITP topical workshop will be devoted to addressing the challenges posed by final-state interactions in the accurate determination of neutrino–nucleus interaction cross sections. Such effects are essential for connecting the primary neutrino interaction to the experimentally observed signal, and they represent a critical ingredient in reducing systematic uncertainties to the level required by next-generation oscillation measurements. Applications are open https://indico.mitp.uni-mainz.de/event/495/ About the MITP topical workshops: The workshops in this series are up to one week in duration and focus on specialized topics. Participants are provided with office space, and MITP will cover local housing expenses as well as arrange accommodation if desired.",
    "details": {
     "acronym": "FINTES2027",
     "deadlines": [
      {
       "date": "2027-05-20",
-      "note": "Shown on the application form page (event 496) as 'Registration is open, Deadline 20 May 2027'. No separate abstract deadline was found.",
-      "what": "Registration deadline"
+      "note": "Stated on the application form page (event 496): 'Registration is open. Deadline 20 May 2027'.",
+      "what": "Registration / application deadline"
      }
     ],
     "end": "2027-09-24",
@@ -458,16 +456,16 @@
      "https://indico.mitp.uni-mainz.de/event/495/page/1033-general-information",
      "https://indico.mitp.uni-mainz.de/event/496/registrations/290/"
     ],
-    "posters": "",
+    "posters": "No poster session mentioned",
     "relevance": 3,
     "start": "2027-09-20",
-    "status": "partly announced",
-    "summary": "The MITP topical workshop covers final-state interactions (FSI) in neutrino-nucleus scattering, including where impulse-approximation and cascade models fail, ab initio nuclear theory inputs, and uncertainty quantification propagated to oscillation observables. It brings together generator developers, nuclear theorists, electron and hadron scattering experimentalists, and heavy-ion transport specialists, aiming to set priorities and start joint work. Up to 30 scientists may participate.",
-    "support": "MITP offers participants office space and computing access and covers local housing expenses for accepted participants; no specific student financial support program is mentioned.",
-    "talks": "",
+    "status": "details found",
+    "summary": "This one-week MITP topical workshop examines how final-state interactions (FSI) affect the connection between primary neutrino-nucleus interactions and the signals observed in detectors, with the aim of reducing systematic uncertainties for DUNE and Hyper-Kamiokande. It brings together generator developers, ab initio and phenomenological nuclear theorists, electron and hadron scattering experimentalists, heavy-ion transport specialists, and uncertainty-quantification experts. The website says the workshop is for neutrino generator and analysis experts, nuclear theorists, and related experimentalists, with up to 30 participants.",
+    "support": "MITP offers all participants office space and computing access, and covers local housing expenses for accepted participants; it can also arrange accommodation. The website does not mention travel grants or a student-specific financial support programme.",
+    "talks": "No call for contributions is mentioned on the website; the programme appears to be invited, and the site does not describe how participants are selected beyond the application form.",
     "title": "Final-State Interactions in Neutrino–Nucleus Scattering: Theory-Experiment Synergies",
     "url": "https://indico.mitp.uni-mainz.de/event/495/",
-    "why": "I work on atmospheric lepton fluxes and neutrino physics rather than neutrino-nucleus cross sections, so this fits only my general interest in neutrino physics and oscillation systematics, not my core research."
+    "why": "I work on atmospheric neutrino and muon fluxes and on neutrino physics more broadly, but this meeting is about nuclear final-state effects in accelerator oscillation experiments, which is only loosely connected to my prompt-flux and sub-orbital background work."
    },
    "end": "2027-09-24",
    "inspire": "https://inspirehep.net/conferences/3216033",
@@ -481,14 +479,14 @@
   "inspire-3220916": {
    "acronym": "",
    "added": "2026-12-16",
-   "checked": "2026-12-16",
+   "checked": "2026-12-30",
    "description": "Dear Colleagues, we gladly announce the 2027 edition of the International PhD School on: \"Theoretical Aspects of Astroparticle Physics, Cosmology and Gravitation\" to be held at the Galileo Galilei Institute of Theoretical Physics (GGI, Florence, Italy) from 1 to 12 March, 2027. Details can be found at the pag: https://agenda.infn.it/event/54324 Applications can be submitted through the GGI web page (deadline: December 20, 2026): https://www.ggi.infn.it/apply-ggi.php?id=569 A limited number of selected PhD students will be admitted. The School, aimed at first- and second-year PhD students, offers a solid and detailed introduction to the fundamental theoretical concepts and main tools to work in the field of Astroparticle Physics, Cosmology and Gravitation. The courses are organized as lectu",
    "details": {
-    "acronym": "GGI PhD School 2027",
+    "acronym": "",
     "deadlines": [],
     "end": "2027-03-12",
     "fee": "",
-    "format": "unknown",
+    "format": "in person",
     "kind": "school",
     "location": "Florence, Italy",
     "pages_read": [
@@ -499,12 +497,12 @@
     "relevance": 4,
     "start": "2027-03-01",
     "status": "website not reachable",
-    "summary": "A two-week international PhD school at the Galileo Galilei Institute (Florence) giving a solid, detailed introduction to the theoretical concepts and tools of astroparticle physics, cosmology and gravitation, delivered as lectures. It is aimed at first- and second-year PhD students, and a limited number are admitted. The official Indico page could not be read (anti-bot challenge), so this is based on the announcement text and the GGI application page, which lists the event but shows no deadline.",
+    "summary": "A two-week PhD school at the Galileo Galilei Institute (GGI) in Florence that gives a detailed introduction to the theoretical concepts and tools of astroparticle physics, cosmology and gravitation, delivered as lecture courses. It is aimed at first- and second-year PhD students, and a limited number are admitted by selection.",
     "support": "",
     "talks": "",
     "title": "GGI PhD School on Theoretical Aspects of Astroparticle Physics, Cosmology and Gravitation 2027",
     "url": "https://agenda.infn.it/event/54324",
-    "why": "I would fit as a second-year PhD student in astroparticle physics, but the school is broadly theoretical and cosmology/gravitation-focused rather than about atmospheric lepton fluxes or hadronic interactions, so it would be a general background course rather than a direct match for my prompt-flux work."
+    "why": "I think this school is a useful general theory foundation for my work on atmospheric lepton fluxes and neutrinos, but it is not focused on cosmic-ray air showers, prompt fluxes or IceCube analyses, so its direct fit to my research is modest."
    },
    "end": "2027-03-12",
    "inspire": "https://inspirehep.net/conferences/3220916",
@@ -518,52 +516,52 @@
   "inspire-3221536": {
    "acronym": "",
    "added": "2026-12-16",
-   "checked": "2026-12-16",
+   "checked": "2026-12-30",
    "description": "The CERN Neutrino Platform Pheno Week will bring together phenomenologists interested in neutrino physics to discuss interesting developments since the last meeting in 2025. Topics of interest include New ideas for leptogenesis. The path forward to measuring leptonic CP violation. New strategies to mitigate cross section uncertainties for oscillations analyses. The potential observation of the diffuse supernova neutrino background. A discussion of recent updates from neutrino cosmology. The proposed tagged-neutrino facility nuSCOPE. The status and future of neutrinoless double beta decay. The role of neutrinos in supernovae dynamics. Ultra high-energy neutrinos and neutrino telescopes. Future measurements of solar neutrinos. Neutrinos at current and future colliders. An indico page will be",
    "details": {
     "acronym": "",
     "deadlines": [
      {
-      "date": "2027-03-12",
-      "note": "Call for Abstracts page gives a submission deadline of 12 Mar 2027, 23:59. The Overview page says to submit by 'March 1st' without a year, so the two pages disagree; the Call for Abstracts page is the more specific one.",
+      "date": "2027-03-01",
+      "note": "Submission deadline listed as 1 Mar 2027, 23:59 on the Call for Abstracts page.",
       "what": "Abstract submission for short contributed talks"
      },
      {
       "date": "2027-03-19",
-      "note": "Registration opened 16 Nov 2026. In-person attendance is limited to around 80 participants.",
-      "what": "Registration for in-person participants closes"
+      "note": "Closes 19 Mar 2027, 23:59 per the Registration page.",
+      "what": "Registration for in-person participants"
      },
      {
       "date": "2027-04-19",
-      "note": "Online registration opened 16 Nov 2026. The workshop is also broadcast over Zoom.",
-      "what": "Registration for online participants closes"
+      "note": "Closes 19 Apr 2027, 23:59 per the Registration page.",
+      "what": "Registration for online (Zoom) participants"
      }
     ],
     "end": "2027-04-23",
-    "fee": "No conference fee associated with this event",
+    "fee": "No conference fee",
     "format": "hybrid",
     "kind": "workshop",
     "location": "Geneva, Switzerland",
     "pages_read": [
+     "https://arxiv.org/pdf/2212.00809",
      "https://arxiv.org/pdf/2504.00014",
      "https://cerncourier.com/a/neutrino-pheno-week-back-at-cern/",
-     "https://home.cern/science/experiments/cern-neutrino-platform/",
-     "https://indico.cern.ch/category/4702/",
-     "https://indico.cern.ch/event/1439855/contributions/6461414/attachments/3045780/5381685/esppu26(17).pdf",
-     "https://indico.cern.ch/event/1454726/",
-     "https://indico.cern.ch/event/1454726/timetable/?view=standard",
-     "https://indico.cern.ch/event/1753641/"
+     "https://conference-service.com/conferences/gravitation-and-cosmology.html",
+     "https://indico.cern.ch/event/1753641/",
+     "https://indico.cern.ch/event/1753641/abstracts/",
+     "https://indico.cern.ch/event/1753641/registrations/",
+     "https://indico.cern.ch/event/1753641/videoconference/"
     ],
     "posters": "No poster session mentioned",
-    "relevance": 5,
+    "relevance": 6,
     "start": "2027-04-19",
     "status": "details found",
-    "summary": "The workshop brings together European and worldwide neutrino phenomenologists to discuss recent developments. Its listed topics include leptogenesis, leptonic CP violation, cross-section uncertainties for oscillation analyses, the diffuse supernova neutrino background, neutrino cosmology, nuSCOPE, neutrinoless double beta decay, supernova dynamics, ultra-high-energy neutrinos and neutrino telescopes, solar neutrinos, and neutrinos at colliders. It is aimed at neutrino theorists and phenomenologists, and it ends with a miniworkshop on neutrino interactions that anyone may attend.",
-    "support": "",
-    "talks": "Short contributed talks from submitted abstracts, in person only; a set of invited speakers is also listed",
+    "summary": "The week-long workshop at CERN brings together European and international neutrino phenomenologists to review recent developments. Its topics include leptogenesis, leptonic CP violation, cross-section uncertainties for oscillation analyses, diffuse supernova neutrinos, neutrino cosmology, nuSCOPE, neutrinoless double beta decay, supernova dynamics, ultra-high-energy neutrinos and telescopes, solar neutrinos, and neutrinos at colliders. It is aimed at the neutrino phenomenology community, and it ends with a mini-workshop on neutrino interactions that anyone can attend.",
+    "support": "Limited funds to cover CERN accommodation for some participants; to apply, the applicant must explain in the comments of the abstract submission why this support is needed. No student-specific financial support is mentioned.",
+    "talks": "Contributed short talks, selected from submitted abstracts; the workshop also has invited speakers (confirmed list on the overview page). Talks are in person only.",
     "title": "CERN Neutrino Platform Pheno Week 2027",
     "url": "https://indico.cern.ch/event/1753641/",
-    "why": "I work on atmospheric charm and prompt lepton fluxes and on IceCube constraints, which this program does not list directly, but the ultra-high-energy neutrino and neutrino-telescope session, the neutrino-interactions miniworkshop, and the cross-section discussion overlap with my work on neutrino fluxes and detector constraints."
+    "why": "I work on atmospheric prompt lepton fluxes and IceCube-constrained neutrino spectra, so the ultra-high-energy neutrino and neutrino-telescope sessions, the neutrinos-at-colliders topic (which overlaps with forward LHC charm production), and the neutrino-interaction mini-workshop are the parts that fit my work; the oscillation and leptogenesis talks are mostly outside my focus."
    },
    "end": "2027-04-23",
    "inspire": "https://inspirehep.net/conferences/3221536",
@@ -577,40 +575,46 @@
   "inspire-3222631": {
    "acronym": "",
    "added": "2026-12-16",
-   "checked": "2026-12-16",
+   "checked": "2026-12-30",
    "description": "Dark matter is a long outstanding problem in modern astrophysics and one of the biggest mysteries physicists are currently struggling to understand. Its presence throughout the Universe is inferred by its gravitational effects on normal matter. More specifically, two observational aspects, namely, the behaviour of the galactic rotation curves and the mass discrepancy in clusters of galaxies led to the necessity of considering the existence of dark matter at a galactic and extra-galactic scale. Physicists have taken different paths to approach this problem. One of the leading lines of research is to look for new matter in the form of yet unknown particles. However, a promising avenue of research is to consider modifications of General Relativity, such as the presence of higher order curvatu",
    "details": {
-    "acronym": "MFDMM II",
+    "acronym": "",
     "deadlines": [
      {
       "date": "2027-01-31",
-      "note": "Send abstract by email to rasantos_AT_fc.ul.pt if you want to give a talk.",
+      "note": "Submit by email to rasantos_AT_fc.ul.pt if you want to give a talk.",
       "what": "Abstract submission (talks)"
      },
      {
+      "date": "2027-01-31",
+      "note": "Refunds are possible only if you cancel before 31 January 2027.",
+      "what": "Last date for refunds on cancellation"
+     },
+     {
       "date": "2027-03-01",
-      "note": "Fees rise to 250 EUR (200 EUR for students) on March 1, 2027.",
-      "what": "Early registration fee ends (fee increases)"
+      "note": "Fee rises from 200 to 250 EUR (students from 150 to 200 EUR) on March 1, 2027.",
+      "what": "Early registration rate ends (fee increase)"
      }
     ],
     "end": "2027-03-25",
-    "fee": "200 EUR; students 150 EUR until March 1, 2027, then 250 EUR (200 EUR students). Includes coffee breaks, conference dinner and an afternoon excursion. Accompanying person 80 EUR. Refunds possible only until 31 January 2027. Payment by bank transfer; registration valid only after payment is confirmed.",
+    "fee": "200 EUR regular, 150 EUR students, until 1 March 2027. Rises to 250 EUR (200 EUR students) from 1 March 2027. Accompanying person 80 EUR. Fee includes coffee breaks, conference dinner and an afternoon excursion.",
     "format": "in person",
     "kind": "workshop",
     "location": "Angra do Heroísmo, Portugal",
     "pages_read": [
-     "https://indico.cern.ch/event/1747734/overview"
+     "https://indico.cern.ch/event/1747734/overview",
+     "https://indico.cern.ch/event/1747734/registrations/"
     ],
-    "posters": "",
-    "relevance": 2,
+    "posters": "No poster session mentioned",
+    "relevance": 1,
     "start": "2027-03-22",
     "status": "details found",
-    "summary": "The workshop brings together theorists and experimentalists with different views on the dark matter problem, covering both new particle candidates and modifications of General Relativity such as higher-order curvature terms. It is aimed at researchers working on dark matter and gravity, and the talks are meant to be discussed during the breaks.",
+    "summary": "A workshop bringing together theorists and experimentalists to discuss dark matter, from particle candidates to modifications of General Relativity such as higher-order curvature terms. It is aimed at researchers in dark matter, astroparticle and gravity, and talks are 20 minutes plus 10 minutes of discussion.",
     "support": "",
-    "talks": "Contributed talks: the organisers ask for an abstract by email if you want to give a talk; talks are 20 minutes plus 10 minutes for discussion. No invited-only statement found.",
+    "talks": "Talks are given on request: interested speakers email an abstract to the organisers. The page does not state how talks are selected.",
     "title": "My Favourite Dark Matter Model II",
     "url": "https://indico.cern.ch/event/1747734/overview",
-    "why": "My work is on atmospheric lepton fluxes and neutrino physics, and this workshop is focused on dark matter model building and modified gravity, so it only touches my interests at the edges, for example through dark matter-related neutrino signals."
+    "why": "I work on atmospheric lepton fluxes and neutrino physics rather than dark matter model building or modified gravity, so this workshop only touches my interests at the edge, through neutrinos from dark matter. I would attend only if I wanted to broaden my neutrino-DM connections."
    },
    "end": "2027-03-25",
    "inspire": "https://inspirehep.net/conferences/3222631",
@@ -667,15 +671,15 @@
   "inspire-3234056": {
    "acronym": "",
    "added": "2026-12-16",
-   "checked": "2026-12-16",
+   "checked": "2026-12-30",
    "description": "",
    "details": {
-    "acronym": "CLAF/CTP-SAIFR LASNPA 2027",
+    "acronym": "CLAF/ICTP-SAIFR LASNPA 2027",
     "deadlines": [
      {
       "date": "2027-02-02",
-      "note": "Page says 'opening soon'; listed under both Announcement and Registration sections",
-      "what": "Application deadline (school application; the page does not separate abstract submission from registration)"
+      "note": "Listed as the application deadline on the page; the page does not say separately which applications cover registration or travel support",
+      "what": "Online application (registration; financial support is requested through the same application)"
      }
     ],
     "end": "2027-05-14",
@@ -687,16 +691,16 @@
      "https://www.ictp-saifr.org/2027-activities/",
      "https://www.ictp-saifr.org/claf-saifr-lasnpa2027/"
     ],
-    "posters": "Poster presentation: participants presenting a poster must bring a printed banner (at most 1 m wide x 1.5 m long); abstract acceptance for posters is not stated on the page",
+    "posters": "Poster presentation is mentioned: presenters must bring a printed banner (max 1 m x 1.5 m); no abstract submission for posters is described",
     "relevance": 6,
     "start": "2027-05-03",
-    "status": "partly announced",
-    "summary": "The school covers neutrino physics and astrophysics, including neutrino mass ordering, the absolute mass scale, Dirac versus Majorana nature, and neutrino oscillation experiments such as DUNE, JUNO and Hyper-Kamiokande. It also covers TeV-PeV astrophysical neutrinos seen by IceCube and KM3NeT and radio detection of air showers, with an emphasis on training Latin American postgraduate and final-year undergraduate students and young researchers. The lecture program and lecturers were still listed as TBA when I read the page.",
-    "support": "Limited funds are available for travel and local expenses; no student-specific support program is described. Accommodation may be provided by the institute at Hotel Intercity the Universe Paulista for participants it covers.",
-    "talks": "",
-    "title": "CLAF/CTP-SAIFR Latin-American School On Neutrino Physics And Astrophysics",
+    "status": "details found",
+    "summary": "A two-week school covering neutrino physics (standard and BSM physics, neutrino oscillations, reactor, accelerator and experimental neutrino physics) in week 1, and neutrino astrophysics (solar and supernova neutrinos, ultra-high-energy neutrinos, astrophysical and multi-messenger neutrinos, radio detection) in week 2. It is aimed at Latin American postgraduate students, final-year undergraduates and young researchers.",
+    "support": "Limited funds are available for travel and local expenses; no separate student grant or deadline is mentioned",
+    "talks": "Invited lectures and seminars only; no call for contributed talks is mentioned on the page",
+    "title": "CLAF/ICTP-SAIFR Latin-American School On Neutrino Physics And Astrophysics",
     "url": "https://www.ictp-saifr.org/claf-saifr-lasnpa2027/",
-    "why": "I would find the neutrino oscillation and IceCube astrophysical-neutrino material useful for my neutrino work, though the school does not focus on atmospheric lepton fluxes or prompt charm production, which are my core topics."
+    "why": "I would fit in through the neutrino-astrophysics week, since IceCube-type astrophysical and multi-messenger neutrino topics overlap with my work on atmospheric neutrino and muon fluxes, and the oscillation and BSM lectures match my neutrino-physics interests, although the school does not cover atmospheric lepton fluxes or charm production directly."
    },
    "end": "2027-05-14",
    "inspire": "https://inspirehep.net/conferences/3234056",
@@ -710,7 +714,7 @@
   "inspire-3234745": {
    "acronym": "TAUP 2027",
    "added": "2026-12-16",
-   "checked": "2026-12-16",
+   "checked": "2026-12-30",
    "description": "The XX International Conference on Topics in Astroparticle and Underground Physics (TAUP2027), organized by the Technical University of Munich, will take place in the city center of Munich from 30 August to 3 September 2027. The TAUP conference series traditionally covers experimental and theoretical developments in astroparticle physics and underground physics. The scientific programme will feature invited plenary review talks, parallel sessions with invited and contributed presentations, and poster sessions.",
    "details": {
     "acronym": "TAUP 2027",
@@ -725,15 +729,15 @@
      "https://taup2027.ph.tum.de/event/1/abstracts/"
     ],
     "posters": "Poster sessions are mentioned, but the site does not say whether poster abstracts are accepted.",
-    "relevance": 7,
+    "relevance": 6,
     "start": "2027-08-30",
     "status": "partly announced",
-    "summary": "TAUP2027, organized by the Technical University of Munich in the city centre, covers experimental and theoretical developments in astroparticle and underground physics, with invited plenary reviews, parallel sessions with invited and contributed talks, and poster sessions. The site describes it as a broad series meeting for astroparticle and underground physicists; a satellite EXCESS workshop is planned for 28 August 2027.",
+    "summary": "TAUP is the long-running series covering experimental and theoretical developments in astroparticle and underground physics. The programme is planned to include invited plenary reviews, parallel sessions with invited and contributed talks, and poster sessions. It is aimed at astroparticle and underground physicists across experiment and theory.",
     "support": "",
-    "talks": "Invited plenary reviews plus parallel sessions with invited and contributed presentations; the site does not say how contributed talks are selected.",
-    "title": "20th International Conference on Topics in Astroparticle and Underground Physics",
+    "talks": "Invited plenary review talks and parallel sessions with invited and contributed presentations; the site does not say how contributed talks are selected.",
+    "title": "XX International Conference on Topics in Astroparticle and Underground Physics (TAUP2027)",
     "url": "https://taup2027.ph.tum.de",
-    "why": "I think TAUP fits my work well because atmospheric lepton fluxes, prompt charm, and IceCube and KM3NeT neutrino measurements are standard topics in its astroparticle and neutrino sessions, although the site does not yet list specific session topics."
+    "why": "My work on atmospheric muon and neutrino fluxes, prompt charm and cosmic-ray models, and IceCube constraints fits the astroparticle neutrino and cosmic-ray scope, though the site does not list topics specifically for atmospheric leptons."
    },
    "end": "2027-09-03",
    "inspire": "https://inspirehep.net/conferences/3234745",
@@ -747,39 +751,34 @@
   "inspire-3240803": {
    "acronym": "ALDM2027",
    "added": "2026-12-16",
-   "checked": "2026-12-16",
+   "checked": "2026-12-30",
    "description": "",
    "details": {
     "acronym": "ALDM2027",
     "deadlines": [
      {
-      "date": "2026-12-01",
-      "note": "Already open as of 2026-12-16 per the Important Dates page; overview says registration is currently open",
-      "what": "Registration opens"
+      "date": "2027-04-15",
+      "note": "Contributed talk submission deadline, per the Important Dates page",
+      "what": "Abstract submission (contributed talks)"
      },
      {
       "date": "2027-04-15",
-      "note": "",
-      "what": "Contributed talk submission"
+      "note": "Poster presentation submission deadline, per the Important Dates page",
+      "what": "Abstract submission (posters)"
      },
      {
       "date": "2027-04-15",
-      "note": "",
-      "what": "Poster presentation submission"
-     },
-     {
-      "date": "2027-04-15",
-      "note": "Applies to participants requiring visa support, wishing to give a presentation, or requesting travel support",
-      "what": "Registration and travel support application (also visa support and presentation requests, per Registration Deadlines on overview page)"
+      "note": "Overview page: participants requiring visa support, giving a presentation, or requesting travel support must register by this date",
+      "what": "Travel support, visa support and presentation requests"
      },
      {
       "date": "2027-05-21",
-      "note": "",
+      "note": "Registration deadline per the Important Dates page and overview",
       "what": "Registration deadline (all other participants)"
      }
     ],
     "end": "2027-07-02",
-    "fee": "JPY 12,000 for students; JPY 14,000 for postdocs; JPY 21,000 for faculty and others; invited speakers free",
+    "fee": "JPY 21,000 for faculty and others; JPY 14,000 for postdocs; JPY 12,000 for students; free for invited speakers. Payment instructions are sent in the confirmation email.",
     "format": "in person",
     "kind": "workshop",
     "location": "Tsukuba, Japan",
@@ -788,16 +787,16 @@
      "https://conference-indico.kek.jp/event/399/page/863-important-dates",
      "https://conference-indico.kek.jp/event/399/page/866-registration-fee"
     ],
-    "posters": "Poster presentation submissions accepted (poster submission deadline listed on the Important Dates page)",
+    "posters": "No poster session mentioned (poster presentation submission deadline is listed on the Important Dates page, so posters appear to be accepted)",
     "relevance": 2,
     "start": "2027-06-28",
     "status": "details found",
-    "summary": "The workshop covers axions and other light particles, including QCD axions and ALP models, cosmological production, small-scale structure from ALP dark matter, CMB probes and cosmic birefringence, radio and astrophysical searches, laboratory searches for light dark matter, and quantum sensing. It brings together particle physicists, cosmologists, astrophysicists and experimentalists, and explicitly welcomes students and early-career researchers.",
-    "support": "Limited financial support for local expenses for early-career participants, with priority to PhD students; if requests exceed budget, selection process applies. Travel support requests are due by 2027-04-15 (per overview page).",
-    "talks": "Contributed talks organised into three parallel-session themes; the page does not state how talks are selected",
+    "summary": "A workshop on axions and other light particles, covering QCD and ALP models, cosmological production, CMB and astrophysical probes, and laboratory and quantum-sensing searches for light dark matter. It is aimed at particle physicists, cosmologists, astrophysicists and experimentalists, and explicitly welcomes students and early-career researchers.",
+    "support": "Limited financial support for local expenses is available for early-career participants, with priority given to PhD students; if requests exceed the budget, a selection process is used. Travel support requests fall under the 2027-04-15 deadline. No separate application deadline for support is given.",
+    "talks": "Contributed talks selected from abstracts, grouped into three themes: Models and the Early Universe, Astrophysical and Cosmological Probes, and Laboratory Searches and Quantum Sensing. Invited overview talks are also given.",
     "title": "Axions and Light Dark Matter: From the Primordial Universe to the Lab",
     "url": "https://conference-indico.kek.jp/event/399/overview",
-    "why": "My work is on atmospheric muon and neutrino fluxes and prompt charm production, so this workshop's axion and light dark matter focus is largely outside my research; I would only attend for neutrino-adjacent or dark-matter-production talks."
+    "why": "My work is on atmospheric lepton fluxes and neutrino physics rather than axions or light dark matter, so this workshop is only loosely connected to my research; I would attend only for the dark-matter and astrophysical-probe sessions."
    },
    "end": "2027-07-02",
    "inspire": "https://inspirehep.net/conferences/3240803",
@@ -1111,6 +1110,94 @@
    "title": "40th International Cosmic Ray Conference (ICRC2027)",
    "url": "https://www.icrc2027.ar/"
   },
+  "web-indico.cern.ch/event/1717113": {
+   "acronym": "",
+   "added": "2026-12-30",
+   "checked": "2026-12-30",
+   "description": "",
+   "details": {
+    "acronym": "",
+    "deadlines": [],
+    "end": "2027-09-30",
+    "fee": "",
+    "format": "unknown",
+    "kind": "workshop",
+    "location": "",
+    "pages_read": [
+     "https://indico.cern.ch/event/1717113/",
+     "https://indico.cern.ch/event/1717113/abstracts/"
+    ],
+    "posters": "",
+    "relevance": 5,
+    "start": "2027-09-27",
+    "status": "partly announced",
+    "summary": "A joint LHC forward physics working group and High-Energy Scattering at Zero degrees (HESZ) workshop covering forward physics at the LHC and RHIC. Topics include forward multiplicities and very forward jets, BFKL and saturation, diffraction, heavy ions, forward spin asymmetries, cosmic rays, and future hardware. It is aimed at experimentalists and theorists who want informal discussion of new results.",
+    "support": "",
+    "talks": "",
+    "title": "Workshop on forward physics and high-energy scattering at zero degrees 2027",
+    "url": "https://indico.cern.ch/event/1717113/",
+    "why": "I work on charm and forward hadron production that feeds prompt atmospheric fluxes, so forward LHC charm and meson data and cosmic-ray topics are useful to me, but the meeting's focus is mainly on diffraction, saturation and heavy-ion forward physics rather than atmospheric leptons."
+   },
+   "end": "",
+   "key": "web-indico.cern.ch/event/1717113",
+   "location": "",
+   "source": "web search",
+   "start": "2027-09-27",
+   "title": "Workshop on forward physics and high-energy scattering at zero degrees 2027",
+   "url": "https://indico.cern.ch/event/1717113/"
+  },
+  "web-indico.cern.ch/event/1730631": {
+   "acronym": "",
+   "added": "2026-12-30",
+   "checked": "2026-12-30",
+   "description": "",
+   "details": {
+    "acronym": "PHYSTAT-νDM 2027",
+    "deadlines": [
+     {
+      "date": "2027-02-01",
+      "note": "23:59 Anywhere on Earth; call for abstracts opened 2026-12-01",
+      "what": "Abstract submission (contributed talks)"
+     },
+     {
+      "date": "2027-03-03",
+      "note": "Reduced rate until this date",
+      "what": "Early bird registration"
+     },
+     {
+      "date": "2027-04-15",
+      "note": "Registration open until this date",
+      "what": "Regular registration"
+     }
+    ],
+    "end": "2027-05-07",
+    "fee": "",
+    "format": "in person",
+    "kind": "workshop",
+    "location": "Atlanta, USA",
+    "pages_read": [
+     "https://indico.cern.ch/event/1730631/",
+     "https://indico.cern.ch/event/1730631/abstracts/"
+    ],
+    "posters": "No poster session mentioned",
+    "relevance": 3,
+    "start": "2027-05-03",
+    "status": "details found",
+    "summary": "A PHYSTAT workshop on statistics, AI and machine learning for high-dimensional problems with small samples, focused on rare-event searches such as dark matter and neutrino experiments. The first day and a half offers introductory lectures bridging statistics and physics, with hands-on AI tutorials, followed by invited and contributed talks. It is aimed at physicists, astrophysicists, statisticians and AI researchers, especially early-career scientists.",
+    "support": "Funds may be available to cover registration fees for some participants, especially early career scientists; limited funds available for travel support for early-career contributors. No application deadline or amounts stated.",
+    "talks": "Contributed talks selected from abstracts (up to 300 words), considered by the organizers; invited talks also given",
+    "title": "PHYSTAT-νDM: High-Dimensional Physics with Small Samples in the Era of AI (PHYSTAT 2027)",
+    "url": "https://indico.cern.ch/event/1730631/",
+    "why": "I work on atmospheric lepton flux modelling rather than statistical methodology, so this fits mainly through its neutrino and dark-matter content and the small-sample, uncertainty-quantification themes, which are only loosely related to my MCEq-based calculations."
+   },
+   "end": "",
+   "key": "web-indico.cern.ch/event/1730631",
+   "location": "",
+   "source": "web search",
+   "start": "2027-05-03",
+   "title": "PHYSTAT-νDM: High-Dimensional Physics with Small Samples in the Era of AI (PHYSTAT 2027)",
+   "url": "https://indico.cern.ch/event/1730631/"
+  },
   "web-indico.cern.ch/event/1754622": {
    "acronym": "",
    "added": "2026-12-23",
@@ -1166,6 +1253,79 @@
    "title": "61st Rencontres de Moriond 2027: QCD & High Energy Interactions",
    "url": "https://indico.cern.ch/event/1754622/"
   },
+  "web-indico.ecap.work/event/176": {
+   "acronym": "",
+   "added": "2026-12-30",
+   "checked": "2026-12-30",
+   "description": "",
+   "details": {
+    "acronym": "",
+    "deadlines": [],
+    "end": "2027-10-15",
+    "fee": "€150 (paid via the Bavarian State epay page, reference PK-Nr. 0002.0177.7620). Covers the school, accommodation and food; travel is organised by participants.",
+    "format": "in person",
+    "kind": "school",
+    "location": "Waischenfeld, Germany",
+    "pages_read": [
+     "https://indico.ecap.work/event/176/",
+     "https://indico.ecap.work/event/176/abstracts/",
+     "https://indico.ecap.work/event/176/page/111-registration-information-organisation-and-fee",
+     "https://indico.ecap.work/event/176/registrations/"
+    ],
+    "posters": "No poster session mentioned",
+    "relevance": 4,
+    "start": "2027-10-06",
+    "status": "partly announced",
+    "summary": "A residential school that combines broad lectures with scientific highlight talks and afternoon talks where participants present their own work. The lectures include gravitational-wave astrophysics and the JUNO neutrino oscillation program, with a g-2 and neutron-lifetime talk also planned. It is aimed at PhD students and advanced Master's students in experimental and theoretical astroparticle physics.",
+    "support": "A small number of travel grants for exceptional cases, funded by the Demokritos Foundation; applicants should contact the organisers. Visa applicants should ask their supervisor for a recommendation letter confirming that travel and fee are covered, and contact the organisers early. Participation is limited to about 35 people, and selection may apply.",
+    "talks": "Each participant gives a 15-minute talk on their current research, and the title and abstract are mandatory parts of the registration. Submissions are reviewed through the Call for Abstracts.",
+    "title": "WE-Heraeus School for Astroparticle Physics 2027",
+    "url": "https://indico.ecap.work/event/176/",
+    "why": "I would attend to broaden my astroparticle background and to present my prompt-lepton work to a multidisciplinary audience, with the JUNO neutrino talk and the IceCube-linked organisers as the main connection to my research, though the programme does not focus on atmospheric lepton fluxes."
+   },
+   "end": "",
+   "key": "web-indico.ecap.work/event/176",
+   "location": "",
+   "source": "web search",
+   "start": "2027-10-06",
+   "title": "WE-Heraeus School for Astroparticle Physics 2027",
+   "url": "https://indico.ecap.work/event/176/"
+  },
+  "web-indico.fnal.gov/event/77199": {
+   "acronym": "",
+   "added": "2026-12-30",
+   "checked": "2026-12-30",
+   "description": "",
+   "details": {
+    "acronym": "NuInt 2027",
+    "deadlines": [],
+    "end": "",
+    "fee": "",
+    "format": "unknown",
+    "kind": "workshop",
+    "location": "Quy Nhon, Vietnam",
+    "pages_read": [
+     "https://indico.fnal.gov/event/77199/"
+    ],
+    "posters": "Poster abstracts accepted (abstract submission is for posters only); no poster session schedule was given on the page",
+    "relevance": 4,
+    "start": "2027-06-14",
+    "status": "partly announced",
+    "summary": "NuInt 2027 is the 16th in a series of workshops on neutrino-nucleus interactions, bringing theorists and experimentalists from nuclear and high-energy physics together. Topics include event generators, quasi-elastic, pion production and deep/shallow inelastic scattering, low-energy interactions, neutrino flux uncertainties, and nuclear effects and final-state interactions. It is aimed at researchers working on neutrino-nucleus cross sections and their uncertainties.",
+    "support": "",
+    "talks": "Invited talks only (presentations are by invitation only)",
+    "title": "NuInt 2027: 16th International Workshop on Neutrino-Nucleus Interactions",
+    "url": "https://indico.fnal.gov/event/77199/",
+    "why": "I would attend because neutrino flux uncertainties and cross-section systematics feed into how I interpret IceCube atmospheric and astrophysical neutrino data, but the meeting is focused on nuclear cross sections rather than the cosmic-ray air-shower and prompt-flux side of my work."
+   },
+   "end": "",
+   "key": "web-indico.fnal.gov/event/77199",
+   "location": "",
+   "source": "web search",
+   "start": "2027-06-14",
+   "title": "NuInt 2027: 16th International Workshop on Neutrino-Nucleus Interactions",
+   "url": "https://indico.fnal.gov/event/77199/"
+  },
   "web-indico.global/event/18038/overview": {
    "acronym": "",
    "added": "2026-12-23",
@@ -1220,6 +1380,44 @@
    "title": "IAUS 413: AGN Jets from Gamsberg to the Multi-Messenger Frontier",
    "url": "https://indico.global/event/18038/overview"
   },
+  "web-indico.global/event/18561/program": {
+   "acronym": "",
+   "added": "2026-12-30",
+   "checked": "2026-12-30",
+   "description": "",
+   "details": {
+    "acronym": "MAGIC27",
+    "deadlines": [],
+    "end": "2027-04-15",
+    "fee": "Non-Brazilians: USD 200 (regular) or USD 50 (student). Brazilians: BRL 1000 (regular) or BRL 250 (student). Payment by bank transfer; the organisers note severe budget constraints.",
+    "format": "in person",
+    "kind": "workshop",
+    "location": "Imbituba, SC, Brazil",
+    "pages_read": [
+     "https://indico.global/event/18561/abstracts/",
+     "https://indico.global/event/18561/overview",
+     "https://indico.global/event/18561/program",
+     "https://indico.global/event/18561/registrations/"
+    ],
+    "posters": "No poster session mentioned",
+    "relevance": 5,
+    "start": "2027-04-12",
+    "status": "details found",
+    "summary": "MAGIC27 is a multi-topic workshop, the third in the MAGIC series after MAGIC23 and MAGIC25, built around an educational program of lectures, formal and informal discussions. Its scope spans matter and particle physics (including neutrino physics, heavy flavors and high-energy particle physics and astroparticles), astrophysics (including high-energy cosmic rays), gravitation and cosmology. It is aimed at participants in general and students in particular.",
+    "support": "",
+    "talks": "Abstracts are submitted for review through the Indico call for abstracts; the page does not say how contributed talks are selected.",
+    "title": "MAGIC27 Workshop (Matter, Astrophysics, Gravitation, Ions and Cosmology)",
+    "url": "https://indico.global/event/18561/program",
+    "why": "I would consider it because the program explicitly lists neutrino physics, high-energy cosmic rays, heavy-flavor production and astroparticle physics, which overlap with my prompt-lepton and neutrino work, and because it is a student-oriented lecture workshop. Its scope is broad rather than focused on atmospheric lepton fluxes, so the fit is moderate."
+   },
+   "end": "",
+   "key": "web-indico.global/event/18561/program",
+   "location": "",
+   "source": "web search",
+   "start": "2027-04-12",
+   "title": "MAGIC27 Workshop (Matter, Astrophysics, Gravitation, Ions and Cosmology)",
+   "url": "https://indico.global/event/18561/program"
+  },
   "web-indico.in2p3.fr/event/41530": {
    "acronym": "",
    "added": "2026-12-23",
@@ -1256,7 +1454,163 @@
    "start": "2027-06-27",
    "title": "5th MuMeNTA: Multimessenger and Numerical Techniques in Astrophysics",
    "url": "https://indico.in2p3.fr/event/41530/"
+  },
+  "web-indico.jlab.org/event/1078": {
+   "acronym": "",
+   "added": "2026-12-30",
+   "checked": "2026-12-30",
+   "description": "",
+   "details": {
+    "acronym": "GHP2027",
+    "deadlines": [
+     {
+      "date": "2026-11-20",
+      "note": "Already passed as of 2026-12-30. Listed on the Important Dates page as the contributed abstract deadline (11:59 PM US Eastern).",
+      "what": "Abstract submission for contributed talks (Call for Abstracts)"
+     },
+     {
+      "date": "2026-12-15",
+      "note": "Already passed as of 2026-12-30. Stated on the Important Dates page for invited speakers.",
+      "what": "Abstract submission for invited speakers"
+     },
+     {
+      "date": "2027-01-04",
+      "note": "Application closes 11:59 PM ET, via the APS GHP Student Travel Grant page; also mention the request in the abstract comment field.",
+      "what": "Request for support for early career speakers (student travel grant)"
+     },
+     {
+      "date": "2027-04-01",
+      "note": "Registration page says all fees increase by $30 after 04/01/2027; Important Dates page says late registration is after April 4, 2027. The two pages conflict.",
+      "what": "Late registration begins"
+     }
+    ],
+    "end": "2027-04-11",
+    "fee": "GHP members USD 270 (students USD 70); non-GHP members USD 370 (students USD 170); late registration adds USD 30. Banquet ticket USD 85 for regular members, USD 50 for students. Fees exclude meals, parking and transport. Registration is a two-step process: apply on the Indico site, then pay through the APS registration page.",
+    "format": "in person",
+    "kind": "workshop",
+    "location": "Atlanta, GA, USA",
+    "pages_read": [
+     "https://indico.jlab.org/event/1078/",
+     "https://indico.jlab.org/event/1078/page/552-important-dates",
+     "https://indico.jlab.org/event/1078/page/553-support-for-early-career-speakers",
+     "https://indico.jlab.org/event/1078/page/591-registration"
+    ],
+    "posters": "No poster session mentioned",
+    "relevance": 5,
+    "start": "2027-04-09",
+    "status": "details found",
+    "summary": "A biennial workshop of the APS Topical Group on Hadronic Physics covering hadron structure, hadronization, heavy flavor and jet production, neutrino-hadron interactions, QCD in nuclei, spin physics, and BSM physics with hadrons, among other topics. It is held just before the 2027 APS Global Physics Summit at the same venue and is aimed at nuclear and particle physicists interested in hadronic interactions.",
+    "support": "Limited financial support for students and postdocs; successful applicants can expect partial reimbursement of travel costs. Apply via the APS GHP Student Travel Grant page and mention it in the abstract comment field. Application closes January 4, 2027.",
+    "talks": "Contributed talks selected from submitted abstracts (the call says abstracts are submitted for review); invited speakers submit abstracts separately.",
+    "title": "GHP2027: 12th workshop of the APS Topical Group on Hadronic Physics",
+    "url": "https://indico.jlab.org/event/1078/",
+    "why": "The heavy flavor/jet production and neutrino-hadron interaction sessions overlap with my charm and forward-hadron production work and its link to neutrino fluxes, but the meeting is mainly nuclear and collider hadron physics rather than astroparticle physics, so I would be one of few atmospheric-flux people there."
+   },
+   "end": "",
+   "key": "web-indico.jlab.org/event/1078",
+   "location": "",
+   "source": "web search",
+   "start": "2027-04-09",
+   "title": "GHP2027: 12th workshop of the APS Topical Group on Hadronic Physics",
+   "url": "https://indico.jlab.org/event/1078/"
+  },
+  "web-indico.ph.tum.de/event/7983/abstracts": {
+   "acronym": "",
+   "added": "2026-12-30",
+   "checked": "2026-12-30",
+   "description": "",
+   "details": {
+    "acronym": "",
+    "deadlines": [
+     {
+      "date": "2027-06-06",
+      "note": "Registration page says 'Deadline 6 Jun 2027', which falls after the meeting, while the overview text says 'open until Jan 6'. The two dates conflict; verify with the organisers.",
+      "what": "Registration"
+     }
+    ],
+    "end": "2027-02-17",
+    "fee": "",
+    "format": "in person",
+    "kind": "workshop",
+    "location": "Garching, Germany",
+    "pages_read": [
+     "https://indico.ph.tum.de/event/7983/abstracts/",
+     "https://indico.ph.tum.de/event/7983/overview",
+     "https://indico.ph.tum.de/event/7983/registrations/"
+    ],
+    "posters": "No poster session mentioned",
+    "relevance": 5,
+    "start": "2027-02-15",
+    "status": "partly announced",
+    "summary": "A three-day workshop, held at the Max Planck Institute for Plasma Physics in Garching, that brings theorists and experimentalists together to compare detection techniques and proposed projects for cosmic neutrinos. Topics include analysis methods such as catalogue searches, stacking and multi-messenger follow-up, requirements of future observatories driven by source theory, shared detector-performance tools, and alert systems for next-decade multi-messenger astronomy. It is aimed at researchers in neutrino astronomy and related theory and experiment.",
+    "support": "",
+    "talks": "Contributed abstracts are submitted through Indico and reviewed; the page does not say whether accepted abstracts become talks. Invited speakers are listed (e.g. Spiering, Finley, Murase, Lipari, Kowalski, Halzen-chaired sessions not specified).",
+    "title": "Future Cosmic Neutrino Experiments",
+    "url": "https://indico.ph.tum.de/event/7983/abstracts/",
+    "why": "I would find the theory-experiment discussion of IceCube-type high-energy neutrino measurements and future detectors useful for my work on atmospheric prompt fluxes as backgrounds and constraints, but the focus is on astrophysical sources rather than atmospheric leptons, so the fit is only partial."
+   },
+   "end": "",
+   "key": "web-indico.ph.tum.de/event/7983/abstracts",
+   "location": "",
+   "source": "web search",
+   "start": "2027-02-15",
+   "title": "Future Cosmic Neutrino Experiments",
+   "url": "https://indico.ph.tum.de/event/7983/abstracts/"
+  },
+  "web-indico.phys.sinica.edu.tw/event/523": {
+   "acronym": "",
+   "added": "2026-12-30",
+   "checked": "2026-12-30",
+   "description": "",
+   "details": {
+    "acronym": "UHECR2026/7",
+    "deadlines": [
+     {
+      "date": "2026-10-23",
+      "note": "Stated as 23 October 2026, 23:59 UTC (extended) in the First Circular and Important Dates page; the Call for Abstracts page shows 24 Oct 2026 07:59 Asia/Taipei, which is the same instant. Already passed as of 2026-12-30.",
+      "what": "Abstract submission (contributed oral or poster)"
+     },
+     {
+      "date": "2026-10-31",
+      "note": "23:59 Asia/Taipei. Already passed as of 2026-12-30.",
+      "what": "Early bird registration"
+     },
+     {
+      "date": "2026-12-20",
+      "note": "23:59 Asia/Taipei. Already passed as of 2026-12-30, so registration appears closed.",
+      "what": "Registration closes"
+     }
+    ],
+    "end": "2027-01-22",
+    "fee": "Full registration NT$ 13,000 early bird (until 31 Oct 2026) and NT$ 14,500 late. Conference fee includes coffee breaks, lunches and the Welcome Reception. A separate social-event fee of NT$ 2,000 covers the excursion and Conference Dinner.",
+    "format": "in person",
+    "kind": "conference",
+    "location": "Taipei, Taiwan",
+    "pages_read": [
+     "https://indico.phys.sinica.edu.tw/event/523/",
+     "https://indico.phys.sinica.edu.tw/event/523/abstracts/",
+     "https://indico.phys.sinica.edu.tw/event/523/page/386-first-circular",
+     "https://indico.phys.sinica.edu.tw/event/523/page/388-important-dates"
+    ],
+    "posters": "Poster contributions are welcome; accepted posters get a five-minute flash talk and may stay on display for the whole symposium",
+    "relevance": 6,
+    "start": "2027-01-18",
+    "status": "details found",
+    "summary": "The symposium covers new observations, theory and future directions in ultra-high-energy cosmic-ray physics, including sources, propagation, spectrum, composition, anisotropy, and the Galactic-to-extragalactic transition. It also covers multi-messenger links to neutrinos and photons, hadronic interactions in air showers and at accelerators, and beyond-Standard-Model physics, so it is aimed at the UHECR and astroparticle community.",
+    "support": "A limited number of junior participants may apply for a reduced registration fee during registration. No other student grant or travel support is mentioned.",
+    "talks": "Invited reviews, contributed talks selected from submitted abstracts, and inter-collaboration working group reports, all in plenary sessions",
+    "title": "8th International Symposium on Ultra High Energy Cosmic Rays (UHECR2026/7)",
+    "url": "https://indico.phys.sinica.edu.tw/event/523/",
+    "why": "I would attend for the hadronic interaction and air-shower sessions and the neutrino multi-messenger talks, which bear on my prompt-lepton and muon-puzzle work, although the programme does not explicitly list atmospheric lepton fluxes or charm production."
+   },
+   "end": "",
+   "key": "web-indico.phys.sinica.edu.tw/event/523",
+   "location": "",
+   "source": "web search",
+   "start": "2027-01-18",
+   "title": "UHECR2026/7: 8th International Symposium on Ultra High Energy Cosmic Rays",
+   "url": "https://indico.phys.sinica.edu.tw/event/523/"
   }
  },
- "last_search": "2026-12-23"
+ "last_search": "2026-12-30"
 }

@@ -1262,7 +1262,77 @@
   "2612.45308": "2026-12-29",
   "2612.45324": "2026-12-29",
   "2612.45352": "2026-12-29",
-  "2612.45394": "2026-12-29"
+  "2612.45394": "2026-12-29",
+  "2612.45411": "2026-12-30",
+  "2612.45415": "2026-12-30",
+  "2612.45416": "2026-12-30",
+  "2612.45417": "2026-12-30",
+  "2612.45428": "2026-12-30",
+  "2612.45430": "2026-12-30",
+  "2612.45438": "2026-12-30",
+  "2612.45448": "2026-12-30",
+  "2612.45450": "2026-12-30",
+  "2612.45452": "2026-12-30",
+  "2612.45465": "2026-12-30",
+  "2612.45479": "2026-12-30",
+  "2612.45588": "2026-12-30",
+  "2612.45733": "2026-12-30",
+  "2612.45810": "2026-12-30",
+  "2612.45933": "2026-12-30",
+  "2612.45935": "2026-12-30",
+  "2612.45992": "2026-12-30",
+  "2612.46007": "2026-12-30",
+  "2612.46026": "2026-12-30",
+  "2612.46041": "2026-12-30",
+  "2612.46052": "2026-12-30",
+  "2612.46074": "2026-12-30",
+  "2612.46098": "2026-12-30",
+  "2612.46139": "2026-12-30",
+  "2612.46175": "2026-12-30",
+  "2612.46259": "2026-12-30",
+  "2612.46285": "2026-12-30",
+  "2612.46293": "2026-12-30",
+  "2612.46306": "2026-12-30",
+  "2612.46335": "2026-12-30",
+  "2612.46336": "2026-12-30",
+  "2612.46371": "2026-12-30",
+  "2612.46379": "2026-12-30",
+  "2612.46391": "2026-12-30",
+  "2612.46392": "2026-12-30",
+  "2612.46420": "2026-12-30",
+  "2612.46424": "2026-12-30",
+  "2612.46464": "2026-12-30",
+  "2612.46483": "2026-12-30",
+  "2612.46512": "2026-12-30",
+  "2612.46588": "2026-12-30",
+  "2612.46609": "2026-12-30",
+  "2612.46616": "2026-12-30",
+  "2612.46617": "2026-12-30",
+  "2612.46629": "2026-12-30",
+  "2612.46630": "2026-12-30",
+  "2612.46647": "2026-12-30",
+  "2612.46682": "2026-12-30",
+  "2612.46735": "2026-12-30",
+  "2612.46740": "2026-12-30",
+  "2612.46768": "2026-12-30",
+  "2612.46778": "2026-12-30",
+  "2612.46817": "2026-12-30",
+  "2612.46825": "2026-12-30",
+  "2612.46832": "2026-12-30",
+  "2612.46854": "2026-12-30",
+  "2612.46868": "2026-12-30",
+  "2612.46874": "2026-12-30",
+  "2612.46881": "2026-12-30",
+  "2612.46906": "2026-12-30",
+  "2612.46922": "2026-12-30",
+  "2612.46947": "2026-12-30",
+  "2612.46950": "2026-12-30",
+  "2612.46965": "2026-12-30",
+  "2612.47035": "2026-12-30",
+  "2612.47069": "2026-12-30",
+  "2612.47073": "2026-12-30",
+  "2612.47114": "2026-12-30",
+  "2612.47116": "2026-12-30"
  },
  "papers": {
   "2612.15108": {
@@ -5012,6 +5082,230 @@
    "summary": "",
    "title": "A standard candle two billion years after the Big Bang",
    "why": ""
+  },
+  "2612.45411": {
+   "abstract": "Axions, originally proposed to solve the strong CP problem, are a leading dark matter candidate whose weak interactions make their detection especially challenging. We propose to discover axion dark matter through its coupling to magnetic eigenexcitations in altermagnets. We discuss a proposal that leverages the large number of spins and the high characteristic resonant frequencies in altermagnets to potentially reach the QCD axion line for masses around one meV. Our setup can also probe new axion dark matter parameter space above the QCD line for masses below one meV.",
+   "author_hits": [],
+   "authors": [
+    "Florian Millo",
+    "Raffaele Tito D'Agnolo"
+   ],
+   "first_seen": "2026-12-30",
+   "id": "2612.45411",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "hep-ph",
+   "published": "2026-12-28",
+   "score": 1,
+   "summary": "",
+   "title": "Hunting Axions with Altermagnets",
+   "why": ""
+  },
+  "2612.45430": {
+   "abstract": "Cosmological bounds on primordial lepton flavor asymmetries depend on how much survives until big bang nucleosynthesis (BBN). At MeV temperatures, oscillations redistribute lepton number among neutrino flavors. Electrons and positrons scatter electron neutrinos more strongly than muon and tau neutrinos, making this redistribution irreversible. We find that virtual tau leptons can dominate flavor-dependent refraction at these temperatures. For normal mass ordering, their one-loop contribution to neutrino self-refraction allows flavor conversion to prolong resonant mixing while collisions are frequent. Oscillations and collisions can nearly equalize the asymmetries, erasing most of them if their sum vanishes. As a result, BBN and cosmic microwave background bounds allow a broad range of previously excluded flavor compositions. Before their erasure, such asymmetries could have enhanced the resonant production of heavy sterile neutrino dark matter or altered the imprint of the QCD transition on primordial gravitational waves.",
+   "author_hits": [],
+   "authors": [
+    "Maksym Ovchynnikov"
+   ],
+   "first_seen": "2026-12-30",
+   "id": "2612.45430",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "hep-ph",
+   "published": "2026-12-28",
+   "score": 6,
+   "summary": "Shows virtual tau leptons dominate flavor-dependent neutrino refraction at MeV temperatures, letting oscillations and collisions nearly equalize primordial lepton flavor asymmetries. This relaxes BBN and CMB bounds and affects sterile neutrino dark matter production.",
+   "title": "How virtual tau leptons hide large primordial lepton flavor asymmetries",
+   "why": "Neutrino oscillation and cosmology paper touching neutrino cosmology and sterile-neutrino dark matter, which are among my broader neutrino interests."
+  },
+  "2612.45733": {
+   "abstract": "A hard supermassive black hole binary stalls after emptying its stellar loss cone, but can shrink further by ejecting particles from a self-interacting dark matter spike. Each e-fold of hardening by three-body slingshots demands ejecting dark matter comparable to the binary mass. The spike must supply this mass per hardening time, but self-interactions replace only one spike mass per relaxation time. For example, in the hardening time predicted by Alonso-Álvarez et al. [Phys. Rev. Lett. 133, 021401 (2024)], they supply under 1% of the binary mass, too little to solve the final parsec problem.",
+   "author_hits": [],
+   "authors": [
+    "Donghui Jeong",
+    "Juhan Kim",
+    "Jinn-Ouk Gong",
+    "Jeong-Gyu Kim",
+    "Ho Seong Hwang",
+    "Hyun Min Lee",
+    "Seong Chan Park"
+   ],
+   "first_seen": "2026-12-30",
+   "id": "2612.45733",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "astro-ph.CO",
+   "published": "2026-12-29",
+   "score": 2,
+   "summary": "",
+   "title": "Can Self-Interacting Dark Matter Spikes Solve the Final Parsec Problem?",
+   "why": ""
+  },
+  "2612.46259": {
+   "abstract": "We investigate the flavor-dependent $U(1)_X$ extension of the Standard Model, in which anomaly cancellation fixes the number of fermion generations to exactly three and requires three right-handed neutrinos, naturally accommodating radiative neutrino masses and two-component dark matter. An additional Higgs doublet enables quark mixing through renormalizable interactions. The resulting mass textures suppress the mixing of the right-handed bottom quark with the first two generations by quark mass ratios, reducing left--right contributions to CP violation in kaon mixing and allowing TeV-scale $U(1)_X$ breaking, as favored by thermal dark matter. For a right-handed down-type quark rotation identical to the CKM matrix, our scan finds viable points only for a fermion and a singlet-like scalar with strongly hierarchical breaking scales. The scalar coupling responsible for the vacuum expectation value of the additional doublet and the portal couplings of the singlets induce Higgs--singlet mixing, which controls the spin-independent scattering of right-handed-neutrino dark matter off nucleons. Direct-detection experiments exclude nearly all scanned points with an admixture above $10^{-3}$. An accidental Goldstone boson with tree-level flavor-changing couplings to quarks is excluded in the massless limit by meson decays with missing energy but can acquire a mass of a few tens of GeV through a dimension-nine operator. Its exchange competes with that of the new gauge boson in $B$-meson mixing and affects the lowest breaking scales. We identify viable TeV-scale dark matter regions that pass a one-loop test of the vacuum along the singlet directions, part of which can be probed by next-generation xenon experiments.",
+   "author_hits": [],
+   "authors": [
+    "N. T. Duy",
+    "P. N. Thu",
+    "H. T. K. Thoa",
+    "Van Que Tran",
+    "Duong Van Loi"
+   ],
+   "first_seen": "2026-12-30",
+   "id": "2612.46259",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "hep-ph",
+   "published": "2026-12-29",
+   "score": 2,
+   "summary": "",
+   "title": "Phenomenology of the flavor-dependent $U(1)_X$ model with an additional Higgs doublet",
+   "why": ""
+  },
+  "2612.46285": {
+   "abstract": "We propose a family-dependent $U(1)_R$ gauge extension of the Standard Model connecting fermion mass hierarchies, neutrino masses, dark matter, and gravitational waves. Radiatively induced Higgs vacuum expectation values account for the observed charged-fermion mass hierarchies without strongly hierarchical Yukawa couplings. Light neutrino masses arise through a scotoseesaw mechanism, while a residual gauge symmetry emerging from spontaneous $U(1)_R$ symmetry breaking stabilizes a Majorana dark matter candidate. Near the pseudo-Dirac limit, efficient gauge-mediated coannihilation reproduces the observed relic abundance while strongly suppressing direct detection signals. The breaking of $U(1)_R$ can proceed through a strong first-order cosmological phase transition that completes before dark matter freeze-out. The resulting gravitational-wave spectra reach peak amplitudes of order $10^{-8}$ at millihertz frequencies, offering a complementary probe of the underlying flavor-dependent gauge symmetry at future space-based observatories.",
+   "author_hits": [],
+   "authors": [
+    "D. T. Binh",
+    "N. T. Duy",
+    "Cao H. Nam",
+    "Do Thi Ha",
+    "Duong Van Loi"
+   ],
+   "first_seen": "2026-12-30",
+   "id": "2612.46285",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "hep-ph",
+   "published": "2026-12-29",
+   "score": 2,
+   "summary": "",
+   "title": "Flavor hierarchies, dark matter, and gravitational waves from a family-dependent $U(1)_R$ gauge symmetry",
+   "why": ""
+  },
+  "2612.46379": {
+   "abstract": "We report the first determination of an atomic screening length from coherent elastic neutrino--nucleus scattering (CE$ν$NS). We revisit the Lindhard theory of nuclear-recoil quenching in germanium by calculating electronic stopping from the screened field of the recoiling ion and the local dielectric response of neighboring atoms. Our numerical solution of the Lindhard cascade equation shows that, at fixed recoil energy, the ionization yield increases with the spatial extent of the target electron cloud. Assuming exponential screening, we extract the Ge screening length $Λ_t=0.145^{+0.010}_{-0.008}~\\textÅ$ at $1σ$ from the ionization spectra measured by COHERENT Ge-Mini and CONUS+ runs 1 and 2. This result is close to the $1/e$ screening radius of $0.157~\\textÅ$ obtained independently from Dirac--Hartree--Fock--Slater calculations.",
+   "author_hits": [],
+   "authors": [
+    "Shicheng Wang",
+    "Jiajie Zhang",
+    "Jiajun Liao"
+   ],
+   "first_seen": "2026-12-30",
+   "id": "2612.46379",
+   "keyword_hits": [
+    "cascade equation"
+   ],
+   "primary": "hep-ph",
+   "published": "2026-12-29",
+   "score": 3,
+   "summary": "",
+   "title": "Neutrino Scattering as a Probe of Atomic Electron Distributions",
+   "why": ""
+  },
+  "2612.46825": {
+   "abstract": "We use quantum estimation theory to quantify the sensitivity of three-flavor neutrino states to the standard CP-violating phase $δ_{\\rm CP}$ and non-standard interaction (NSI) parameters. We study the NSI couplings $ε_{eμ}$ and $ε_{eτ}$ separately and construct the corresponding quantum Fisher information matrices (QFIMs) for the parameter sets $(δ_{\\rm CP},|ε_{eμ}|,φ_{eμ})$ and $(δ_{\\rm CP},|ε_{eτ}|,φ_{eτ})$. We investigate the energy dependence of the sensitivity to each parameter and the correlations between parameters. We also compare the QFIM with the classical Fisher information matrix (CFIM) obtained from flavor measurements for a DUNE-like baseline. In both NSI scenarios, the QFI for $δ_{\\rm CP}$ reaches a maximum around 2-3 GeV, with a small increase compared with standard oscillations including matter effects. For the $ε_{eμ}$ scenario, the QFI values for both $|ε_{eμ}|$ and $φ_{eμ}$ increase with energy. For the $ε_{eτ}$ scenario, the QFI values for $|ε_{eτ}|$ and $φ_{eτ}$ are higher around 2 GeV and decrease at higher energies. The QFIM-CFIM comparison shows a substantial difference in the information available for $δ_{\\rm CP}$, while closer agreement is found for $φ_{eτ}$ around 2-3 GeV and for $φ_{eμ}$ around 5-8 GeV. We calculate the quantum Cramer-Rao bounds to examine precision benchmarks for individual parameter estimation and formal precision limits for simultaneous estimation of all three parameters. The full-matrix bounds can substantially exceed the corresponding diagonal bounds, showing that high individual parameter sensitivity does not necessarily imply high precision in multiparameter estimation. These bounds are formal local benchmarks and are not necessarily jointly attainable.",
+   "author_hits": [],
+   "authors": [
+    "Bhavna Yadav",
+    "Yu Shi"
+   ],
+   "first_seen": "2026-12-30",
+   "id": "2612.46825",
+   "keyword_hits": [
+    "neutrino oscillations"
+   ],
+   "primary": "hep-ph",
+   "published": "2026-12-29",
+   "score": 5,
+   "summary": "Uses quantum Fisher information to quantify sensitivity of three-flavor oscillations to delta_CP and NSI parameters eps_emu and eps_etau for a DUNE-like baseline. Compares quantum and classical Fisher information and derives Cramer-Rao bounds.",
+   "title": "Quantum Estimation of NSI Parameters in Three-Flavor Neutrino Oscillations",
+   "why": "NSI in oscillations is within my neutrino interests, though the quantum-estimation approach is tangential to my flux work."
+  },
+  "2612.46854": {
+   "abstract": "The Pierre Auger Observatory, located in the Province of Mendoza, Argentina, is the largest cosmic-ray observatory in the world, covering an area of about 3000~km$^2$. Its hybrid design combines a surface array of more than 1600 water-Cherenkov detectors with 27 fluorescence telescopes that overlook the atmosphere above it. The Phase-I dataset, collected between 2004 and 2022, has revealed several key properties of ultra-high-energy cosmic rays: a large-scale anisotropy in their arrival directions, and distinct features in the energy spectrum, such as the instep and the suppression at the highest energies. These data also provide evidence that intermediate-mass nuclei contribute significantly to the flux at the highest energies. In this contribution, we summarize the main results obtained with the Phase-I data and discuss their astrophysical implications.",
+   "author_hits": [],
+   "authors": [
+    "A. D. Supanitsky"
+   ],
+   "first_seen": "2026-12-30",
+   "id": "2612.46854",
+   "keyword_hits": [
+    "cosmic rays"
+   ],
+   "primary": "astro-ph.HE",
+   "published": "2026-12-29",
+   "score": 5,
+   "summary": "Summarizes Pierre Auger Phase-I results: large-scale anisotropy, spectral features (instep, suppression), and evidence for intermediate-mass nuclei contributing at the highest energies. Discusses astrophysical implications.",
+   "title": "Highlights from the Pierre Auger Observatory",
+   "why": "Auger composition and spectrum results inform my cosmic-ray flux inputs; muon-puzzle context is relevant though this is a general overview."
+  },
+  "2612.46906": {
+   "abstract": "We investigate graph reinforcement learning methods for exploring model spaces for physics beyond the Standard Model that are subject to precision constraints, using a recently proposed approach that is based on representing new physics theories as graphs, which are used as inputs to graph neural networks. This study examines the efficacy of this method for exploring new physics models in which the primary constraints arise from precision constraints, because there is no statistically significant observable \"anomaly'\" that the Standard Model cannot explain. Within this context, the focus of this paper is to explore the role of reward function design and its interplay with the (user-specified) graph grammar that encodes the underlying new physics principles. We explore these questions within a simple theoretical framework in which there are additional vectorlike leptons that may or may not be charged under a dark U(1) gauge group, as motivated within certain classes of simplified dark matter models. We find that the reinforcement learning agent can efficiently find a variety of both minimal and non-minimal scenarios that satisfy precision constraints within this general theoretical framework, in which the details can be highly dependent on specific choices that are made in the training of the reinforcement learning agent.",
+   "author_hits": [],
+   "authors": [
+    "Lisa L. Everett",
+    "Sumit K. Tripathi",
+    "Shu Tian Eu",
+    "Ariel B. Rock"
+   ],
+   "first_seen": "2026-12-30",
+   "id": "2612.46906",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "hep-ph",
+   "published": "2026-12-29",
+   "score": 0,
+   "summary": "",
+   "title": "Graph Reinforcement Learning for New Physics Model-Building with Precision Constraints",
+   "why": ""
+  },
+  "2612.46922": {
+   "abstract": "We explore the complex three Higgs doublet model (C3HDM), with the two additional doublets being inert. By imposing a Z2xZ2 symmetry, we define a model where the complex couplings provide a novel source of CP violation (CPV) in the dark sector. We develop all the theoretical constraints in detail. We subject the model to collider and dark matter experimental constraints, to delimit its allowed parameter space. Finally, we propose phenomenological signatures to experimentally test this dark CPV, alongside an exploration of the parameter space utilizing Machine Learning and Evolutionary Strategies.",
+   "author_hits": [],
+   "authors": [
+    "Rafael Boto",
+    "T. P. Rebelo",
+    "Jorge C. Romão",
+    "João P. Silva"
+   ],
+   "first_seen": "2026-12-30",
+   "id": "2612.46922",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "hep-ph",
+   "published": "2026-12-29",
+   "score": 1,
+   "summary": "",
+   "title": "Probing Dark CPV in the Inert C3HDM with Machine Learning",
+   "why": ""
+  },
+  "2612.46947": {
+   "abstract": "We present upper limits on the axion-like particle (ALP) photon coupling $g_{aγγ}$ using 23 radio flux density measurements of the Coma cluster halo spanning 30.9 MHz to 6.6 GHz, probing ALP masses of 0.26--55.9 $μ$eV, the widest continuous mass coverage from any single cluster to date. We model the curved synchrotron foreground with a physically motivated in-situ reacceleration spectrum and fit the full radio spectrum at each axion mass using an aperture-matched profile-likelihood analysis. At $m_a=55.9,μ$eV, the $2σ$ upper limits are $\\simeq4.35\\times10^{-8}$ GeV$^{-1}$ for both the cosmic microwave background (CMB) alone and the CMB combined with the extragalactic radio background. Under the conditional intracluster medium (ICM) kinetic-temperature prescription for the stimulating photon bath, the limit strengthens to $7.33\\times10^{-12}$ GeV$^{-1}$, below the CAST and horizontal-branch stellar bounds at the high-frequency end, while the lowest-frequency limits remain weaker than these bounds. Above $40,μ$eV, the conditional limits are comparable to MADMAX prototype sensitivity. Under the same prescription, an ideal thermal-noise-limited 100 h SKA-MID Band 5b observation of Coma could reach $g_{aγγ}\\sim7.5\\times10^{-13}$ GeV$^{-1}$ across 70--130 $μ$eV. A comparative forecast for 14 galaxy clusters identifies luminosity distance as the dominant factor determining sensitivity, with Ophiuchus ($z=0.028$) emerging as the most promising SKA-MID target, at a projected conditional limit of $\\sim2.70\\times10^{-13}$ GeV$^{-1}$.",
+   "author_hits": [],
+   "authors": [
+    "Ramananda Santra",
+    "Samik Mitra",
+    "Aniket Nath"
+   ],
+   "first_seen": "2026-12-30",
+   "id": "2612.46947",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "astro-ph.CO",
+   "published": "2026-12-29",
+   "score": 2,
+   "summary": "",
+   "title": "Broadband constraints on axion-like particle dark matter from the Coma cluster radio halo and prospects for the SKA",
+   "why": ""
   }
  },
  "rated": {
@@ -6272,7 +6566,77 @@
   "2612.45308": "2026-12-29",
   "2612.45324": "2026-12-29",
   "2612.45352": "2026-12-29",
-  "2612.45394": "2026-12-29"
+  "2612.45394": "2026-12-29",
+  "2612.45411": "2026-12-30",
+  "2612.45415": "2026-12-30",
+  "2612.45416": "2026-12-30",
+  "2612.45417": "2026-12-30",
+  "2612.45428": "2026-12-30",
+  "2612.45430": "2026-12-30",
+  "2612.45438": "2026-12-30",
+  "2612.45448": "2026-12-30",
+  "2612.45450": "2026-12-30",
+  "2612.45452": "2026-12-30",
+  "2612.45465": "2026-12-30",
+  "2612.45479": "2026-12-30",
+  "2612.45588": "2026-12-30",
+  "2612.45733": "2026-12-30",
+  "2612.45810": "2026-12-30",
+  "2612.45933": "2026-12-30",
+  "2612.45935": "2026-12-30",
+  "2612.45992": "2026-12-30",
+  "2612.46007": "2026-12-30",
+  "2612.46026": "2026-12-30",
+  "2612.46041": "2026-12-30",
+  "2612.46052": "2026-12-30",
+  "2612.46074": "2026-12-30",
+  "2612.46098": "2026-12-30",
+  "2612.46139": "2026-12-30",
+  "2612.46175": "2026-12-30",
+  "2612.46259": "2026-12-30",
+  "2612.46285": "2026-12-30",
+  "2612.46293": "2026-12-30",
+  "2612.46306": "2026-12-30",
+  "2612.46335": "2026-12-30",
+  "2612.46336": "2026-12-30",
+  "2612.46371": "2026-12-30",
+  "2612.46379": "2026-12-30",
+  "2612.46391": "2026-12-30",
+  "2612.46392": "2026-12-30",
+  "2612.46420": "2026-12-30",
+  "2612.46424": "2026-12-30",
+  "2612.46464": "2026-12-30",
+  "2612.46483": "2026-12-30",
+  "2612.46512": "2026-12-30",
+  "2612.46588": "2026-12-30",
+  "2612.46609": "2026-12-30",
+  "2612.46616": "2026-12-30",
+  "2612.46617": "2026-12-30",
+  "2612.46629": "2026-12-30",
+  "2612.46630": "2026-12-30",
+  "2612.46647": "2026-12-30",
+  "2612.46682": "2026-12-30",
+  "2612.46735": "2026-12-30",
+  "2612.46740": "2026-12-30",
+  "2612.46768": "2026-12-30",
+  "2612.46778": "2026-12-30",
+  "2612.46817": "2026-12-30",
+  "2612.46825": "2026-12-30",
+  "2612.46832": "2026-12-30",
+  "2612.46854": "2026-12-30",
+  "2612.46868": "2026-12-30",
+  "2612.46874": "2026-12-30",
+  "2612.46881": "2026-12-30",
+  "2612.46906": "2026-12-30",
+  "2612.46922": "2026-12-30",
+  "2612.46947": "2026-12-30",
+  "2612.46950": "2026-12-30",
+  "2612.46965": "2026-12-30",
+  "2612.47035": "2026-12-30",
+  "2612.47069": "2026-12-30",
+  "2612.47073": "2026-12-30",
+  "2612.47114": "2026-12-30",
+  "2612.47116": "2026-12-30"
  },
  "started": "2026-12-15"
 }
