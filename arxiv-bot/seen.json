@@ -1428,7 +1428,79 @@
   "2612.49115": "2026-12-31",
   "2612.49128": "2026-12-31",
   "2612.49136": "2026-12-31",
-  "2612.49138": "2026-12-31"
+  "2612.49138": "2026-12-31",
+  "2612.49173": "2027-01-01",
+  "2612.49178": "2027-01-01",
+  "2612.49184": "2027-01-01",
+  "2612.49187": "2027-01-01",
+  "2612.49189": "2027-01-01",
+  "2612.49194": "2027-01-01",
+  "2612.49196": "2027-01-01",
+  "2612.49204": "2027-01-01",
+  "2612.49206": "2027-01-01",
+  "2612.49217": "2027-01-01",
+  "2612.49224": "2027-01-01",
+  "2612.49228": "2027-01-01",
+  "2612.49250": "2027-01-01",
+  "2612.49271": "2027-01-01",
+  "2612.49283": "2027-01-01",
+  "2612.49291": "2027-01-01",
+  "2612.49300": "2027-01-01",
+  "2612.49377": "2027-01-01",
+  "2612.49394": "2027-01-01",
+  "2612.49415": "2027-01-01",
+  "2612.49562": "2027-01-01",
+  "2612.49641": "2027-01-01",
+  "2612.49668": "2027-01-01",
+  "2612.49793": "2027-01-01",
+  "2612.49817": "2027-01-01",
+  "2612.49827": "2027-01-01",
+  "2612.49830": "2027-01-01",
+  "2612.49841": "2027-01-01",
+  "2612.49869": "2027-01-01",
+  "2612.49889": "2027-01-01",
+  "2612.49934": "2027-01-01",
+  "2612.49992": "2027-01-01",
+  "2612.49993": "2027-01-01",
+  "2612.50043": "2027-01-01",
+  "2612.50086": "2027-01-01",
+  "2612.50121": "2027-01-01",
+  "2612.50169": "2027-01-01",
+  "2612.50173": "2027-01-01",
+  "2612.50240": "2027-01-01",
+  "2612.50292": "2027-01-01",
+  "2612.50319": "2027-01-01",
+  "2612.50322": "2027-01-01",
+  "2612.50329": "2027-01-01",
+  "2612.50361": "2027-01-01",
+  "2612.50441": "2027-01-01",
+  "2612.50462": "2027-01-01",
+  "2612.50464": "2027-01-01",
+  "2612.50515": "2027-01-01",
+  "2612.50549": "2027-01-01",
+  "2612.50559": "2027-01-01",
+  "2612.50574": "2027-01-01",
+  "2612.50614": "2027-01-01",
+  "2612.50657": "2027-01-01",
+  "2612.50683": "2027-01-01",
+  "2612.50730": "2027-01-01",
+  "2612.50745": "2027-01-01",
+  "2612.50791": "2027-01-01",
+  "2612.50861": "2027-01-01",
+  "2612.50880": "2027-01-01",
+  "2612.50925": "2027-01-01",
+  "2612.50932": "2027-01-01",
+  "2612.50936": "2027-01-01",
+  "2612.50949": "2027-01-01",
+  "2612.50954": "2027-01-01",
+  "2612.51035": "2027-01-01",
+  "2612.51057": "2027-01-01",
+  "2612.51083": "2027-01-01",
+  "2612.51087": "2027-01-01",
+  "2612.51115": "2027-01-01",
+  "2612.51138": "2027-01-01",
+  "2612.51154": "2027-01-01",
+  "2612.51160": "2027-01-01"
  },
  "papers": {
   "2612.15108": {
@@ -5757,6 +5829,273 @@
    "summary": "",
    "title": "How much of the ultrahigh-energy cosmic-ray flux can come from nearby active galaxies?",
    "why": ""
+  },
+  "2612.49206": {
+   "abstract": "We present a computation of charm production in $pp$ and $pA$ collisions and the resulting prompt atmospheric neutrino fluxes in the hybrid Colour Glass Condensate (CGC) approach. We work at leading order and rescale our predictions by $K$-factors fitted to LHCb experimental data. We compare our results to earlier calculations in standard collinear factorisation and in the dipole picture. We also carefully study the various approximations under which our CGC calculation reduces to these dipole approaches and the impact of these approximations on the predictions. In addition, we accompany our predictions with an estimate of uncertainties arising from different inputs, and discuss the kinematic limits of our approach, which is best suited to high energies. Our predictions for the prompt neutrino fluxes agree well with those obtained in collinear factorisation, and lie well below the IceCube upper limits.",
+   "author_hits": [
+    "Garzelli"
+   ],
+   "authors": [
+    "Maria Vittoria Garzelli",
+    "Allencris John Rubesh Rajan",
+    "Pieter Taels"
+   ],
+   "first_seen": "2027-01-01",
+   "id": "2612.49206",
+   "keyword_hits": [
+    "prompt atmospheric",
+    "prompt neutrino",
+    "atmospheric neutrino flux",
+    "charm production",
+    "IceCube"
+   ],
+   "primary": "hep-ph",
+   "published": "2026-12-30",
+   "score": 10,
+   "summary": "Computes charm production in pp and pA collisions and the resulting prompt atmospheric neutrino flux in the hybrid dilute-dense CGC approach, with K-factors fitted to LHCb data. Predictions agree with collinear factorisation and lie well below IceCube upper limits.",
+   "title": "Prompt atmospheric neutrinos and the dilute-dense CGC: a reappraisal",
+   "why": "A new prompt neutrino flux calculation with CGC inputs and uncertainties that I can compare against my MCEq prompt-flux results and IceCube limits."
+  },
+  "2612.49224": {
+   "abstract": "The Lake telescope (LAC-TEL) project proposes the development of a Water Cherenkov Detector Array (WCDA) for the detection of high energy cosmic electron and gamma-ray induced Extensive Air Showers (EAS). A significant challenge in the characterization of such showers is the suppression of the hadronic background which is several orders of magnitude higher than the desired flux of electrons and gamma-rays. LAC-TEL aims to effectively suppress this hadronic background to the level of electron EAS above 10 TeV by using a two-layer detector configuration, allowing muon tagging to identify hadronic showers. This document introduces the LAC-TEL detectors and presents simulation results pertaining to hadronic EAS identification and suppression for a large two-layer detector array.",
+   "author_hits": [],
+   "authors": [
+    "Ronald Scaria",
+    "Andrii Neronov"
+   ],
+   "first_seen": "2027-01-01",
+   "id": "2612.49224",
+   "keyword_hits": [
+    "air shower"
+   ],
+   "primary": "hep-ex",
+   "published": "2026-12-30",
+   "score": 3,
+   "summary": "",
+   "title": "LAC-TEL: A two-layer Water Cherenkov Detector Array (WCDA) for detecting cosmic ray electrons and $γ-$rays",
+   "why": ""
+  },
+  "2612.49228": {
+   "abstract": "For a black hole surrounded by matter, fluid models predict different axial (magnetic) tidal Love numbers for the strictly static and irrotational closures. For collisionless matter, we derive the axial stress-energy perturbation from the linearized Vlasov equation with a retarded tide. In the slow-tide limit, an isotropic halo with no orbits lost to capture by the black hole reproduces the strictly static closure exactly. At high frequency, the velocity field approaches the irrotational limit. Anisotropic halos generally obey neither closure. In the models studied, radial bias reduces the slow-tide $\\ell=2$ Love number when the halo dominates apsidal precession. In this regime, the ratio to the static value ranges from 0.29 to 0.86 for halos whose anisotropy increases outward. The trend reverses when relativistic precession dominates, and tangential bias can then make the Love number negative. For circular orbits, the static problem in full general relativity reduces to a single equation with a radial permeability whose zeros generically preclude a regular static solution. We compute apsidal precession in adiabatically grown dark matter spikes from their truncated density profiles. Let $r_t$ denote the radius at which halo-induced and relativistic precession would cancel in an untruncated spike. For nearly Keplerian orbits, spikes truncated inside about $2r_t$ give a negative correction to the static closure, except near the black hole, where capture is important. The correction is positive for spikes extending beyond about $4r_t$. Between these radii, the sign and magnitude of the correction depend on the truncation. This pattern holds for both truncation prescriptions over the range of cusp slopes studied. Direct particle integrations support the predicted orbital response in each regime.",
+   "author_hits": [],
+   "authors": [
+    "Sayasachi Pal"
+   ],
+   "first_seen": "2027-01-01",
+   "id": "2612.49228",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "astro-ph.GA",
+   "published": "2026-12-30",
+   "score": 0,
+   "summary": "",
+   "title": "Magnetic tidal Love number of a black hole in a collisionless halo",
+   "why": ""
+  },
+  "2612.49271": {
+   "abstract": "Recent advances in gamma-ray astronomy offer new perspectives on the role of supernova remnants (SNRs) in the acceleration of Galactic cosmic rays (CRs). Spatially resolved observations and the extension of gamma-ray measurements to ultra-high energies provide complementary constraints on particle acceleration and transport throughout SNR evolution, revealing environments where different particle populations and acceleration sites coexist. Searches for escaped CRs also open new avenues for identifying other classes of accelerators, while novae allow us to probe shock acceleration in real time. We review these developments and discuss how CTAO, in synergy with other observatories, will advance our understanding of the origin of Galactic CRs.",
+   "author_hits": [],
+   "authors": [
+    "M. Lemoine-Goumard"
+   ],
+   "first_seen": "2027-01-01",
+   "id": "2612.49271",
+   "keyword_hits": [
+    "cosmic rays"
+   ],
+   "primary": "astro-ph.HE",
+   "published": "2026-12-30",
+   "score": 3,
+   "summary": "",
+   "title": "From MeV to PeV: supernova remnants across the gamma-ray sky",
+   "why": ""
+  },
+  "2612.49394": {
+   "abstract": "The discovery of the Higgs boson at the CERN Large Hadron Collider (LHC) completed the particle content of the Standard Model (SM). Yet the nature of dark matter, the origin of neutrino masses and the matter--antimatter asymmetry of the Universe remain unexplained. This contribution reviews the experimental and theoretical motivations for physics beyond the SM, the collider phenomenology of representative models and the strategies employed in the search for new particles and interactions. We discuss the limits and anomalies from the LHC Run~2 searches, what they imply for these models, and the discovery potential of the High-Luminosity LHC and future hadron, electron--positron and muon colliders. Particular attention is paid to the inverse problem of identifying the underlying theory from experimental data. Since quite different theories can give rise to very similar signatures, a signal in a single channel is not sufficient to identify its origin. We present a strategy for decoding the underlying theory, in which the correlated predictions of competing models in different channels are confronted with collider data, precision measurements, astrophysics and cosmology. The strategy combines a common database of models and signatures with the recasting of experimental searches, global likelihoods and machine learning.",
+   "author_hits": [],
+   "authors": [
+    "Alexander Belyaev"
+   ],
+   "first_seen": "2027-01-01",
+   "id": "2612.49394",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "hep-ph",
+   "published": "2026-12-30",
+   "score": 1,
+   "summary": "",
+   "title": "Collider Searches for Physics Beyond the Standard Model",
+   "why": ""
+  },
+  "2612.49641": {
+   "abstract": "The KM3NeT/ARCA event KM3-230213A, with reconstructed energy E_nu ~ 220 (+570/-110) PeV, is the most energetic astrophysical neutrino candidate observed. We investigate whether it can originate from decay of super-heavy dark matter (SHDM) in the Zombie dark matter framework, a thermal freezeout mechanism producing SHDM masses up to 10^9 GeV without violating unitarity. We compute the prompt gamma-ray flux from Galactic halo decays and compare it with per-bin diffuse gamma-ray measurements of LHAASO-Km2A, incorporating for the first time the energy-dependent geometric acceptance efficiency omega(delta) and D-factors for gNFW and Burkert profiles. For the preferred tau+ tau- channel at m_DM = 3 x 10^8 GeV, we derive a 95% CL lower bound tau_DM >~ (5.4 +/- 2.2) x 10^26 s, where the uncertainty reflects the 2 sigma variation in the D-factor. The lifetime for a single KM3-230213A event is tau_DM ~ (1.5 +/- 0.6) x 10^29 s, more than two orders of magnitude above the gamma-ray bound. Thus the diffuse gamma-ray data do not constrain the Zombie tau+ tau- channel, and the viable parameter space is set entirely by the neutrino observation. Hadronic b b-bar channels are more severely constrained. Closing the remaining factor of ~10^2 in sensitivity is what an indirect gamma-ray detection would require.",
+   "author_hits": [],
+   "authors": [
+    "Guo-Li Liu",
+    "Fei Wang"
+   ],
+   "first_seen": "2027-01-01",
+   "id": "2612.49641",
+   "keyword_hits": [
+    "KM3NeT",
+    "dark matter"
+   ],
+   "primary": "hep-ph",
+   "published": "2026-12-31",
+   "score": 6,
+   "summary": "Tests whether super-heavy decaying dark matter in the Zombie DM framework can explain the KM3NeT event KM3-230213A, using LHAASO diffuse gamma-ray limits. Finds the tau+tau- channel is unconstrained by gamma rays, with required lifetime ~1.5e29 s.",
+   "title": "Zombie Dark Matter as the Origin of the KM3-230213A UHE Neutrino Event: A Multi-Messenger Analysis with LHAASO Gamma-Ray Constraints",
+   "why": "Connects to KM3NeT ultra-high-energy neutrino interpretation and dark matter neutrino production, relevant to my neutrino telescope and DM interests."
+  },
+  "2612.49817": {
+   "abstract": "In this work, we investigate the distinguishability of dark matter and modified gravity effect in extreme-mass-ratio inspirals (EMRIs) within a unified framework of Kerr-like spacetimes. Specifically, we consider the cored Navarro--Frenk--White (cored-NFW) and Einasto dark matter models, as well as scalar--tensor--vector (STV) and four-dimensional Einstein--Gauss--Bonnet (4D-EGB) gravity. We derive analytical expressions for the third-order far-field quadrupole fluxes to drive the adiabatic evolution of inclined spherical orbits and construct the corresponding numerical kludge waveforms in the quadrupole--octupole approximation. We find three distinct patterns of orbital evolution and dephasing relative to Kerr among the four models throughout the parameter ranges considered. The cored-NFW model exhibits positive dephasing, whereas STV and 4D-EGB exhibit negative dephasing. The Einasto model also exhibits negative dephasing, the vast majority of which accumulates during the second half of the inspiral. In our mismatch analysis of twelve-month inspirals, the smallest parameters for which the waveform mismatch relative to Kerr exceeds our adopted threshold are $λ_E=0.30$ for Einasto, $η=10^{-6}$ for cored-NFW with $λ_c=1$, $α_{\\mathrm{STV}}=10^{-5}$ for STV, and $\\hatα=10^{-6}$ for 4D-EGB. Direct waveform comparisons further show that, for the parameters considered here, every waveform distinguishable from Kerr is also distinguishable from those of the other three models. We also show that systematic deviations in waveform modeling can be comparable to or exceed those induced by dark matter and modified gravity. These results provide a new perspective on distinguishing the imprints of dark matter and modified gravity on EMRIs waveforms.",
+   "author_hits": [],
+   "authors": [
+    "Yao-Lin Huang",
+    "Xi-Long Fan",
+    "Kun Meng",
+    "Zong-Hong Zhu"
+   ],
+   "first_seen": "2027-01-01",
+   "id": "2612.49817",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "gr-qc",
+   "published": "2026-12-31",
+   "score": 0,
+   "summary": "",
+   "title": "Distinguishability of dark matter and modified gravity effect in extreme-mass-ratio inspirals through orbital dephasing evolution",
+   "why": ""
+  },
+  "2612.50169": {
+   "abstract": "The LUX-ZEPLIN experiment has reported a nuclear recoil candidate at 248 keV. We show that thermal Majorana dark matter coupled to muons can account for it while producing very few recoils at low energies. Two Majorana fermions interact with the photon through loops of a muon and a charged scalar. They couple to muons with equal strength and form a pseudo-Dirac state, so that an approximate dark charge protects their small mass splitting of about 300 keV. Elastic scattering through one photon is weak, because a Majorana fermion has only an anapole moment. The transition to the heavier fermion has a charge radius that couples to the whole nucleus, and the energy it requires shifts the recoils to high energies. A scalar close in mass to the dark matter enhances the transition, which compensates for the small number of sufficiently fast halo particles. We find that two-photon exchange dominates elastic scattering if the charged scalar is heavier than the dark matter by less than about 2 GeV, and that its interplay with the transition determines the viable mass gaps. With the coupling fixed by the relic abundance and the nuclear charge distribution measured in electron scattering, the model accounts for the candidate at all dark matter masses considered, from 0.5 to 5 TeV. The recoils from the transition are expected mainly between 100 and 300 keV, a pattern that larger xenon exposures can test.",
+   "author_hits": [],
+   "authors": [
+    "Da Huang",
+    "Jia-Jun Wu",
+    "Chao-Qiang Geng"
+   ],
+   "first_seen": "2027-01-01",
+   "id": "2612.50169",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "hep-ph",
+   "published": "2026-12-31",
+   "score": 2,
+   "summary": "",
+   "title": "High-energy xenon recoils from thermal Majorana dark matter in the muon portal",
+   "why": ""
+  },
+  "2612.50549": {
+   "abstract": "Interpretation of extensive air shower (EAS) observables is strongly dependent on hadronic interaction models, which describe the interactions of primary cosmic rays with atmospheric nuclei. These models have been continuously tuned over the past decades through theoretical developments and constraints from increasingly precise collider measurements, particularly from the Large Hadron Collider (LHC). The muon component of EAS is a sensitive observable for testing hadronic interaction models, whose predictions influence the interpretation of cosmic ray composition measurements, gamma-hadron separation, and atmospheric muon studies. The GRAPES-3 experiment measures the muon component of EAS using a 560 m^2 area muon telescope. We investigate the muon multiplcity predictions of the latest post-LHC hadronic interaction models, SIBYLL 2.3e, QGSJET III-01, and EPOS LHC-R, implemented in CORSIKA v:7.8010 in the energy range of 100 TeV - 1 PeV, and test them against the data from the GRAPES-3 experiment. By using mono-energetic vertical showers, differences between these models with their predecessors are examined first, followed by a comparison among themselves. EAS simulated with a differential spectral index of -1 in the primary energy range of 10 TeV-10 PeV are combined according to the Global Spline Fit (GSF) CR composition model and compared with GRAPES-3 data. All three hadronic interaction models predict a mean muon multiplicity higher than the observed data. SIBYLL 2.3e and QGSJET III-01 show a closer agreement with the data (with deviations within 5% and 7%, respectively), while EPOS LHC-R exhibits a larger deviation (within 18%), demonstrating that the predicted muon content depends significantly on the choice of hadronic interaction model.",
+   "author_hits": [],
+   "authors": [
+    "C. R. Raveena",
+    "B. Parida",
+    "P. K. Mohanty",
+    "F. Varsi",
+    "M. Chakraborty",
+    "S. R. Dugad",
+    "S. K. Gupta",
+    "U. D. Goswami",
+    "B. Hariharan",
+    "Y. Hayashi",
+    "P. Jagadeesan",
+    "A. Jain",
+    "P. Jain",
+    "M. Karthik",
+    "R. Kataria",
+    "S. Kawakami",
+    "A. K. Nayak",
+    "P. K. Nayak",
+    "T. Nonaka",
+    "R. Nigam",
+    "A. Oshima",
+    "D. Pattanaik",
+    "S. Rout",
+    "R. Sahoo",
+    "S. Sarkar",
+    "R. Scaria",
+    "M. Talwar"
+   ],
+   "first_seen": "2027-01-01",
+   "id": "2612.50549",
+   "keyword_hits": [
+    "atmospheric muon",
+    "air shower",
+    "cosmic rays"
+   ],
+   "primary": "astro-ph.HE",
+   "published": "2026-12-31",
+   "score": 8,
+   "summary": "Tests the post-LHC hadronic interaction models SIBYLL 2.3e, QGSJET III-01 and EPOS LHC-R against GRAPES-3 muon multiplicity at 100 TeV to 1 PeV. All models overpredict muons; SIBYLL and QGSJET agree within 5-7%, EPOS LHC-R within 18%.",
+   "title": "Evaluation of Post-LHC Hadronic Interaction Models Using Muon Multiplicity in EAS Measured with the GRAPES-3 Experiment",
+   "why": "Directly relevant to hadronic interaction models and the muon puzzle, and a useful check of the muon yields entering my atmospheric muon flux calculations."
+  },
+  "2612.50745": {
+   "abstract": "A rotating QCD axion field can generate the baryon asymmetry through axiogenesis and the dark-matter abundance through kinetic misalignment. For an axion decay constant $f_a \\sim10^9$ GeV, however, a rotation at the vacuum radius that is fast enough to account for the baryon asymmetry carries too much charge and overproduces dark matter. We show that this tension can be resolved if a temporary positive curvature of the Peccei--Quinn (PQ) potential, which we call a bowl, keeps the field close to the origin until electroweak sphaleron freeze-out. The angular velocity can then be large even at the small charge yield required by the dark matter, without introducing a mechanism to dissipate the rotational energy. If the bowl is generated by right-handed neutrinos, their own zero-temperature loop corrections bound the saxion mass from above, and stellar cooling then excludes bowls made by only one or two of them. A few right-handed neutrinos of electroweak-scale mass are viable around $f_a \\simeq10^9$ GeV, with signatures in dark radiation, axion searches and pion decays.",
+   "author_hits": [],
+   "authors": [
+    "Fatemeh Elahi",
+    "Shiva Rostam Zadeh"
+   ],
+   "first_seen": "2027-01-01",
+   "id": "2612.50745",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "hep-ph",
+   "published": "2026-12-31",
+   "score": 1,
+   "summary": "",
+   "title": "Spinning in a Bowl: Decoupling the Axion Rotation from Its Charge",
+   "why": ""
+  },
+  "2612.50936": {
+   "abstract": "A confining dark sector can carry an exactly conserved topological `Skyrme' current which measures dark baryon number. Gauging the Skyrme current gives rise to the topological portal, and the dark sector can be connected to the Standard Model via kinetic mixing of the $Z'$ with the hypercharge gauge boson, leading to a mass dimension seven portal operator of the form $Z'\\partial χ\\partial χ\\partial χ$. We highlight that such an operator construction is ideal for realizing a high-dimensional UV freeze-in scenario, which we call topological freeze-in. If the mass of the $Z'$ mediator is sufficiently large compared to the highest temperature of the Standard Model thermal bath ($m_{Z'}\\gg T_{\\rm Max}$) that the mediator can be integrated out, this presents a compelling example of a dimension nine freeze-in operator. Notably, if reheating is not instantaneous, then the dark matter abundance produced via such high-dimensional operators can be significantly enhanced compared to the instantaneous approximation. Another desirable feature of this topological portal is that the dark matter is automatically stabilised by the unbroken dark flavour symmetry without the need for ad hoc stabilizing symmetries. Topological freeze-in therefore provides a unified framework in which the portal, dark matter stability, and the interactions responsible for freeze-in all originate from the same underlying confining gauge theory.",
+   "author_hits": [],
+   "authors": [
+    "Bhaskar Das",
+    "Sagnik Mukherjee",
+    "James Unwin"
+   ],
+   "first_seen": "2027-01-01",
+   "id": "2612.50936",
+   "keyword_hits": [
+    "dark matter"
+   ],
+   "primary": "hep-ph",
+   "published": "2026-12-31",
+   "score": 3,
+   "summary": "",
+   "title": "Topological Freeze-in of Dark Matter",
+   "why": ""
+  },
+  "2612.51057": {
+   "abstract": "Coherent forward scattering of neutrinos propagating in a dark matter (DM) background can modify their flavor composition. This effect can be large for high-energy neutrinos from active galactic nuclei, which cross the dense DM spike expected around the central black hole. We derive general expressions for the neutrino matter potential and DM-dependent neutrino mass for the case of fermion, scalar and vector DM with an isotropic momentum distribution, interacting with spin-$(0,\\, \\frac{1}{2},\\, 1)$ messengers. We then focus on Yukawa interactions of neutrinos with a dark sector consisting of a complex scalar and a Dirac fermion, with the lighter of the two identified as the DM. We constrain the couplings from cosmology, supernova 1987A, NGC~1068 neutrino flux, direct detection, decays of mesons, $τ$-lepton and $Z$ boson, and from the $W^\\pm$ boson mass measurements. We show that the DM spike around the black hole survives only if the DM is an asymmetric relic with an exactly conserved dark $U(1)$ quantum number. Under these conditions we find regions of parameter space where the neutrino flavor composition is modified at a level observable in future neutrino telescope data. Finally, we propose and analyze four radiative neutrino mass models wherein neutrino masses are induced through loop diagrams with dark sector particles, which are compatible with stable DM spikes.",
+   "author_hits": [],
+   "authors": [
+    "K. S. Babu",
+    "Soumya Bonthu",
+    "P. S. Bhupal Dev",
+    "Anil Thapa"
+   ],
+   "first_seen": "2027-01-01",
+   "id": "2612.51057",
+   "keyword_hits": [
+    "neutrino telescope",
+    "dark matter"
+   ],
+   "primary": "hep-ph",
+   "published": "2026-12-31",
+   "score": 6,
+   "summary": "Derives the neutrino matter potential and DM-dependent neutrino mass from coherent forward scattering in dark matter spikes around AGN black holes. Constrains couplings with SN1987A, NGC 1068 and other data, and finds flavor composition changes observable at neutrino telescopes.",
+   "title": "Neutrino-Dark Matter Interactions in Spikes: Matter Potential, Flavor Composition, and Neutrino Mass",
+   "why": "Links neutrino-DM interactions to flavor composition in high-energy astrophysical neutrinos seen by IceCube and KM3NeT, relevant to my neutrino physics interests."
   }
  },
  "rated": {
@@ -7183,7 +7522,79 @@
   "2612.49115": "2026-12-31",
   "2612.49128": "2026-12-31",
   "2612.49136": "2026-12-31",
-  "2612.49138": "2026-12-31"
+  "2612.49138": "2026-12-31",
+  "2612.49173": "2027-01-01",
+  "2612.49178": "2027-01-01",
+  "2612.49184": "2027-01-01",
+  "2612.49187": "2027-01-01",
+  "2612.49189": "2027-01-01",
+  "2612.49194": "2027-01-01",
+  "2612.49196": "2027-01-01",
+  "2612.49204": "2027-01-01",
+  "2612.49206": "2027-01-01",
+  "2612.49217": "2027-01-01",
+  "2612.49224": "2027-01-01",
+  "2612.49228": "2027-01-01",
+  "2612.49250": "2027-01-01",
+  "2612.49271": "2027-01-01",
+  "2612.49283": "2027-01-01",
+  "2612.49291": "2027-01-01",
+  "2612.49300": "2027-01-01",
+  "2612.49377": "2027-01-01",
+  "2612.49394": "2027-01-01",
+  "2612.49415": "2027-01-01",
+  "2612.49562": "2027-01-01",
+  "2612.49641": "2027-01-01",
+  "2612.49668": "2027-01-01",
+  "2612.49793": "2027-01-01",
+  "2612.49817": "2027-01-01",
+  "2612.49827": "2027-01-01",
+  "2612.49830": "2027-01-01",
+  "2612.49841": "2027-01-01",
+  "2612.49869": "2027-01-01",
+  "2612.49889": "2027-01-01",
+  "2612.49934": "2027-01-01",
+  "2612.49992": "2027-01-01",
+  "2612.49993": "2027-01-01",
+  "2612.50043": "2027-01-01",
+  "2612.50086": "2027-01-01",
+  "2612.50121": "2027-01-01",
+  "2612.50169": "2027-01-01",
+  "2612.50173": "2027-01-01",
+  "2612.50240": "2027-01-01",
+  "2612.50292": "2027-01-01",
+  "2612.50319": "2027-01-01",
+  "2612.50322": "2027-01-01",
+  "2612.50329": "2027-01-01",
+  "2612.50361": "2027-01-01",
+  "2612.50441": "2027-01-01",
+  "2612.50462": "2027-01-01",
+  "2612.50464": "2027-01-01",
+  "2612.50515": "2027-01-01",
+  "2612.50549": "2027-01-01",
+  "2612.50559": "2027-01-01",
+  "2612.50574": "2027-01-01",
+  "2612.50614": "2027-01-01",
+  "2612.50657": "2027-01-01",
+  "2612.50683": "2027-01-01",
+  "2612.50730": "2027-01-01",
+  "2612.50745": "2027-01-01",
+  "2612.50791": "2027-01-01",
+  "2612.50861": "2027-01-01",
+  "2612.50880": "2027-01-01",
+  "2612.50925": "2027-01-01",
+  "2612.50932": "2027-01-01",
+  "2612.50936": "2027-01-01",
+  "2612.50949": "2027-01-01",
+  "2612.50954": "2027-01-01",
+  "2612.51035": "2027-01-01",
+  "2612.51057": "2027-01-01",
+  "2612.51083": "2027-01-01",
+  "2612.51087": "2027-01-01",
+  "2612.51115": "2027-01-01",
+  "2612.51138": "2027-01-01",
+  "2612.51154": "2027-01-01",
+  "2612.51160": "2027-01-01"
  },
  "started": "2026-12-15"
 }
